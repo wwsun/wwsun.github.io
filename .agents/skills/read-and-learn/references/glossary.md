@@ -4,6 +4,7 @@
 
 | 英文 | 中文 | 说明 |
 | `<dialog>` | `<dialog>` 元素 | 原生 HTML 对话框元素，支持模态和顶层行为 |
+| agency | 能动性 | 自主设定方向、作出选择并采取行动的能力 |
 | agent | 智能体 | 能自主执行任务的 AI 程序，文中指作者组建的「AI 员工」 |
 | agent harness | 智能体编排框架 | 管理和编排智能体的基础设施层，包括系统提示词、工具集成等 |
 | agent skill | 智能体技能 | 结构化的提示词文件，加载进智能体上下文以改变其行为 |
@@ -11,6 +12,7 @@
 | agentic coding | 智能体编码 | 模型自主完成多步骤、复杂编码任务的能力 |
 | agentic lineage | 智能体血缘 | 记录智能体为何做出某个决策的可追溯链路，是传统数据血缘在「为什么」维度上的扩展 |
 | AI coding agents | AI 编程智能体 | 辅助编写代码的 AI 工具，如 Gemini CLI、Claude Code、Copilot CLI 等 |
+| AI slop | AI 垃圾内容 | 缺乏真实意图与判断、带有明显机器生成痕迹的内容 |
 | alignment | 对齐 | 确保 AI 系统行为符合人类意图和价值观的研究领域 |
 | allowed tools | 允许的工具 | 无需每次请求许可即可由 Copilot 运行的工具白名单 |
 | allowlist | 白名单 | 明确允许 Copilot 执行的操作清单 |
@@ -59,6 +61,7 @@
 | commandFor / commandfor | commandFor 属性 | 将按钮变为「命令调用器」，值为被控制元素的 ID |
 | compaction | 压缩 | 自动汇总对话历史、保留关键信息的上下文管理机制 |
 | computer use | 计算机操作 | 大模型通过视觉识别直接驱动屏幕、鼠标点击与键盘输入以模拟真实用户操作的能力 |
+| consciousness | 意识 | 个体形成主观体验与自我认知的现象 |
 | constructive feedback | 建设性反馈 | 针对具体问题以提问方式引导开发者思考、提供清晰改进方向而非空洞批判的审查意见 |
 | Container Queries | 容器查询 | 基于父容器尺寸而非视口宽度进行响应式布局的 CSS 特性 |
 | content credential | 内容凭证 | 文件元数据中加密签名的来源说明 |
@@ -91,6 +94,7 @@
 | effort setting | 努力程度设置 | 用户可调参数，决定模型投入多少计算资源以在智能和成本间取舍 |
 | egress | 出网/出站 | 容器向外部网络发起请求的能力 |
 | embedding | 嵌入 | 将文本映射为高维向量的表示方式，用于语义检索 |
+| emergence | 涌现 | 多个简单部分交互后产生单个部分不具备的新属性 |
 | entry point | 入口点 | 业务流程开始执行的位置（API、队列、定时任务、脚本等） |
 | Ergonomic for Agents | 智能体人体工学 | 让代码库的上下文组织、规则指令与工具链高度契合智能体的理解和推理习惯，减少幻觉与摩擦 |
 | EU AI Act | 欧盟《人工智能法案》 | 要求 AI 系统提供商标记 AI 生成内容 |
@@ -125,6 +129,7 @@
 | INP | 交互到下次绘制 | Interaction to Next Paint，衡量交互响应性的性能指标 |
 | interleaved thinking | 交织式思考 | 允许模型在多次工具调用之间穿插推理过程的扩展思考功能 |
 | Internet Archive | 互联网档案馆 | 长期保存网页历史快照的非营利数字图书馆 |
+| intuition | 直觉 | 无法完整言明、却能快速判断对错的隐性认知 |
 | Invoker Commands API | 调用器命令 API | 声明式地把行为赋给按钮、进而控制交互元素的新 Web API |
 | JSONL | JSON Lines | 一种流式数据格式，文本中每一行均为一个独立自包含的合法 JSON 对象 |
 | judgement | 判断力 | 模型在无显式规则的情况下，根据上下文做出合理决策的能力 |
@@ -197,6 +202,7 @@
 | random number generator | 随机数生成器 | 用于在候选词之间做随机选择的机制 |
 | ratepayers | 缴费用户 | 公共事业（电力、水务）的终端付费用户 |
 | red team | 红队 | 模拟对手或对抗方视角进行攻击检验以暴露方案脆弱点的团队或角色 |
+| reductio ad absurdum / proof by contradiction | 归谬法（反证法） | 先假设结论不成立，再推出矛盾或荒谬结果以否定假设的论证方法 |
 | refactoring | 重构 | 在不改变外部行为的前提下改善代码内部结构 |
 | Refresh token | 刷新令牌 | 用于换取新访问令牌的长效令牌 |
 | reranker | 重排器 | 对初步检索结果重新排序以提升相关性的组件 |
@@ -234,6 +240,8 @@
 | SWE-bench Verified | SWE-bench Verified | 评估模型自主解决真实软件工程问题能力的权威基准测试 |
 | SynthID-Text | SynthID-Text | Google DeepMind 于 2024 年在 Nature 发表的水印技术 |
 | system prompt | 系统提示词 | 在每次对话开始时注入模型的全局指令，定义其行为和产品上下文 |
+| tacit knowledge | 隐性知识 | 个体知道却难以清楚表达和编码的知识 |
+| taste | 品味 | 对质量、风格与方向形成稳定偏好的判断能力 |
 | TDD (Test-Driven Development) | 测试驱动开发 | 先写失败测试再实现、最后重构的开发方法 |
 | testing culture | 「做测试」文化 | 企业中即便点子看起来不靠谱也倾向于先小范围上线测试、用数据验证的做法 |
 | The Context Pyramid | 上下文金字塔 | 从全局通用（Root AGENTS.md），到按需匹配（Skills），再到局部目录规则（Nested AGENTS.md）的分层加载模型 |
