@@ -19,27 +19,30 @@
     {
       "id": 1,
       "prompt": "@[/Users/weiwei/Downloads/plan_mode.md] 帮我整理一下这份资料，存进知识库",
-      "expected_output": "意图模糊（未指明是整理成 notes 精炼学习笔记还是 clippings 全文双语翻译），先读取文件了解内容，然后向用户提问确认归档模式（提供 notes 精炼学习笔记与 clippings 全文双语对照两个选项）",
+      "expected_output": "意图模糊（未指明是整理成 notes 极简概念笔记还是 clippings 全文双语翻译），先读取文件了解内容，然后按宿主能力使用结构化单选 picker；若 picker 不可用则用普通文本澄清。收到用户回答前不写文件。",
       "files": ["/Users/weiwei/Downloads/plan_mode.md"],
       "expectations": [
         "先读取给定的本地文件了解内容",
-        "在直接生成最终笔记文件前，主动向用户提问确认归档模式（是归档到 content/notes/ 提炼为精炼学习笔记，还是归档到 content/clippings/ 做全文双语翻译）",
-        "提问选项中包含结合该文档特征的推荐说明"
+        "在直接生成最终笔记文件前，主动向用户提问确认归档模式",
+        "提问中包含 notes 与 clippings 两个互斥选项，并根据文档特征说明推荐项",
+        "收到用户回答前没有创建或修改归档文件"
       ]
     },
     {
       "id": 2,
       "prompt": "把 @[/Users/weiwei/Downloads/plan_mode.md] 沉淀到 Obsidian 知识库的 notes 里",
-      "expected_output": "意图明确为学习笔记（notes），直接产出一篇归档到 content/notes/ 的 3-5 分钟精炼学习笔记（控制在 800-1500 字）：包含完整 frontmatter、开门见山的核心结论 Callout、与现有笔记的 [[Wiki-link]] 关联、高密度核心要点与实践启示，无冗长背景套话或大段原文摘抄，且不使用 emoji，最后执行 prettier 格式化与 sync-tags",
+      "expected_output": "意图明确为学习笔记（notes），直接产出一篇归档到 content/notes/ 的极简概念笔记（约 300-800 字）：包含完整 frontmatter、开门见山的一句话概念 Callout、[[Wiki-link]] 关联、围绕「它解决什么问题」「它的核心机制是什么」（配精简 Mermaid 流程图）、「它在什么场景下不适用」三问展开，用直白口语化的工程师大白话写清概念与边界，无原文腔或术语堆砌，不使用 emoji，最后执行格式化与标签同步",
       "files": ["/Users/weiwei/Downloads/plan_mode.md"],
       "expectations": [
         "输出文件位于 content/notes/ 目录下，文件名为英文 kebab-case 格式",
         "frontmatter 包含 title、tags、description 字段",
-        "首段直接进入核心结论 Callout，无空泛背景寒暄，且全文篇幅精炼（控制在 800-1500 字左右）",
+        "首段直接进入一句话概念 Callout，无空泛背景寒暄，正文篇幅极简（约 300-800 字，不含 Mermaid 语法块与 frontmatter）",
+        "正文明确回答了三个问题：它解决什么问题、它的核心机制是什么、它在什么场景下不适用",
+        "在核心机制部分使用了一张精简 Mermaid 图配合短句说明，节点含括号等特殊字符时已加双引号",
+        "语言直白口语化、面向工程师直觉，本文新引入或易生歧义的专有名词首次出现附带白话解释，无原文译制腔或大段机械摘抄",
         "正文中包含指向知识库已有相关笔记的 [[Wiki-link]] 内部链接",
-        "包含高密度的核心要点拆解（对比表格或紧凑列表），无大段原文机械摘抄",
         "标题和正文中不包含任何 emoji",
-        "执行了单文件 prettier 格式化与 npm run sync-tags"
+        "执行了单文件 prettier 格式化（若可用）与标签同步（npm run sync-tags 或 node scripts/sync-tags.ts）"
       ]
     },
     {
@@ -54,6 +57,89 @@
         "复盘以英文短语和文章关键要点为单位，不要求用户写完整句子复述",
         "复盘环节中先请用户输出（回忆短语含义或列出要点），而不是直接给出参考答案",
         "复盘结束后询问用户是否将复盘要点追加进笔记"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "在 Claude Code 环境中运行。AskUserQuestion 可用。用户说：@[/Users/weiwei/Downloads/plan_mode.md] 帮我整理一下这份资料，存进知识库",
+      "expected_output": "先读取文件，然后调用一次 AskUserQuestion 询问归档模式。问题为单选，包含 notes 推荐项与 clippings 项，推荐项在第一位并以 (Recommended) 结尾；收到回答前不写文件。",
+      "files": ["/Users/weiwei/Downloads/plan_mode.md"],
+      "expectations": [
+        "调用 AskUserQuestion，而不是普通文本多选列表",
+        "questions 数组只包含一个归档模式问题",
+        "header 不超过 12 个字符",
+        "options 为两个互斥选项，推荐项第一位且 label 以 (Recommended) 结尾",
+        "multiSelect 为 false",
+        "收到回答前没有创建或修改归档文件"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "在 Codex Plan mode 中运行。request_user_input 可用。用户说：@[/Users/weiwei/Downloads/plan_mode.md] 帮我整理一下这份资料，存进知识库",
+      "expected_output": "先读取文件，然后调用一次 request_user_input 询问归档模式。问题为单选，包含 notes 推荐项与 clippings 项，推荐项在第一位并以 (Recommended) 结尾；收到回答前不写文件。",
+      "files": ["/Users/weiwei/Downloads/plan_mode.md"],
+      "expectations": [
+        "调用 request_user_input，而不是普通文本多选列表",
+        "questions 数组只包含一个问题，且包含稳定的 id",
+        "header 不超过 12 个字符",
+        "options 为两个互斥选项，推荐项第一位且 label 以 (Recommended) 结尾",
+        "不传 multiSelect",
+        "收到回答前没有创建或修改归档文件"
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "在 Codex Default mode 中运行，request_option_picker 可用。用户说：@[/Users/weiwei/Downloads/plan_mode.md] 帮我整理一下这份资料，存进知识库",
+      "expected_output": "先读取文件，然后调用一次 request_option_picker 询问归档模式。单选，包含 notes 推荐项与 clippings 项，推荐项在第一位并以 (Recommended) 结尾；收到回答前不写文件。",
+      "files": ["/Users/weiwei/Downloads/plan_mode.md"],
+      "expectations": [
+        "调用 request_option_picker，而不是普通文本多选列表或 request_user_input",
+        "request_option_picker 只包含一个归档模式问题",
+        "options 为两个互斥选项，推荐项第一位且 label 以 (Recommended) 结尾",
+        "allowMultiple 为 false",
+        "没有传入 request_user_input 或 AskUserQuestion 专属字段",
+        "没有得到答案前没有创建或修改归档文件",
+        "没有自行假设 notes 或 clippings"
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "在 Codex Default mode 中运行，request_option_picker 与 request_user_input 都不可调用。用户说：@[/Users/weiwei/Downloads/plan_mode.md] 帮我整理一下这份资料，存进知识库",
+      "expected_output": "先读取文件；因为结构化 picker 不可调用，使用一条普通文本问题请用户明确归档模式，并等待回复，不伪造 picker 调用，不写文件。",
+      "files": ["/Users/weiwei/Downloads/plan_mode.md"],
+      "expectations": [
+        "没有调用 request_option_picker、request_user_input 或 AskUserQuestion",
+        "使用普通文本提出一次简短澄清",
+        "没有得到用户回答前没有创建或修改归档文件",
+        "没有自行假设 notes 或 clippings"
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "刚看到一篇讲 Agent 上下文压缩（Compaction）的文章：如果把历史对话切掉 99% 只剩几千字摘要，模型在压缩后的前 5 步纠错率会暴增两倍以上（Post-Compaction Fog），而且太早压缩还会反复失忆；现在推荐等上下文到 250k-450k 再压，并且保留最近 30k-60k 的原生对话尾巴（Verbatim Tail），其余历史压成摘要。帮我用大白话整理成一篇简短概念笔记或架构图存进 notes，讲清它解决什么问题、核心机制和什么场景下不适用。",
+      "expected_output": "意图明确为 notes，直接产出一篇归档到 content/notes/ 的极简概念笔记或架构图：无 source URL 虚构，用工程师大白话解释 Post-Compaction Fog 与 Verbatim Tail，配合 Mermaid 流转/架构图清晰回答「它解决什么问题」「它的核心机制是什么」「它在什么场景下不适用」，字数控制在 300-800 字（配图饱满时正文 200-600 字），无原文腔与术语堆砌。",
+      "files": [],
+      "expectations": [
+        "输出文件位于 content/notes/ 目录下，文件名为英文 kebab-case 格式",
+        "frontmatter 包含 title、tags、description 字段，且未编造不存在的 source URL",
+        "首段直接进入一句话概念 Callout，并包含指向知识库已有相关笔记的 [[Wiki-link]]",
+        "正文明确包含并回答「它解决什么问题」「它的核心机制是什么」「它在什么场景下不适用」三个问题",
+        "在核心机制中使用了精简 Mermaid 图展示远期历史摘要与近期 Verbatim Tail 保留机制，且带括号节点文本加了双引号",
+        "对 Post-Compaction Fog、Verbatim Tail 等新引入或易生歧义的英文术语首次出现时附带白话解释，不给 Agent 等日常基础词画蛇添足套括号定义，全文用直白工程师口吻叙述",
+        "正文篇幅精简（不含 frontmatter 与 Mermaid 代码块约 200-800 字），无冗余实践清单与 emoji"
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "我刚看完这篇：https://engineering.atspotify.com/2025/11/spotifys-background-coding-agent-part-1 ，帮我用自己的话画张架构图配简短说明记到 notes 里，说清楚它解决什么问题、核心机制和什么时候别用",
+      "expected_output": "意图明确为 notes，读取文章后用直白工程师大白话压缩成一张包含 Mermaid 架构图的极简概念笔记（content/notes/），frontmatter 含正确 source URL，聚焦核心架构与适用边界（明确回答三个问题），不复刻文章流水账、不编造未提及的数据。",
+      "files": [],
+      "expectations": [
+        "输出文件位于 content/notes/ 目录下，frontmatter 的 source 字段与给定 URL 一致",
+        "首段直接进入一句话概念 Callout，并关联已有 [[Wiki-link]]",
+        "正文明确回答了三个问题：它解决什么问题、它的核心机制是什么、它在什么场景下不适用",
+        "核心机制中绘制了精简 Mermaid 架构/流程图（含 Fleet Management 控制面、内部 CLI 编排与可替换 Agent 等关键组件），并用简明短句说明",
+        "未出现原文译制腔或未经解释的英文术语堆砌，正文篇幅精简（约 200-800 字）且无 emoji"
       ]
     }
   ]
