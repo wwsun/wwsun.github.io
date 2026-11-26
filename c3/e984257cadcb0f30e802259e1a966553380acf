@@ -1,0 +1,43 @@
+content/clippings/on-being-an-engineer-in-2026.md
+  ecaa07cc4de852a0 1-191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "c3e984257cadcb0f30e802259e1a966553380acf",
+  "prompts": {
+    "ecaa07cc4de852a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2ad-8e14-7072-8ca0-6c6d4aeb25da",
+        "model": "deepseek-flash"
+      },
+      "human_author": "wwsun",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 580,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "content/notes/warpbench-internal-coding-agent-benchmark.md": {
+          "accepted_lines": 44
+        },
+        "content/notes/ramp-inspect-background-coding-agent.md": {
+          "accepted_lines": 42
+        },
+        "content/clippings/on-being-an-engineer-in-2026.md": {
+          "accepted_lines": 191
+        },
+        "content/notes/hardware-resident-ssh-keys.md": {
+          "accepted_lines": 207
+        },
+        "content/notes/spotify-background-coding-agent.md": {
+          "accepted_lines": 57
+        },
+        "content/notes/warp-factories-vs-devin.md": {
+          "accepted_lines": 39
+        }
+      }
+    }
+  }
+}
