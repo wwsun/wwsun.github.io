@@ -1,0 +1,43 @@
+content/notes/spotify-background-coding-agent.md
+  ecaa07cc4de852a0 1-57
+content/notes/warpbench-internal-coding-agent-benchmark.md
+  ecaa07cc4de852a0 1-44
+content/notes/warp-factories-vs-devin.md
+  ecaa07cc4de852a0 1-39
+content/notes/ramp-inspect-background-coding-agent.md
+  ecaa07cc4de852a0 1-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "0d8159ace0a4cf72e84057d651ac09d42a19619b",
+  "prompts": {
+    "ecaa07cc4de852a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2ad-8e14-7072-8ca0-6c6d4aeb25da",
+        "model": "deepseek-flash"
+      },
+      "human_author": "wwsun",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 182,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "content/notes/warpbench-internal-coding-agent-benchmark.md": {
+          "accepted_lines": 44
+        },
+        "content/notes/warp-factories-vs-devin.md": {
+          "accepted_lines": 39
+        },
+        "content/notes/ramp-inspect-background-coding-agent.md": {
+          "accepted_lines": 42
+        },
+        "content/notes/spotify-background-coding-agent.md": {
+          "accepted_lines": 57
+        }
+      }
+    }
+  }
+}
