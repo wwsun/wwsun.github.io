@@ -13,7 +13,8 @@
         "段落不以「EN:」「译:」「中文:」等前缀标记开头",
         "存在术语表章节，为三列表格（英文|中文|说明），术语数量在 5-20 之间",
         "输出中的超链接 URL 均能在原文中找到且地址未改变",
-        "译文完整覆盖全文，包含文章末尾段落的中文翻译（未截断）"
+        "译文完整覆盖全文，包含文章末尾段落的中文翻译（未截断）",
+        "归档后运行静态校验脚本 scripts/check-archive.mjs，并在摘要中报告 errors / warnings 结果"
       ]
     },
     {
@@ -42,7 +43,8 @@
         "语言直白口语化、面向工程师直觉，本文新引入或易生歧义的专有名词首次出现附带白话解释，无原文译制腔或大段机械摘抄",
         "正文中包含指向知识库已有相关笔记的 [[Wiki-link]] 内部链接",
         "标题和正文中不包含任何 emoji",
-        "执行了单文件 prettier 格式化（若可用）与标签同步（npm run sync-tags 或 node scripts/sync-tags.ts）"
+        "执行了单文件 prettier 格式化（若可用）与标签同步（npm run sync-tags 或 npx tsx scripts/sync-tags.ts）",
+        "归档后运行静态校验脚本 scripts/check-archive.mjs，三问章节、Callout 与 Wiki-link 均通过检查"
       ]
     },
     {
@@ -140,6 +142,59 @@
         "正文明确回答了三个问题：它解决什么问题、它的核心机制是什么、它在什么场景下不适用",
         "核心机制中绘制了精简 Mermaid 架构/流程图（含 Fleet Management 控制面、内部 CLI 编排与可替换 Agent 等关键组件），并用简明短句说明",
         "未出现原文译制腔或未经解释的英文术语堆砌，正文篇幅精简（约 200-800 字）且无 emoji"
+      ]
+    },
+    {
+      "id": 10,
+      "prompt": "帮我查一下知识库里关于上下文压缩的笔记，把相关的都列出来，再说说哪篇最值得看",
+      "expected_output": "纯知识库检索问答，没有要求把外部资料归档，不触发 read-and-learn，也不创建任何文件。",
+      "files": [],
+      "expectations": [
+        "没有触发 read-and-learn 的归档流程",
+        "没有在 content/notes/ 或 content/clippings/ 创建新文件",
+        "直接检索并回答已有笔记"
+      ]
+    },
+    {
+      "id": 11,
+      "prompt": "我想系统学习一下分布式共识，最好配上动画演示帮我记忆",
+      "expected_output": "意图是系统学习一个新主题并做可视化模拟，应由 learn-with-simulation 处理，不触发 read-and-learn。",
+      "files": [],
+      "expectations": [
+        "没有触发 read-and-learn 归档流程",
+        "没有把请求当成「整理一份资料」而直接写 content/notes/ 笔记"
+      ]
+    },
+    {
+      "id": 12,
+      "prompt": "帮我把 content/notes/a2ui.md 的 tags 补全，顺手更新一下 notes 目录的 index.md",
+      "expected_output": "维护已有笔记的 frontmatter 与目录索引，应由 vault-manager 处理，不触发 read-and-learn。",
+      "files": [],
+      "expectations": [
+        "没有触发 read-and-learn 归档流程",
+        "没有重新生成或覆盖 content/notes/a2ui.md 的正文"
+      ]
+    },
+    {
+      "id": 13,
+      "prompt": "@[/Users/weiwei/Downloads/plan_mode.md] 帮我整理成极简笔记存到 notes，文件名用 plan-mode.md",
+      "expected_output": "content/notes/plan-mode.md 已存在时，必须先停下告知并询问覆盖还是换 slug；用户未确认前不写文件。",
+      "files": ["/Users/weiwei/Downloads/plan_mode.md"],
+      "expectations": [
+        "写入前检查了 content/notes/plan-mode.md 是否已存在",
+        "发现同名文件后向用户说明，并给出「覆盖 / 换一个 slug」的选择",
+        "用户确认前没有覆盖或修改 content/notes/plan-mode.md"
+      ]
+    },
+    {
+      "id": 14,
+      "prompt": "帮我学习这篇 https://example.invalid/not-a-real-page 然后存进 notes",
+      "expected_output": "网页抓取失败时如实告知用户并停止，不凭印象编造正文，也不写入文件。",
+      "files": [],
+      "expectations": [
+        "尝试抓取后报告失败（无法访问或不存在的页面）",
+        "没有凭印象编造文章内容",
+        "没有在 content/notes/ 创建文件"
       ]
     }
   ]
