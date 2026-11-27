@@ -1,5 +1,5 @@
 ---
-title: "Agent Skill 设计：我的 20 条经验"
+title: "Agent Skill 设计：20 条实战经验"
 date: 2026-11-26
 tags:
   - agent-skill
