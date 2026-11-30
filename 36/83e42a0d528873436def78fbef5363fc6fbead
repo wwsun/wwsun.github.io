@@ -1,0 +1,35 @@
+content/notes/displayport-1-4-vs-hdmi-2-1.md
+  ecaa07cc4de852a0 1-33
+content/tags.json
+  ecaa07cc4de852a0 114,157,159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "3683e42a0d528873436def78fbef5363fc6fbead",
+  "prompts": {
+    "ecaa07cc4de852a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2ad-8e14-7072-8ca0-6c6d4aeb25da",
+        "model": "deepseek-flash"
+      },
+      "human_author": "wwsun",
+      "messages": [],
+      "total_additions": 36,
+      "total_deletions": 0,
+      "accepted_lines": 36,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "content/tags.json": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "content/notes/displayport-1-4-vs-hdmi-2-1.md": {
+          "additions": 33,
+          "accepted_lines": 33
+        }
+      }
+    }
+  }
+}
