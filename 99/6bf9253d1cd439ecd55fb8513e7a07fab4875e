@@ -1,0 +1,28 @@
+content/notes/javascript-table-library-selection.md
+  ecaa07cc4de852a0 1-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "996bf9253d1cd439ecd55fb8513e7a07fab4875e",
+  "prompts": {
+    "ecaa07cc4de852a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2ad-8e14-7072-8ca0-6c6d4aeb25da",
+        "model": "raven/deepseek-flash"
+      },
+      "human_author": "wwsun",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 37,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "content/notes/javascript-table-library-selection.md": {
+          "accepted_lines": 37
+        }
+      }
+    }
+  }
+}
