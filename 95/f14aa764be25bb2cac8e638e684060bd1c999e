@@ -1,0 +1,34 @@
+content/notes/ai-adoption-stages.md
+  ecaa07cc4de852a0 1-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "95f14aa764be25bb2cac8e638e684060bd1c999e",
+  "prompts": {
+    "ecaa07cc4de852a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2ad-8e14-7072-8ca0-6c6d4aeb25da",
+        "model": "raven/deepseek-flash"
+      },
+      "human_author": "wwsun",
+      "messages": [],
+      "total_additions": 79,
+      "total_deletions": 5,
+      "accepted_lines": 74,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "content/notes/ai-adoption-stages.md": {
+          "additions": 42,
+          "deletions": 5,
+          "accepted_lines": 37
+        },
+        "content/notes/javascript-table-library-selection.md": {
+          "additions": 37,
+          "accepted_lines": 37
+        }
+      }
+    }
+  }
+}
