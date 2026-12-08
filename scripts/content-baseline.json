@@ -1,0 +1,6 @@
+{
+  "_comment": "Known legacy content debt. Entries must be `path/relative/to/content.md::target`. Unused entries are reported as warnings. See scripts/check-content.ts.",
+  "missingMedia": [],
+  "brokenLinks": [],
+  "unresolvedWikilinks": []
+}
