@@ -3,7 +3,7 @@ title: kubectl 基本使用指南
 date: 2026-10-21
 description: Kubernetes 命令行工具 kubectl 的常用操作速查，涵盖资源查看、日志、进入容器、输出格式与实用技巧
 tags:
-  - kubernetes
+  - container
   - cli
   - devops
 ---

@@ -2,10 +2,8 @@
 title: Agent Skills 构建指南
 tags:
   - agent
-  - claude
-  - skills
-  - claude-skills
   - anthropic
+  - skills
 draft: false
 description: Anthropic 官方发布的 Claude Skills 构建指南完整中文版，涵盖基础概念、规划设计、测试迭代、分发分享及参考附录全流程
 source: "https://claude.com/blog/complete-guide-to-building-skills-for-claude"

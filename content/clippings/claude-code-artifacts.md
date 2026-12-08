@@ -1,11 +1,11 @@
 ---
 title: Claude Code Artifacts — 将会话输出发布为可交互页面
+date: 2026-08-31
 description: Claude Code Artifacts 功能完整中文翻译，涵盖创建/更新/共享 Artifact、设计系统定制、页面约束、可用性要求及组织管理
 tags:
   - claude-code
-  - artifacts
   - clippings
-  - ai-tools
+  - ai
 source: https://code.claude.com/docs/en/artifacts
 ---
 

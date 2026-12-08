@@ -3,12 +3,11 @@ title: 为智能体打造符合工程人体工学的 Monorepo 代码库
 description: Basis Atlas 团队分享如何基于权威上下文、分层架构、可验证性与默认排除等五大原则，重塑 Monorepo 代码库，使每位开发者的 Token 用量提升 5 倍、提交速度提升 2.5 倍。
 tags:
   - clippings
-  - ai-agent
+  - agent
   - context-engineering
-  - monorepo
   - software-engineering
 source: https://x.com/trybasis/status/2056881705269580023
-created: 2026-05-19
+date: 2026-05-19
 author: Michael Crabtree, Ryan Moffat, Bhavdeep Sethi, Seth Schiesel (Basis)
 ---
 

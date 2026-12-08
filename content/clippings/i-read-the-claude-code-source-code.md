@@ -1,10 +1,11 @@
 ---
 title: "我读了 Claude Code 源代码——那些文档没告诉你的配置能力"
+date: 2026-06-03
 description: "翻译自 buildingbetter.tech 文章，详细解读 Claude Code 源代码中隐藏的 hooks 返回字段、技能配置、agent 记忆系统、自动模式分类器等未文档化功能。"
 tags:
   - claude-code
-  - ai-agent
-  - configuration
+  - agent
+  - dev-tools
   - clippings
 source: "https://buildingbetter.tech/p/i-read-the-claude-code-source-code"
 ---

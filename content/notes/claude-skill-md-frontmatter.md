@@ -1,5 +1,6 @@
 ---
 title: SKILL.md Frontmatter 完整字段
+date: 2026-06-23
 tags:
   - skills
 description: SKILL.md Frontmatter 完整字段

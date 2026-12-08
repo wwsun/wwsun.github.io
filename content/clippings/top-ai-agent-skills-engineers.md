@@ -3,12 +3,11 @@ title: 2026 年高级工程师的 10 大 AI 智能体技能
 description: LogRocket 整理的高价值 AI 智能体技能清单——Superpowers、Deslop、Caveman、Context7、TDD 等，涵盖安装方法、适用场景与跳过时机，并给出技能串联组合方案。
 tags:
   - clippings
-  - ai-agent
+  - agent
   - skills
-  - engineering
-  - developer-tools
+  - software-engineering
 source: https://blog.logrocket.com/top-ai-agent-skills-engineers/
-created: 2026-08-20
+date: 2026-08-20
 author: Emmanuel John
 ---
 

@@ -1,9 +1,9 @@
 ---
 title: 第 3 站：沉积、掺杂与金属化
+date: 2026-09-01
 tags:
   - learning
-  - chip-manufacturing
-  - semiconductor
+  - tech-industry
 description: 沉积如何长出新材料薄膜、离子注入如何给硅掺入杂质形成晶体管、金属化如何用铜导线把上百亿个晶体管连成电路。
 ---
 

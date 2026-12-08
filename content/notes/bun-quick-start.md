@@ -1,8 +1,8 @@
 ---
 title: Bun 入门指南
+date: 2026-03-07
 tags:
-  - bun
-  - nodejs
+  - javascript
 draft: true
 description: Bun 不仅仅是一个运行时，它是一个集运行时、包管理器、打包器、测试运行器于一体的全栈工具链。
 source: https://bun.com/docs

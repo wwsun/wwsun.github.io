@@ -1,11 +1,11 @@
 ---
 title: 上下文税与压缩时机：28 万次调用实证 Coding Agent 的黄金压缩窗口
+date: 2026-10-27
 tags:
   - agent
   - context-engineering
   - claude-code
   - performance
-  - devops
 description: 基于 LangWatch 对 2451 个 Agent 会话、28.7 万次 API 调用的实证研究，深入拆解上下文税的幂律增长模型、后压缩迷雾（Post-Compaction Fog）的行为劣化、分场景最佳压缩阈值（250k~450k）以及保留原生尾巴（Verbatim Tail）的工程方案。
 source: https://langwatch.ai/blog/context-tax-when-to-compact
 ---

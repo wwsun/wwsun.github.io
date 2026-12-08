@@ -1,9 +1,10 @@
 ---
 title: VS Code AI 语言模型配置与 chatLanguageModels.json 规范指南
+date: 2026-11-10
 tags:
-  - vscode
+  - dev-tools
   - copilot
-  - ai-agent
+  - agent
   - llm
 description: 系统梳理 VS Code 中 AI 语言模型体系：接入通道（Copilot/BYOK/端侧）、chatLanguageModels.json 官方规范、自定义端点配置、多场景模型分流与思考强度调优。
 source: https://code.visualstudio.com/docs/agent-customization/language-models#_model-configuration-reference
@@ -24,11 +25,11 @@ VS Code 官方提供了基于 `chatLanguageModels.json` 的标准声明式配置
 
 在配置 VS Code AI 时，混淆核心概念是导致集成故障的主要原因：
 
-| 维度                    | 职责定义                                                                     | 典型代表                                                    | 决定因素                                       |
-| :---------------------- | :--------------------------------------------------------------------------- | :---------------------------------------------------------- | :--------------------------------------------- |
-| **Model（模型）**       | 提供底层的语义理解、逻辑推理、代码生成与多模态感知能力                       | GPT-5.5、Claude Sonnet 4.6、DeepSeek-R1、Phi-4-mini         | 推理质量、上下文窗口大小、响应延迟与推理成本   |
-| **Harness（编排底座）** | 负责上下文管理、System Prompt 装配、工具调用（Tool Calling）链路与多步骤循环 | GitHub Copilot Agent、[[claude-code]]、[[codex-cli]]        | 任务自治程度、工具生态、会话状态与沙盒执行能力 |
-| **Provider（接入方）**  | 提供网络传输端点、身份鉴权认证与用量计费结算                                 | GitHub Copilot、Azure AI Foundry、Anthropic、自定义反代网关 | 计费模式、网络延迟、数据合规政策（如 ZDR）     |
+| 维度                    | 职责定义                                                                     | 典型代表                                                      | 决定因素                                       |
+| :---------------------- | :--------------------------------------------------------------------------- | :------------------------------------------------------------ | :--------------------------------------------- |
+| **Model（模型）**       | 提供底层的语义理解、逻辑推理、代码生成与多模态感知能力                       | GPT-5.5、Claude Sonnet 4.6、DeepSeek-R1、Phi-4-mini           | 推理质量、上下文窗口大小、响应延迟与推理成本   |
+| **Harness（编排底座）** | 负责上下文管理、System Prompt 装配、工具调用（Tool Calling）链路与多步骤循环 | GitHub Copilot Agent、[[claude-code]]、[[codex-cli-features]] | 任务自治程度、工具生态、会话状态与沙盒执行能力 |
+| **Provider（接入方）**  | 提供网络传输端点、身份鉴权认证与用量计费结算                                 | GitHub Copilot、Azure AI Foundry、Anthropic、自定义反代网关   | 计费模式、网络延迟、数据合规政策（如 ZDR）     |
 
 > [!important] 关键约束
 > 在 `chatLanguageModels.json` 中配置自定义模型，配置的是 **Model 维度的接入通道**，而非替换编辑器的 Agent Harness。模型必须具备可靠的 Tool Calling 与特定输出格式支持，才能在 Agent 模式下正常驱动文件编辑与终端交互。

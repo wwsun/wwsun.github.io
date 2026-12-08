@@ -4,11 +4,11 @@ description: The best v0 prompts include three things. What you're building, who
 source: https://vercel.com/blog/how-to-prompt-v0
 author:
   - "[[Esteban Suárez]]"
-created: 2025-12-18
+date: 2025-12-18
 tags:
   - agent
   - clippings
-  - v0
+  - ai-coding
 ---
 
 更好的提示 = 更好的结果，更快的速度

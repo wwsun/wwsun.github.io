@@ -1,5 +1,6 @@
 ---
 title: Claude Code 核心命令指南
+date: 2026-03-31
 tags:
   - claude-code
 draft: false

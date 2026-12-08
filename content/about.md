@@ -1,5 +1,6 @@
 ---
 title: About Me
+date: 2026-02-02
 description: "Weiwei Sun 的个人简介、当前关注方向、工作经历与技术栈。"
 tags:
   - about

@@ -1,5 +1,6 @@
 ---
 title: "一名谷歌工程师如何利用 Claude Code 简化 80% 工作"
+date: 2026-04-21
 description: "本文分享 Google 工程师用 Claude Code 和简单 dotnet 应用自动化 80% 工作，强调 AI 工具可大幅提升开发效率。"
 source: "https://mp.weixin.qq.com/s/rpA9kAnqtNyimDBbbX6OKA"
 author:
@@ -8,8 +9,7 @@ tags:
   - clippings
   - claude-code
   - ai-coding
-  - automation
-  - productivity
+  - devops
 ---
 
 Noisy _2026年4月14日 07:17_

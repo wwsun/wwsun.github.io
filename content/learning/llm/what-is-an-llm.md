@@ -1,5 +1,6 @@
 ---
 title: 第 1 章：LLM 是什么——一台预测下一个词的机器
+date: 2026-09-03
 tags:
   - learning
   - llm

@@ -1,10 +1,10 @@
 ---
 title: 第 2 章：考试式基准——用考卷丈量知识与能力
+date: 2026-09-03
 tags:
   - learning
-  - llm-benchmark
-  - llm
   - benchmark
+  - llm
 description: MMLU、GPQA、HumanEval、MATH、ARC——五张代表性「考卷」分别测量什么、怎么打分（pass@k 等指标），以及选择题基准与可执行代码基准的本质差别。
 ---
 

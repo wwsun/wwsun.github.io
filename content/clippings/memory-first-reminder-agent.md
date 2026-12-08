@@ -3,13 +3,10 @@ title: 构建真正会记忆的提醒智能体：Mem0 与 Claude Agent SDK 实�
 description: Mem0 团队分享如何用 Claude Agent SDK + Mem0 记忆层构建 RecallAgent，实现一个既能可靠提醒又能学习用户行为模式的 Slack 机器人
 tags:
   - clippings
-  - ai-agent
-  - memory
-  - mem0
-  - claude-agent-sdk
-  - slack-bot
+  - agent
+  - agent-sdk
 source: https://mem0.ai/blog/building-a-reminder-agent-that-actually-remembers
-created: 2026-07-07
+date: 2026-07-07
 ---
 
 ## 构建真正会记忆的提醒智能体：Mem0 与 Claude Agent SDK 实践

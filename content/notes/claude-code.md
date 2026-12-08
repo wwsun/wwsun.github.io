@@ -1,5 +1,6 @@
 ---
 title: Claude Code
+date: 2026-02-02
 description: Claude Code 使用指南 —— 从配置到日常工作流的完整参考
 tags:
   - agent

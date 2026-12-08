@@ -2,9 +2,9 @@
 title: Java 开发者必备的 Claude Code 技巧
 date: 2026-04-02
 tags:
-  - ai-agent
+  - agent
   - claude-code
-  - java
+  - software-engineering
   - skills
 draft: false
 description: >-

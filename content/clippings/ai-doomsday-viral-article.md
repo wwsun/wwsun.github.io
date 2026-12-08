@@ -1,5 +1,6 @@
 ---
 title: 一篇来自美国的AI末日爆款文
+date: 2026-02-25
 description: 2028年全球智力危机：从未来视角看金融史的思考练习
 source: https://1zcjbg.wordpress.com/2026/02/24/%e3%80%90%e4%b8%80%e5%91%a8%e8%b4%a2%e7%bb%8f%e5%85%ab%e5%8d%a607-26%e3%80%91%e4%b8%80%e7%af%87%e6%9d%a5%e8%87%aa%e7%be%8e%e5%9b%bd%e7%9a%84ai%e6%9c%ab%e6%97%a5%e7%88%86%e6%ac%be%e6%96%87/
 author:
@@ -7,7 +8,6 @@ tags:
   - clippings
   - ai
   - economics
-  - market-crash
 ---
 
 这是一个很小众的研究公司出品的一篇跟AI有关的文章，周日发表的，引起了很大的轰动。

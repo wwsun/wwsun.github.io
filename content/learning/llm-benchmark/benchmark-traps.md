@@ -1,10 +1,10 @@
 ---
 title: 第 4 章：基准的陷阱——污染、饱和与 Goodhart 定律
+date: 2026-09-03
 tags:
   - learning
-  - llm-benchmark
-  - llm
   - benchmark
+  - llm
 description: 基准分数可以造假，也自然会失效。本章讲三大陷阱：训练数据污染让模型「背题」、题目饱和让分数失去区分度、Goodhart 定律让刷分者毁掉指标本身。
 ---
 

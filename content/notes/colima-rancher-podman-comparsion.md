@@ -1,10 +1,8 @@
 ---
 title: Rancher Desktop vs Podman Desktop vs Colima
+date: 2026-04-13
 tags:
-  - docker
-  - rancher
-  - podman
-  - colima
+  - container
 draft: false
 description: "Rancher Desktop、Podman Desktop 与 Colima 三种本地容器方案的对比与选型。"
 source:

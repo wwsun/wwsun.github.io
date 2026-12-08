@@ -1,6 +1,6 @@
 ---
 title: Clawd.bot
-created: 2026-01-26 10:09
+date: 2026-01-26 10:09
 source: https://clawd.bot/
 tags:
   - agent

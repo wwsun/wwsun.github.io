@@ -3,12 +3,11 @@ title: Kimi K3 时刻
 description: 开发者 Stephen Bochinski 实测比较 Kimi K3 与 Claude，认为开源中国模型在编码质量上已与闭源前沿模型持平，而价格仅为其几分之一，美国 AI 限制政策反而伤害了本国用户。
 tags:
   - clippings
-  - kimi-k3
-  - claude
-  - open-source-ai
-  - ai-economics
+  - llm
+  - open-source
+  - economics
 source: https://stephen.bochinski.dev/blog/2026/07/18/the-kimi-k3-moment/
-created: 2026-07-21
+date: 2026-07-21
 ---
 
 ## Kimi K3 时刻

@@ -1,10 +1,10 @@
 ---
 title: Nano Banana Pro Prompt
-created: 2026-01-13 15:10
+date: 2026-01-13 15:10
 description: Nano-Banana Pro 视觉与信息图生成提示词策略指南
 source: https://dev.to/googleai/nano-banana-pro-prompting-guide-strategies-1h9n
 tags:
-  - prompt
+  - prompt-engineering
 ---
 
 Nano-Banana Pro 是一个“思考型”模型。它不仅仅是匹配关键词；它能够理解意图、物理规律和构图。

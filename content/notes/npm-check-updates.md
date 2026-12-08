@@ -1,9 +1,9 @@
 ---
 title: npm-check-updates
-created: 2026-01-06 10:21
+date: 2026-01-06 10:21
 source: https://github.com/raineorshine/npm-check-updates
 tags:
-  - npm
+  - javascript
 description: ncu 用于升级 package.json 依赖，兼容 npm、yarn、pnpm、deno 和 bun，支持交互模式和 workspace 操作。
 ---
 

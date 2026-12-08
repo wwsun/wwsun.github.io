@@ -1,5 +1,6 @@
 ---
 title: 基于《2028年全球智能危机》的投资分析
+date: 2026-02-25
 tags:
   - ai
 draft: false

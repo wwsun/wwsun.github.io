@@ -5,7 +5,7 @@ description: CursorUIViewService 死循环跑满单核与 Spotlight 高频扫描
 tags:
   - macos
   - performance
-  - troubleshooting
+  - dev-tools
 ---
 
 ## 现象

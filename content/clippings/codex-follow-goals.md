@@ -1,11 +1,11 @@
 ---
 title: "跟随目标（Follow a Goal）— Codex /goal 使用指南"
+date: 2026-08-31
 description: "OpenAI Codex 官方文档「Follow a goal」使用案例翻译，介绍如何用 /goal 命令让 Codex 执行长期自动化编程任务。"
 tags:
   - codex
   - ai-coding
-  - goal
-  - agentic-workflow
+  - workflow
   - clippings
 source: "https://developers.openai.com/codex/use-cases/follow-goals"
 ---

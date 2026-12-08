@@ -1,8 +1,9 @@
 ---
 title: Agent Developer Roadmap
+date: 2026-05-21
 tags:
-  - ai-agent
-  - roadmap
+  - agent
+  - learning
 description: "从 LLM Playground 到多智能体应用的 Agent 开发者学习路线。"
 source:
 ---

@@ -4,11 +4,9 @@ description: Sebastian Raschka 深度解析推理模型的训练流程与推理�
 tags:
   - clippings
   - llm
-  - reasoning-models
-  - rlvr
-  - inference-scaling
+  - reasoning
 source: https://magazine.sebastianraschka.com/p/controlling-reasoning-effort-in-llms
-created: 2026-07-21
+date: 2026-07-21
 ---
 
 ## 控制大语言模型的推理强度

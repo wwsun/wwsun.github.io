@@ -1,12 +1,13 @@
 ---
 title: 20 个 OpenClaw 提示词：自动化你的日常生活与工作
+date: 2026-03-17
 description: 这是一篇介绍如何使用 **OpenClaw**（一款开源 AI 自动化代理框架）的实用提示词（Prompts）来自动化日常生活和工作任务的文章。文章提供了 20 个具体场景的使用示例
 source: https://www.analyticsvidhya.com/blog/2026/03/openclaw-prompts/
 author:
   - "[[Sarthak Dogra]]"
 tags:
   - clippings
-  - openclaw
+  - ai-coding
 ---
 
 ## 什么是 OpenClaw？

@@ -3,7 +3,7 @@ title: OpenCLI
 date: 2026-03-31 11:00:00
 tags:
   - cli
-  - ai-agent
+  - agent
 draft: false
 description: OpenCLI 是一个革命性的 CLI 工具，能够让任何网站、Electron 应用或本地工具成为你的 CLI。
 source: https://github.com/jackwener/opencli

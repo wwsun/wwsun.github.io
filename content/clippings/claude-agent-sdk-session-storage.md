@@ -1,11 +1,11 @@
 ---
 title: 将会话持久化到外部存储 — Claude Agent SDK
+date: 2026-08-31
 description: Claude Agent SDK SessionStore 接口的中文翻译，介绍如何将会话转录镜像到 S3、Redis、Postgres 等外部后端
 tags:
-  - claude-agent-sdk
+  - agent-sdk
   - clippings
-  - session-storage
-  - typescript
+  - javascript
 source: https://code.claude.com/docs/en/agent-sdk/session-storage
 ---
 

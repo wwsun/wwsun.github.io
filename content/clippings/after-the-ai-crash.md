@@ -6,9 +6,8 @@ tags:
   - ai
   - economics
   - tech-industry
-  - market-crash
 source: https://potsandpansbyccg.com/2026/07/29/after-the-ai-crash/
-created: 2026-07-31
+date: 2026-07-31
 author: Doug Dawson
 ---
 

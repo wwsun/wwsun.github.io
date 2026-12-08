@@ -3,13 +3,11 @@ title: Effort 参数：控制 Claude 的 Token 消耗与响应深度
 description: Anthropic Claude API 的 effort 参数完整中文翻译，涵盖 5 个努力级别、各模型推荐配置、与 thinking 的协作关系及最佳实践。
 tags:
   - clippings
-  - claude
-  - api
-  - effort
-  - token-optimization
+  - anthropic
+  - reasoning
   - prompt-engineering
 source: https://platform.claude.com/docs/en/build-with-claude/effort
-created: 2026-07-27
+date: 2026-07-27
 ---
 
 ## Effort 参数：控制 Claude 的 Token 消耗与响应深度

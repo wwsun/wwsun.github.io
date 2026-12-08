@@ -1,7 +1,8 @@
 ---
 title: ghostty 常用设置
+date: 2026-02-07
 tags:
-  - ghostty
+  - macos
 draft: false
 description: Ghostty 终端模拟器的常用设置，包括字体配置、主题选择、快捷键和分屏管理等。
 source: https://ghostty.org/docs/config/keybind

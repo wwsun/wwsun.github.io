@@ -5,9 +5,8 @@ tags:
   - clippings
   - llm
   - benchmark
-  - ai-model
 source: https://simonwillison.net/2026/Jul/16/kimi-k3/
-created: 2026-07-22
+date: 2026-07-22
 ---
 
 ## Kimi K3 与鹈鹕基准测试还能教给我们什么

@@ -3,9 +3,8 @@ title: 现代编码 Agent 的 harness 解剖：从工具列表到上下文压缩
 description: Mihail Eric 在 The Modern Software Dev 课程中逐层拆解 Claude Code 的 harness——工具列表、system prompt、CLAUDE.md、plan mode、skills、subagent 与 compaction
 tags:
   - translation
-  - ai-agent
-  - coding-agent
-  - harness
+  - agent
+  - ai-coding
   - context-engineering
 source: https://themodernsoftware.dev/materials/9-24-26-transcript.txt
 date: 2026-09-24

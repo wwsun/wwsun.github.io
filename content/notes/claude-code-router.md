@@ -1,6 +1,6 @@
 ---
 title: Claude Code Router
-created: 2025-12-18 09:31
+date: 2025-12-18 09:31
 source: https://github.com/musistudio/claude-code-router
 tags:
   - claude-code

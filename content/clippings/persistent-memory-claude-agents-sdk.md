@@ -3,12 +3,10 @@ title: 为 Claude Agent SDK 添加持久化记忆
 description: Mem0 解析 Claude Agent SDK 的会话状态边界，并展示如何通过外部记忆层实现跨会话的用户个性化上下文
 tags:
   - clippings
-  - ai-agent
-  - memory
-  - claude-agent-sdk
-  - mem0
+  - agent
+  - agent-sdk
 source: https://mem0.ai/blog/persistent-memory-for-claude-agents-sdk
-created: 2026-07-07
+date: 2026-07-07
 ---
 
 ## 为 Claude Agent SDK 添加持久化记忆

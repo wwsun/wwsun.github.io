@@ -1,5 +1,6 @@
 ---
 title: Tokenization 分词/标记化
+date: 2026-02-07
 tags:
   - llm
 draft: false

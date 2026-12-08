@@ -1,10 +1,10 @@
 ---
 title: 第 5 章：智能体与效率基准——从「答题」到「干活」
+date: 2026-09-03
 tags:
   - learning
-  - llm-benchmark
-  - llm
   - benchmark
+  - llm
 description: 考试题测不出真实工作能力。本章讲新一代智能体基准：SWE-bench 修真实 GitHub issue、PinchBench 跑完整办公任务、LLM 当裁判评分，以及成本与 token 效率如何进入评测视野。
 ---
 

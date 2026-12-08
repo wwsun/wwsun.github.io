@@ -1,7 +1,8 @@
 ---
 title: 《学会提问》读书笔记
+date: 2026-02-09
 tags:
-  - reading-note
+  - learning
 draft: false
 description: 尼尔·布朗《学会提问》读书笔记：从海绵式思维转向淘金式思维的 10 个批判性提问清单
 source:

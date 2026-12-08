@@ -1,7 +1,8 @@
 ---
 title: 使用 AGENTS.md 提升 AI 代码输出质量
+date: 2026-04-11
 tags:
-  - agents-md
+  - prompt-engineering
 draft: true
 description: "AGENTS.md 的作用、结构以及跨工具编写最佳实践。"
 source:

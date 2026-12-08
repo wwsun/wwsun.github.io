@@ -1,10 +1,10 @@
 ---
 title: Claude Agent Prompting 最佳实践
+date: 2026-05-06
 tags:
-  - agent
-  - claude
-  - prompting
-  - sdk
+  - anthropic
+  - prompt-engineering
+  - agent-sdk
   - reasoning
 description: Claude 最新模型的提示工程实践整理，涵盖清晰表达、结构化提示、工具调用、thinking 与 agent 系统设计
 source: https://platform.claude.com/docs/en/build-with-claude/prompting-best-practices

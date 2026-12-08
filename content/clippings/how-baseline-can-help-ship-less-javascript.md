@@ -1,11 +1,9 @@
 ---
 title: Baseline 如何帮你减少 JavaScript 打包量
+date: 2026-08-31
 description: 一个实用的依赖审计指南——审查你的 node_modules，找出那些浏览器已经原生支持的功能，从而减少 JS 打包体积
 tags:
   - javascript
-  - baseline
-  - web-platform
-  - bundle-size
   - frontend
   - performance
   - clippings

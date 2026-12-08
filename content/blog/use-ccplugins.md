@@ -1,7 +1,7 @@
 ---
 title: 使用 CCPlugins - Claude Code 插件集
 tags:
-  - agent-skill
+  - skills
   - claude-code
 draft: false
 description: 为 Claude Code CLI 提供的专业命令集，每周可节省 2-3 小时的重复开发任务时间。

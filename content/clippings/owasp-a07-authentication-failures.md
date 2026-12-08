@@ -1,5 +1,6 @@
 ---
 title: A07 认证失败
+date: 2026-04-10
 description: OWASP Top 10:2025
 source: https://owasp.org/Top10/2025/A07_2025-Authentication_Failures/
 author:

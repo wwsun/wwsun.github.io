@@ -1,5 +1,6 @@
 ---
 title: 第 4 章：预训练——在文本海洋里学会预测
+date: 2026-09-03
 tags:
   - learning
   - llm

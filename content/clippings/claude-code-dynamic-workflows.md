@@ -1,11 +1,10 @@
 ---
 title: Claude Code 推出动态工作流
+date: 2026-08-31
 description: Anthropic 发布 Claude Code 动态工作流功能，支持端到端并行子代理编排，将季度级工作缩短至数天完成。
 tags:
   - claude-code
-  - agent
   - workflow
-  - parallel-computing
   - llm
   - clippings
 source: https://claude.com/blog/introducing-dynamic-workflows-in-claude-code

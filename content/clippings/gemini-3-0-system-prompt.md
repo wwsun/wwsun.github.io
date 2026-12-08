@@ -4,11 +4,11 @@ description: 本文揭示了 Gemini 3.0 大语言模型的系统提示词，深�
 source: https://www.bestblogs.dev/article/2811ae0d
 author:
   - "[[Datawhale]]"
-created: 2025-12-15
+date: 2025-12-15
 tags:
   - clippings
-  - gemini
-  - prompt
+  - google
+  - prompt-engineering
 ---
 
 想学好提示词工程，一个很有效的办法是研究顶尖工程师编写系统提示词的方式。

@@ -1,10 +1,10 @@
 ---
 title: 日常开发 Prompts
-created: 2026-01-22 20:46
+date: 2026-01-22 20:46
 description: 通用开发提示词框架、代码审查与工程研发提效提示词
 source:
 tags:
-  - prompt
+  - prompt-engineering
 ---
 
 ## 通用提示词框架

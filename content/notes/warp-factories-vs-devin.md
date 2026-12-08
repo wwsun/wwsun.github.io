@@ -1,9 +1,9 @@
 ---
 title: "Warp Factories vs Devin：单 Agent 还是可编排软件工厂"
+date: 2026-11-26
 tags:
-  - agentic-ai
-  - ai-coding-agent
-  - agent-architecture
+  - agent
+  - ai-coding
   - software-engineering
 description: 对比 Warp Factories 与 Devin 的产品边界、工作流、可观测性和治理方式，并说明厂商视角下各自更适合什么团队。
 source: https://www.warp.dev/articles/warp-factories-vs-devin

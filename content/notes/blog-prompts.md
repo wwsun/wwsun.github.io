@@ -1,10 +1,10 @@
 ---
 title: Blog Prompts
-created: 2025-12-26 19:28
+date: 2025-12-26 19:28
 description: 面向一线开发与技术主管的技术博客写作与改写提示词模板
 source:
 tags:
-  - prompt
+  - prompt-engineering
 ---
 
 ## 技术写作

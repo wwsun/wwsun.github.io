@@ -2,8 +2,7 @@
 title: "GPT-5 vs GPT-4.1"
 date: 2025-12-12 09:58:00
 tags:
-  - comparison
-  - gpt
+  - benchmark
   - llm
   - openai
 draft: false

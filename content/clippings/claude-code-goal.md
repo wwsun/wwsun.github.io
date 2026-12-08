@@ -1,11 +1,12 @@
 ---
 title: 让 Claude 持续向目标推进 — Claude Code /goal 命令
+date: 2026-08-31
 description: Claude Code /goal 命令官方文档完整中文翻译，介绍了如何设置完成条件让 Claude 自主多轮工作直至目标达成
 tags:
   - claude-code
   - clippings
   - agent
-  - automation
+  - devops
 source: https://code.claude.com/docs/en/goal
 ---
 

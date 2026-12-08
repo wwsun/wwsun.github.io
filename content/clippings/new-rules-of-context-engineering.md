@@ -6,9 +6,8 @@ tags:
   - context-engineering
   - claude-code
   - prompt-engineering
-  - ai-agent
 source: https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models
-created: 2026-07-24
+date: 2026-07-24
 author: Anthropic
 ---
 

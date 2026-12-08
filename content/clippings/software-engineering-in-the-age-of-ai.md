@@ -5,10 +5,9 @@ tags:
   - clippings
   - ai
   - software-engineering
-  - flow
   - career
 source: https://adiamond.me/2026/06/software-engineering-in-the-age-of-ai/
-created: 2026-06-30
+date: 2026-06-30
 ---
 
 ## AI 时代的软件工程

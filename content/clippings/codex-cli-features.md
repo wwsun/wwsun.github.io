@@ -1,9 +1,9 @@
 ---
 title: Codex CLI 功能特性
+date: 2026-04-23
 description: "Codex CLI 的核心功能与使用方式速览，覆盖交互模式、工具调用与配置要点。"
 tags:
   - codex
-  - openai
   - cli
   - ai-coding
   - clippings
@@ -278,6 +278,22 @@ eval "$(codex completion zsh)"
 | **Full Access（完全访问）** | 授予 Codex 在你的机器上跨机器工作的能力，包括网络访问，无需询问。仅在信任仓库和任务时谨慎使用     |
 
 Codex 始终显示其操作的记录，因此你可以用你通常的 git 工作流审查或回滚更改。
+
+---
+
+## 配置示例：yolo 与网络访问
+
+交互式会话之外的常用写法，配置文件为 `config.toml`：
+
+```toml
+approval_policy = "never"
+sandbox_mode = "danger-full-access"
+trusted-workspace = true # 新版需要它才能保持持久访问
+[sandbox_workspace_write]
+network_access = true
+```
+
+也可以在命令行直接开启：`codex --yolo`。审批与网络策略的完整说明见 [Agent approvals & security](https://developers.openai.com/codex/agent-approvals-security#network-access-)。
 
 ---
 

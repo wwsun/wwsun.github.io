@@ -1,6 +1,6 @@
 ---
 title: git
-created: 2025-12-18 09:56
+date: 2025-12-18 09:56
 source:
 tags:
   - git

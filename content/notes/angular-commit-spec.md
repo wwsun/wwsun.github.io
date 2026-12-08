@@ -2,9 +2,7 @@
 title: "Angular Commit Spec"
 date: 2025-12-26 09:50:00
 tags:
-  - angular
-  - commit-message
-  - convention
+  - frontend
   - git
 draft: false
 description: "Angular 提交信息规范参考，定义了 feat、fix、docs、style 和 refactor 等类型。"

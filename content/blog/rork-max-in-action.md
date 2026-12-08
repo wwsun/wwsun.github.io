@@ -4,8 +4,7 @@ date: 2026-02-20T20:30:00.000Z
 tags:
   - ai-coding
   - architecture
-  - ios
-  - rork-max
+  - macos
 draft: false
 description: >-
   这次我把目标限定得很明确：只用 5 轮提示词，做出一个可运行的 iOS 音乐 App

@@ -4,13 +4,12 @@ description: "作者使用 Codex CLI 和 GPT-5.2 在 4.5 小时内成功将 Emil
 source: "https://www.bestblogs.dev/article/e6f6dbcc"
 author:
   - "[[Simon Willison]]"
-created: 2026-01-21
+date: 2026-01-21
 tags:
   - clippings
   - codex
   - ai-coding
   - javascript
-  - python
 ---
 
 15th December 2025 2025 年 12 月 15 日

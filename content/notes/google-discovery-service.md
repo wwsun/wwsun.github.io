@@ -1,5 +1,6 @@
 ---
 title: Google Discovery Service
+date: 2026-05-09
 tags:
   - google
   - api

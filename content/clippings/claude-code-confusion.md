@@ -3,11 +3,10 @@ title: Claude Code 会涨到 100 美元/月吗？大概率不会——但这整�
 description: Simon Willison 复盘 Anthropic 悄悄把 Claude Code 从 20 美元/月的 Pro 套餐移除引发的风波：社区反弹、官方含糊回应、数小时后的回滚，以及「测试文化」失误对用户信任的伤害。
 tags:
   - clippings
-  - claude
   - anthropic
-  - ai-tools
+  - ai
 source: https://simonwillison.net/2026/Apr/22/claude-code-confusion/
-created: 2026-09-01
+date: 2026-09-01
 author: Simon Willison
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Claude Code 的 Codex 插件
+date: 2026-04-10
 tags:
   - codex
   - claude-code

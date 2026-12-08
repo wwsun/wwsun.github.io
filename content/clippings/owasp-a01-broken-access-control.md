@@ -1,5 +1,6 @@
 ---
 title: A01 错误访问控制 - OWASP Top 10:2025 --- A01 Broken Access Control - OWASP Top 10:2025
+date: 2026-04-10
 description: OWASP Top 10:2025
 source: https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/
 author:

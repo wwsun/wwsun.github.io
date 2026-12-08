@@ -1,8 +1,9 @@
 ---
 title: projj
+date: 2026-05-21
 tags:
   - git
-  - repository
+  - github
 description: Manage git repositories with directory conventions.
 source: https://github.com/popomore/projj
 ---

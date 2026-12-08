@@ -1,7 +1,7 @@
 ---
 title: GPT 5-6
+date: 2026-07-14
 tags:
-  - gpt
   - llm
 description: "GPT-5.6 系列模型的能力、版本差异与适用场景。"
 source: https://openai.com/zh-Hans-CN/index/gpt-5-6/

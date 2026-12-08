@@ -1,5 +1,6 @@
 ---
 title: Git rebase 理解
+date: 2026-05-21
 tags:
   - git
 description: "Git rebase 的核心概念、冲突处理与常用操作。"

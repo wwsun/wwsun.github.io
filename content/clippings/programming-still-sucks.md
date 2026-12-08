@@ -2,13 +2,12 @@
 title: "编程依然很烂 — Programming Still Sucks"
 description: "Steven Langbroek 关于 AI、科技行业裁员和工程文化消亡的讽刺随笔翻译"
 tags:
-  - programming
+  - software-engineering
   - ai
-  - engineering-culture
-  - layoffs
+  - career
   - clippings
 source: "https://www.stvn.sh/writing/programming-still-sucks-fqffhyp"
-created: 2026-05-12
+date: 2026-05-12
 ---
 
 # 编程依然很烂

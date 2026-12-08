@@ -1,9 +1,10 @@
 ---
 title: "Figma 官方 MCP 配置与使用指南"
+date: 2026-10-14
 tags:
-  - figma
+  - design
   - mcp
-  - ai-tools
+  - ai
 description: "Figma 官方 MCP 服务器的配置与使用方法，包含 Remote 与 Desktop 两种运行模式，以及在 Antigravity、Cursor、Claude Code 和 VS Code 中的接入步骤。"
 source: "https://mcp.figma.com/mcp"
 ---

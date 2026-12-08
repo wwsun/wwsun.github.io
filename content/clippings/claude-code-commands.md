@@ -1,11 +1,10 @@
 ---
 title: Claude Code 命令参考翻译
+date: 2026-08-31
 description: Claude Code 所有内置命令和捆绑技能的完整参考文档中文翻译
 tags:
   - claude-code
   - cli
-  - commands
-  - reference
   - clippings
 source: https://code.claude.com/docs/en/commands
 ---

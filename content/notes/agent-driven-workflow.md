@@ -1,8 +1,8 @@
 ---
 title: Agent 驱动的开发流程
+date: 2026-04-21
 tags:
-  - gstack
-  - superpowers
+  - skills
   - claude-code
 draft: false
 description: "以 Agent 为中心的开发工作流、工具链与协作模式。"

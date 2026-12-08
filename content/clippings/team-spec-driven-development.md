@@ -4,10 +4,10 @@ description: 你先设计文档/规范，然后用它们作为实现的输入。
 source: https://www.reddit.com/r/cursor/comments/1op8a5s/how_i_shifted_my_team_into_specdriven_development/
 author:
   - "[[eastwindtoday]]"
-created: 2025-12-10
+date: 2025-12-10
 tags:
   - clippings
-  - coding
+  - software-engineering
 ---
 
 大家好，和你们很多人一样，我的团队也在全力投入基于 AI 的开发。不过，随着我们不断开发新功能、修复 bug、用 Cursor 发布版本……代码库开始变得像个丛林。虽然一切都能运行，测试也都通过了，但决策的背景信息却逐渐丢失，智能体（有时候是人类）会重复实现已有功能，或者做出不符合现有模式的东西。我觉得这种情况在高度依赖 AI 开发的团队中越来越常见，所以想分享一下我们目前的做法。

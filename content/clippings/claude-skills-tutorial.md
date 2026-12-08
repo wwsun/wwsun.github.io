@@ -4,7 +4,7 @@ description: In the Matrix, there’s a scene where Morpheus is loading training
 source: https://www.siddharthbharath.com/claude-skills/
 author:
   - "[[Sid]]"
-created: 2026-01-08
+date: 2026-01-08
 tags:
   - claude-code
   - clippings

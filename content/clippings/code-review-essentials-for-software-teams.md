@@ -5,9 +5,8 @@ tags:
   - clippings
   - code-review
   - software-engineering
-  - best-practices
 source: http://blakesmith.me/2015/02/09/code-review-essentials-for-software-teams.html
-created: 2015-02-09
+date: 2015-02-09
 author: Blake Smith
 ---
 

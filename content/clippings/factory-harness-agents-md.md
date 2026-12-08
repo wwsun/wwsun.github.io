@@ -4,10 +4,9 @@ description: Factory 官方 AGENTS.md 规范：从指令载体分层、动态发
 tags:
   - clippings
   - agent
-  - factory
-  - agents-md
+  - prompt-engineering
 source: https://docs.factory.com/harness/agents-md
-created: 2026-10-26
+date: 2026-10-26
 author: Factory
 ---
 

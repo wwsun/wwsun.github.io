@@ -1,9 +1,8 @@
 ---
 title: DisplayPort 1.4 与 HDMI 2.1：怎么选
+date: 2026-11-30
 tags:
   - hardware
-  - displayport
-  - hdmi
 description: 从带宽、设备类型和多屏能力出发，判断该用 DisplayPort 1.4 还是 HDMI 2.1，并识别接口标称与实际能力之间的差距
 source: https://www.cablematters.com/Blog/DisplayPort/displayport-1-4-vs-hdmi-2-1
 ---

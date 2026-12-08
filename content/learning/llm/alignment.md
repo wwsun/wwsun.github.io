@@ -1,5 +1,6 @@
 ---
 title: 第 5 章：对齐——从补全机器到对话助手
+date: 2026-09-03
 tags:
   - learning
   - llm

@@ -1,8 +1,9 @@
 ---
 title: TypeScript Compiler (tsc)
+date: 2026-06-10
 tags:
-  - typescript
-  - tooling
+  - javascript
+  - dev-tools
   - frontend
 description: 关于 tsc 必须要知道的核心概念、常用配置与最佳实践
 ---

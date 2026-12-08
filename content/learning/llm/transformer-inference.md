@@ -1,5 +1,6 @@
 ---
 title: 第 3 章：Transformer 如何读懂一句话——推理的完整旅程
+date: 2026-09-03
 tags:
   - learning
   - llm

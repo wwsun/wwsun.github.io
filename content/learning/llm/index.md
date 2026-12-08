@@ -1,5 +1,6 @@
 ---
 title: 大语言模型——从预测下一个词到对话助手
+date: 2026-09-03
 tags:
   - learning
   - llm

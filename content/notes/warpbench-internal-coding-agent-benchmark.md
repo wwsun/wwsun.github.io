@@ -1,10 +1,10 @@
 ---
 title: "WarpBench：用内部真实任务给 Coding Agent 算成本"
+date: 2026-11-26
 tags:
-  - llm-benchmark
-  - ai-coding-agent
   - benchmark
-  - cost-optimization
+  - ai-coding
+  - llm
 description: Warp 如何从真实 Agent 历史运行中构建 30 个内部任务，用 sandbox replay 和 LLM 评分驱动模型选择与成本优化。
 source: https://www.warp.dev/factories/benchmarks/warpbench
 ---

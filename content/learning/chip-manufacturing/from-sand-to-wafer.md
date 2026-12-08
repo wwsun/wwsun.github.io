@@ -1,9 +1,9 @@
 ---
 title: 第 1 站：从沙子到晶圆
+date: 2026-09-01
 tags:
   - learning
-  - chip-manufacturing
-  - semiconductor
+  - tech-industry
 description: 石英砂如何提纯为电子级多晶硅，再通过直拉法生长为单晶硅锭、切割抛光成镜面晶圆——芯片制造的第一道工序。
 ---
 

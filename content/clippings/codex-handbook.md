@@ -7,7 +7,7 @@ tags:
   - ai-coding
   - clippings
 source: "https://www.freecodecamp.org/news/the-codex-handbook-a-practical-guide-to-openai-s-coding-platform/"
-created: 2026-05-12
+date: 2026-05-12
 ---
 
 ![Image 1: The Codex Handbook: A Practical Guide to OpenAI's Coding Platform](https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/e558d0da-b13d-4fce-90de-9ef1e818fcff.png)

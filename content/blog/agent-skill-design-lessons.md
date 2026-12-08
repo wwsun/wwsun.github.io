@@ -2,9 +2,7 @@
 title: "Agent Skill 设计：20 条实战经验"
 date: 2026-11-26
 tags:
-  - agent-skill
-  - skill-development
-  - skills-design
+  - skills
   - benchmark
 draft: false
 description: >-

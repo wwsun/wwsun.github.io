@@ -4,11 +4,10 @@ description: Chad Arimura 分享他组建「AI 员工团队」一个月实验的
 tags:
   - clippings
   - agent
-  - ai-agent
   - llm
   - workflow
 source: https://chad.cm/posts/2026-8-11-my-agent-setup
-created: 2026-08-13
+date: 2026-08-13
 author: Chad Arimura
 ---
 

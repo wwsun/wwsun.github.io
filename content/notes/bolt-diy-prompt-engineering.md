@@ -1,7 +1,8 @@
 ---
 title: Bolt.diy Prompt Engineering
+date: 2026-02-09
 tags:
-  - prompt
+  - prompt-engineering
 draft: false
 description: Bolt.diy 完整系统提示词与 WebContainer 环境约束拆解
 source: https://github.com/stackblitz-labs/bolt.diy/blob/main/app/lib/common/prompts/prompts.ts

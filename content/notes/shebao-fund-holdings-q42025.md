@@ -1,9 +1,8 @@
 ---
 title: 社保基金 2025 年第四季度持仓动向
+date: 2026-03-13
 tags:
-  - financial
-  - investing
-  - portfolio-tracking
+  - finance
 draft: false
 description: 深度解析 2025 年第四季度社保基金的持仓动向。涵盖核心增持个股、行业布局重心（医药、化工、电子）以及最新的新进与重仓股名单。
 source:

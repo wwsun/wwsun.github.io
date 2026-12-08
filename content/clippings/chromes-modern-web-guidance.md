@@ -5,10 +5,9 @@ tags:
   - clippings
   - ai
   - frontend
-  - browser-apis
-  - coding-agents
+  - ai-coding
 source: https://blog.logrocket.com/chromes-modern-web-guidance-prevent-ai-coding-agents/
-created: 2026-07-28
+date: 2026-07-28
 author: Emmanuel John
 ---
 

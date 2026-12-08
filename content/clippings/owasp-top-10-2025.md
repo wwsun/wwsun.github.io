@@ -1,5 +1,6 @@
 ---
 title: OWASP Top 10:2025 --- Introduction
+date: 2026-04-10
 description: OWASP Top 10:2025
 source: https://owasp.org/Top10/2025/0x00_2025-Introduction/
 author:

@@ -1,10 +1,10 @@
 ---
 title: GLM-5.2 vs Claude Opus：亲手跑了一次 3D 游戏构建对比
+date: 2026-08-31
 description: 实测 GLM-5.2 与 Claude Opus 4.8 在 one-shot 原生 WebGL 3D 平台游戏构建中的表现对比，附带基准测试与社区反应分析
 tags:
-  - ai-model-comparison
-  - glm
-  - claude-opus
+  - benchmark
+  - llm
   - agent
   - clippings
 source: https://techstackups.com/comparisons/glm-5.2-vs-opus/

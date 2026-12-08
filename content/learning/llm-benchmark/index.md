@@ -1,10 +1,10 @@
 ---
 title: LLM Benchmark——如何衡量一个模型有多强
+date: 2026-09-03
 tags:
   - learning
-  - llm-benchmark
-  - llm
   - benchmark
+  - llm
 description: 学习主页：LLM 基准测试的知识库索引与 3D 模拟入口。覆盖评测的动机、考试式基准、竞技场与 Elo、污染与 Goodhart 陷阱、智能体与效率基准、读榜与自测方法。
 ---
 

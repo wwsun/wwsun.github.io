@@ -1,5 +1,6 @@
 ---
 title: 几分钟内就能自定义的 Claude Code 设置
+date: 2026-04-10
 tags:
   - claude-code
 draft: false

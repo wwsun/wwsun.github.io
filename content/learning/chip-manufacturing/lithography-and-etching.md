@@ -1,9 +1,9 @@
 ---
 title: 第 2 站：光刻与蚀刻
+date: 2026-09-01
 tags:
   - learning
-  - chip-manufacturing
-  - semiconductor
+  - tech-industry
 description: 光刻如何把电路图案从掩膜投射到晶圆的光刻胶上，蚀刻又如何把图案刻进硅层——芯片制造中重复次数最多、精度要求最高的一站。
 ---
 

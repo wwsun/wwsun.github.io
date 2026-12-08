@@ -2,9 +2,9 @@
 title: 面向全栈开发者的 Agent Skills
 date: 2026-04-02
 tags:
-  - agent-skill
-  - fullstack
-  - ai-workflow
+  - skills
+  - software-engineering
+  - ai
 draft: false
 description: 推荐 10 个在全栈开发各个阶段（设计、实现、测试、部署）极具赋能作用的 AI Agent Skills。
 source:
@@ -24,7 +24,7 @@ https://github.com/anthropics/skills/tree/main/skills/frontend-design
 
 ### 3. **figma-implement-design**
 
-来自 ==OpenAI==，设计稿到代码的核心 skill。凡是产品/设计/前端协作，这个都应该是常用项。结合 [[spec-driven-development|规约驱动开发]] 效果更佳。
+来自 ==OpenAI==，设计稿到代码的核心 skill。凡是产品/设计/前端协作，这个都应该是常用项。结合 [[team-spec-driven-development|规约驱动开发]] 效果更佳。
 https://github.com/openai/skills/tree/main/skills/.curated/figma-implement-design
 
 ### 4. **web-design-guidelines**
@@ -75,4 +75,4 @@ https://github.com/vercel-labs/agent-skills/tree/main/skills/vercel-deploy-claim
 
 **相关阅读**:
 
-- [[vibe-coding|Vibe Coding]]
+- [[explore-plan-code-workflow|探索-规划-编码工作流]]

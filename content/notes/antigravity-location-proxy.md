@@ -3,11 +3,9 @@ title: Antigravity 报 location 不可用：给单个应用配 Clash 代理
 date: 2026-09-20
 description: Google Antigravity 调 Google AI 接口被地区限制时，只让该进程走 Clash 代理的方案（不开 TUN / 系统代理）
 tags:
-  - faq
-  - antigravity
-  - clash
-  - proxy
-  - google-ai
+  - productivity
+  - google
+  - network
 source:
 ---
 

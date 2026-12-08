@@ -1,13 +1,11 @@
 ---
 title: Skills For Real Engineers
+date: 2026-06-23
 tags:
   - skills
-  - ai-agent
-  - skills-design
   - claude-code
-  - tdd
-  - domain-modeling
-  - matt-pocock
+  - software-engineering
+  - architecture
 description: Matt Pocock 的 Agent Skills 仓库 README 完整中文翻译，阐述其设计理念、四大失败模式及解决方案、所有技能的职责与调用模式
 source: https://github.com/mattpocock/skills
 ---

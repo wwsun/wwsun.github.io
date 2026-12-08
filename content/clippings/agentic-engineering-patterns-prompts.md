@@ -4,9 +4,8 @@ description: Simon Willison《Agentic Engineering Patterns》附录：我在用�
 tags:
   - clippings
   - prompt-engineering
-  - claude
-  - ai-agent
-  - accessibility
+  - anthropic
+  - frontend
 source: https://simonwillison.net/guides/agentic-engineering-patterns/prompts/
 date: 2026-09-18
 author: Simon Willison

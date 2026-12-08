@@ -3,12 +3,11 @@ title: 如何用 AI 先理解遗留代码库、再动手改动
 description: 一套用 AI 做「代码库考古」的方法论——在重构/迁移之前，先用 AI 摸清仓库结构、入口点、依赖、业务规则、副作用与隐式契约，把「未知」也显式记录下来
 tags:
   - clippings
-  - ai-engineering
-  - legacy-code
-  - refactoring
-  - software-architecture
+  - ai
+  - software-engineering
+  - architecture
 source: https://www.freecodecamp.org/news/understand-a-legacy-codebase-with-ai/
-created: 2026-08-27
+date: 2026-08-27
 author: freeCodeCamp
 ---
 

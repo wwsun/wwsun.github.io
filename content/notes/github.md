@@ -1,6 +1,6 @@
 ---
 title: Github
-created: 2026-01-29 14:58
+date: 2026-01-29 14:58
 source:
 tags:
   - github

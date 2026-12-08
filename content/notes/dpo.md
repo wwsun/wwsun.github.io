@@ -1,5 +1,6 @@
 ---
 title: Direct Preference Optimization, 直接偏好优化
+date: 2026-02-07
 tags:
   - llm
   - reasoning

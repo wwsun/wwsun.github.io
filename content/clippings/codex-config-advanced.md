@@ -1,11 +1,11 @@
 ---
 title: Codex 高级配置
+date: 2026-08-31
 description: OpenAI Codex CLI 高级配置选项中文翻译，涵盖模型提供者、审批策略、沙盒、OTel 遥测、指标等
 tags:
   - clippings
   - codex
-  - openai
-  - config
+  - dev-tools
   - cli
 source: https://developers.openai.com/codex/config-advanced
 ---

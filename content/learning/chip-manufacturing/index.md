@@ -1,9 +1,9 @@
 ---
 title: 芯片制造——从沙子到芯片
+date: 2026-09-01
 tags:
   - learning
-  - chip-manufacturing
-  - semiconductor
+  - tech-industry
 description: 学习主页：芯片制造主线流程的知识库索引与 3D 模拟入口。覆盖从石英砂提纯、晶圆制造、光刻蚀刻、掺杂金属化到封装测试的完整工序链。
 ---
 

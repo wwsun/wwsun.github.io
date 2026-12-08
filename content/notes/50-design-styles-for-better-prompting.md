@@ -4,10 +4,9 @@ description: "一份针对生成式 AI 的设计风格备忘录，盘点了 50 �
 date: 2026-04-01
 tags:
   - ai
-  - prompt
+  - prompt-engineering
   - design
-  - style
-  - note
+  - writing
 ---
 
 在构思 AI 绘图的提示词（Prompt）时，与其堆砌大量冗长的描述性形容词（如“好看的”、“细节丰富的”），不如直接使用**核心设计风格（Design Styles）**作为“滤镜”。精准的艺术流派和美学辞藻能够瞬间为模型指明极具特色和张力的视觉方向。

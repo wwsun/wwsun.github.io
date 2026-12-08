@@ -1,8 +1,8 @@
 ---
 title: Superpowers - 流行的 Claude 插件包
+date: 2026-03-07
 tags:
   - agent
-  - agent-plugin
   - claude-code
 draft: false
 description: "Superpowers 是为编码智能体构建的完整软件开发工作流程，基于可组合的技能和初始指令，包括头脑风暴、TDD、代码审查和子代理驱动开发等环节。"

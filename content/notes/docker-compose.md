@@ -1,7 +1,8 @@
 ---
 title: docker-compose
+date: 2026-04-10
 tags:
-  - docker
+  - container
 draft: false
 description: docker compose 是一个用于定义和运行多容器 Docker 应用程序的工具。
 source:

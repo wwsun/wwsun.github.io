@@ -1,5 +1,6 @@
 ---
 title: 我的 Agent Skills Workflow
+date: 2026-06-08
 tags:
   - skills
 description: "常用 Agent Skill 清单与工作流参考。"

@@ -4,11 +4,10 @@ description: 很多人第一次用 NotebookLM，会出现一种“两极分化�
 source: https://mp.weixin.qq.com/s/M5Hb0oX-ExpiPT2xizE2Ig
 author:
   - "[[能力进化笔记]]"
-created: 2026-02-01
+date: 2026-02-01
 tags:
   - clippings
   - google
-  - notebooklm
   - learning
   - workflow
 ---

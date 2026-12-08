@@ -1,8 +1,9 @@
 ---
 title: get-shit-down
+date: 2026-04-13
 tags:
   - claude-code
-  - agent-plugin
+  - agent
 draft: false
 description: GSD 解决 Vibe Coding 质量不稳定的问题。它是让 Claude Code 变得可靠的上下文工程层。你只要描述想法，系统会自动提取它需要知道的一切，然后让 Claude Code 去干活。
 source: https://github.com/gsd-build/get-shit-done

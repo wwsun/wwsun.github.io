@@ -4,11 +4,11 @@ description: "一篇关于如何在一小时内重新审视人生目标、注意
 source: "https://x.com/thedankoe/article/2012956603297964167"
 author:
   - "[[DAN KOE@thedankoe·1月19日]]"
-created: 2026-01-20
+date: 2026-01-20
 tags:
   - clippings
   - productivity
-  - thinking
+  - reasoning
 ---
 
 You haven't experienced anything near what you're capable of.  

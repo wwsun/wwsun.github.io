@@ -4,11 +4,10 @@ description: 分析前沿实验室的经济学逻辑——为什么拥有基础�
 tags:
   - clippings
   - ai
-  - frontier-labs
   - economics
   - open-source
 source: https://www.emergingtrajectories.com/lh/frontier-lab-economics/
-created: 2026-07-21
+date: 2026-07-21
 ---
 
 ## Kimi K3、Qwen 3.8 与 Anthropic 的潜在瓦解

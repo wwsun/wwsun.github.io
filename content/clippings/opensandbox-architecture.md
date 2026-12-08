@@ -2,10 +2,10 @@
 title: OpenSandbox 架构
 description: "OpenSandbox 的整体架构：控制平面、运行时后端与沙箱内执行组件如何协作。"
 source: https://open-sandbox.ai/architecture/
-created: 2026-06-30
+date: 2026-06-30
 tags:
-  - sandbox
-  - ai-infrastructure
+  - agent
+  - ai
   - architecture
   - clippings
 ---

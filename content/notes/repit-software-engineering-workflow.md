@@ -1,5 +1,6 @@
 ---
 title: REPIT 研发工作流：从 Vibe Coding 到工业级 Agent 严谨工程交付
+date: 2026-10-27
 tags:
   - agent
   - workflow

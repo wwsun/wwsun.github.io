@@ -1,7 +1,8 @@
 ---
 title: 硬件级 SSH 密钥实战指南：告别磁盘私钥，全面转向安全飞地
+date: 2026-11-26
 tags:
-  - ssh
+  - network
   - security
   - macos
   - linux

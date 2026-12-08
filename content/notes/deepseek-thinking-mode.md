@@ -1,8 +1,9 @@
 ---
 title: DeepSeek 思考模式与 API 调用规范
+date: 2026-11-10
 tags:
-  - deepseek
-  - reasoning-model
+  - llm
+  - reasoning
   - prompt-engineering
   - agent
 description: 详解 DeepSeek 思考模式在不同 SDK 协议下的控制参数映射、输入输出参数兼容性、无工具与有工具场景下的多轮上下文拼接机制以及 400 避坑实践。

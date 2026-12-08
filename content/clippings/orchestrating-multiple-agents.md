@@ -3,7 +3,7 @@ title: Orchestrating multiple agents
 source: https://openai.github.io/openai-agents-js/guides/multi-agent/
 author:
   - "[[OpenAI Agents SDK]]"
-created: 2025-07-25
+date: 2025-07-25
 description: Coordinate the flow between several agents
 tags:
   - agent

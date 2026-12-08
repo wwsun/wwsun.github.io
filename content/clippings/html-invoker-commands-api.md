@@ -3,12 +3,9 @@ title: HTML 又变酷了：认识 Invoker Commands API
 description: 介绍新的 Invoker Commands API，用 commandFor / command 属性声明式地把行为赋给按钮，从而少写 JavaScript、把状态交还给浏览器
 tags:
   - clippings
-  - html
   - frontend
-  - web-platform
-  - browser-api
 source: https://dev.to/ale3oula/html-is-getting-cool-again-meet-the-invoker-commands-api-1367
-created: 2026-08-27
+date: 2026-08-27
 author: ale3oula
 ---
 

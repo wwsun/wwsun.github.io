@@ -4,7 +4,7 @@ description: 格雷格·布鲁克曼概述了OpenAI的战略转变以及将工�
 source: https://x.com/gdb/status/2019566641491963946
 author:
   - Greg Brockman
-created: 2026-02-06
+date: 2026-02-06
 tags:
   - ai-coding
   - clippings

@@ -3,11 +3,11 @@ title: 处理审批与用户输入 — Claude Agent SDK
 description: Claude Agent SDK 的 canUseTool 回调与 AskUserQuestion 工具完整指南，涵盖权限审批与澄清问题的检测、响应与实现。
 tags:
   - clippings
-  - claude-agent-sdk
+  - agent-sdk
   - agent
-  - permissions
+  - security
 source: https://code.claude.com/docs/en/agent-sdk/user-input
-created: 2026-08-26
+date: 2026-08-26
 author: Anthropic
 ---
 

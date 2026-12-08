@@ -2,8 +2,8 @@
 title: Vercel JSON Render
 date: 2026-03-31 11:00:00
 tags:
-  - ai-ui
-  - json-render
+  - design
+  - frontend
   - vercel
 draft: false
 description: Vercel JSON Render 采取让模型生成映射到预定义组件集的 JSON，而不是任意代码，从而提供安全受控的生成式 UI 渲染。

@@ -5,7 +5,7 @@ description: 快速、友好的文件搜索工具，find 的现代化替代品
 tags:
   - cli
   - dev-tools
-  - rust
+  - software-engineering
 source: https://github.com/sharkdp/fd
 ---
 

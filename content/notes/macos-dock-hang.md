@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Dock 进程假死导致鼠标悬浮转圈、点击无响应时的强制重启方法
 tags:
   - macos
-  - troubleshooting
+  - dev-tools
 ---
 
 ## 现象

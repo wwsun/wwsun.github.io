@@ -3,14 +3,9 @@ title: Deep Agents 引入动态子智能体——用代码编排替代工具调�
 description: LangChain 的 Deep Agents 推出动态子智能体，通过编程式编排（代码循环/分支/并发）替代工具调用式调度，实现大规模、确定性的智能体协同
 tags:
   - clippings
-  - ai-agent
-  - langchain
-  - deep-agents
-  - subagent
-  - orchestration
-  - rlm
+  - agent
 source: https://www.langchain.com/blog/introducing-dynamic-subagents-in-deep-agents
-created: 2026-07-07
+date: 2026-07-07
 ---
 
 ## Deep Agents 引入动态子智能体——用代码编排替代工具调用

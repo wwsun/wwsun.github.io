@@ -1,10 +1,10 @@
 ---
 title: 写作工具 Prompts
-created: 2025-12-11 14:49
+date: 2025-12-11 14:49
 description: 文本润色、语法纠错、重写与语气调整等写作辅助提示词合集
 source:
 tags:
-  - prompt
+  - prompt-engineering
 ---
 
 # Emojify

@@ -3,12 +3,11 @@ title: LangGraph 图工程三年实践
 description: LangGraph 创始人回顾三年图工程实践，探讨何时用图建模 Agent 系统、图与循环的关系、动态路由的价值，以及将 Agent 作为图节点编排的新模式。
 tags:
   - clippings
-  - langgraph
   - agent
-  - graph-engineering
+  - architecture
   - llm
 source: https://www.langchain.com/blog/3-years-of-graph-engineering-with-langgraph
-created: 2026-07-24
+date: 2026-07-24
 ---
 
 ## LangGraph 图工程三年实践

@@ -1,12 +1,12 @@
 ---
 title: 使用会话 — Claude Agent SDK
+date: 2026-08-31
 description: Claude Agent SDK 会话管理的完整指南，涵盖 continue、resume 和 fork 三种模式的选择和使用
 tags:
-  - claude-agent-sdk
+  - agent-sdk
   - clippings
-  - sessions
-  - typescript
-  - python
+  - javascript
+  - software-engineering
 source: https://code.claude.com/docs/en/agent-sdk/sessions
 ---
 

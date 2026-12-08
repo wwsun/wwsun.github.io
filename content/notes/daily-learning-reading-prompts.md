@@ -2,7 +2,7 @@
 title: 日常阅读和学习 Prompts
 date: 2026-02-06 10:43:08
 tags:
-  - prompt
+  - prompt-engineering
 draft: true
 description: 日常阅读和学习 Prompts
 source:

@@ -1,8 +1,9 @@
 ---
 title: 20 条喂给你的 Openclaw 的提示词
+date: 2026-03-12
 tags:
-  - openclaw
-  - prompt
+  - ai-coding
+  - prompt-engineering
 draft: false
 description: >-
   下面是一份我想用来“升级你”的 20 条提示词清单。把它们都读一遍，看看我们是否需要它们。1. SOUL.md —

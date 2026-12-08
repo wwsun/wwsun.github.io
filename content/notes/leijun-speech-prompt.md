@@ -1,7 +1,8 @@
 ---
 title: 雷军式演讲 prompt
+date: 2026-03-12
 tags:
-  - prompt
+  - prompt-engineering
 draft: false
 description: 雷军式演讲风格生成器
 source: https://gemini.google.com/app/a822e64c92e44339

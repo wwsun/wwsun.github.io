@@ -1,5 +1,6 @@
 ---
 title: 我如何使用 Claude Code
+date: 2026-03-04
 description: The research-plan-implement workflow I use to build software with Claude Code, and why I never let it write code until I've approved a written plan.
 source: https://boristane.com/blog/how-i-use-claude-code/
 author:

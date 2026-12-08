@@ -1,11 +1,11 @@
 ---
 title: Claude Agent Adaptive Thinking
+date: 2026-05-06
 tags:
   - agent
-  - claude
-  - sdk
+  - anthropic
+  - agent-sdk
   - reasoning
-  - thinking
 description: Claude adaptive thinking 的中文整理、迁移建议与 TypeScript 示例
 source: https://platform.claude.com/docs/en/build-with-claude/adaptive-thinking
 ---

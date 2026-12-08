@@ -1,6 +1,6 @@
 ---
 title: OpenCode
-created: 2026-01-12 19:46
+date: 2026-01-12 19:46
 source: https://github.com/anomalyco/opencode
 tags:
   - agent

@@ -1,9 +1,10 @@
 ---
 title: "Spotify 后台 Coding Agent：1,500+ PR 的工程化路径"
+date: 2026-11-26
 tags:
-  - ai-coding-agent
-  - agentic-ai
-  - developer-experience
+  - ai-coding
+  - agent
+  - dev-tools
   - software-engineering
 description: 拆解 Spotify 如何把后台编码智能体嵌入 Fleet Management，以可替换的 CLI 编排层完成大规模代码迁移，并在 1,500+ 个已合并 PR 后重新审视质量、安全与成本。
 source: https://engineering.atspotify.com/2025/11/spotifys-background-coding-agent-part-1

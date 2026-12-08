@@ -3,11 +3,11 @@ title: POPO Doc 集成：沙盒直连与主机代理的执行模型决策
 description: 一段关于 POPO Doc 集成应直连沙盒还是走主机代理的技术决策讨论，最终结论是走主机代理——因为沙盒有硬性架构边界、容器出网受限、且代理反而代码更少。
 tags:
   - clippings
-  - sandbox
+  - agent
   - architecture
   - security
 source: 内部技术讨论（无 URL）
-created: 2026-08-24
+date: 2026-08-24
 ---
 
 ## POPO Doc 集成：沙盒直连与主机代理的执行模型决策

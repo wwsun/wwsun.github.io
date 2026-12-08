@@ -3,11 +3,10 @@ title: Google Antigravity 集成 Gemini 3.6 Flash
 description: Gemini 3.6 Flash 在 Google Antigravity 中上线，编码和知识工作效率更高，输出 Token 消耗降低 17%
 tags:
   - clippings
-  - gemini
-  - google-antigravity
-  - ai-model
+  - google
+  - llm
 source: https://antigravity.google/blog/gemini-3-6-flash-in-google-antigravity
-created: 2026-07-22
+date: 2026-07-22
 ---
 
 ## Google Antigravity 集成 Gemini 3.6 Flash

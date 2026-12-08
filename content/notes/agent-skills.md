@@ -1,6 +1,6 @@
 ---
 title: Agent Skills
-created: 2025-12-19 16:27
+date: 2025-12-19 16:27
 source: https://code.claude.com/docs/zh-CN/skills
 tags:
   - agent

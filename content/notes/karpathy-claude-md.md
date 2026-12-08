@@ -1,5 +1,6 @@
 ---
 title: 受 Karpathy 启发的 CLAUDE.md
+date: 2026-04-28
 tags:
   - claude-code
 description: "Andrej Karpathy 关于 CLAUDE.md 的观点与项目级代理指令实践。"

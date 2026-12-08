@@ -3,15 +3,11 @@ title: 谁在害怕中国模型？
 description: Ben Thompson 深度分析中国开源模型（Kimi K3、Qwen3.8 Max）崛起的经济逻辑、地缘政治意义，以及美国前沿实验室应有的策略回应。
 tags:
   - clippings
-  - ai
-  - ai-economics
-  - open-source
-  - frontier-lab
-  - china-ai
-  - geopolitical
   - economics
+  - open-source
+  - tech-industry
 source: https://stratechery.com/2026/whos-afraid-of-chinese-models/
-created: 2026-07-21
+date: 2026-07-21
 ---
 
 ## 谁在害怕中国模型？

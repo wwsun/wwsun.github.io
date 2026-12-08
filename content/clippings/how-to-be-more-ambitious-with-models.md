@@ -3,11 +3,11 @@ title: 如何变得更有雄心：写给与模型协同的人类实践教程
 description: 来自 Claude 研发成员 Felix Rieseberg 的实践指南：从速度、高度、深度与广度四大维度重塑对 AI 模型的提问范式，打破自我效能感壁垒，让模型发挥极致潜能。
 tags:
   - clippings
-  - claude
+  - anthropic
   - prompt-engineering
   - productivity
 source: https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/
-created: 2026-10-13
+date: 2026-10-13
 author: Felix Rieseberg
 ---
 

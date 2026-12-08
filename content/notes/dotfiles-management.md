@@ -1,7 +1,8 @@
 ---
 title: 用 bare repo 管理 HOME 目录中的 dot files
+date: 2026-04-10
 tags:
-  - zsh
+  - cli
   - git
 draft: false
 description: "用 Git bare repo 管理 dotfiles 的初始化、别名与跨机器同步方法。"

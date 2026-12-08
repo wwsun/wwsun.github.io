@@ -5,7 +5,6 @@ description: 本地开发服务端口被占用（如 3000、7001、8080）时的
 tags:
   - cli
   - dev-tools
-  - troubleshooting
 ---
 
 在本地启动开发服务时，经常会遇到端口已被占用的错误（例如 `listen EADDRINUSE: address already in use :::7001`）。可以通过以下几种方式排查与解决：

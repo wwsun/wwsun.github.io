@@ -2,7 +2,6 @@
 title: LLM vs NLP
 tags:
   - llm
-  - nlp
 draft: false
 description: >-
   1. 继承关系：NLP 是 LLM 的“母体”从学术分类上讲，LLM（大语言模型）确实属于 NLP（自然语言处理）的一个子领域。 NLP

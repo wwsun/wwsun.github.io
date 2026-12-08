@@ -1,9 +1,10 @@
 ---
 title: Claude Agent Effort
+date: 2026-04-29
 tags:
   - agent
-  - claude
-  - sdk
+  - anthropic
+  - agent-sdk
   - reasoning
 description: Claude Agent SDK 中 effort 参数的中文翻译整理与选型建议
 source: https://platform.claude.com/docs/en/build-with-claude/effort

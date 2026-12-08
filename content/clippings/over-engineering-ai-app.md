@@ -3,12 +3,11 @@ title: 你的 AI 应用是否过度设计？7 个迹象与破解之道
 description: 剖析 AI 应用过度设计的 7 个典型迹象，并给出保持架构精简的实践清单，核心原则是"从能解决问题的最小技术栈开始"
 tags:
   - clippings
-  - ai-engineering
-  - llm
+  - ai
   - architecture
-  - over-engineering
+  - software-engineering
 source: https://dev.to/james_anderson_h/7-signs-youre-over-engineering-your-ai-app-and-how-to-stop-4gb
-created: 2026-08-24
+date: 2026-08-24
 author: James Anderson
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: 拆解 Codex 智能体循环
+date: 2026-02-11
 description: A technical deep dive into the Codex agent loop, explaining how Codex CLI orchestrates models, tools, prompts, and performance using the Responses API.
 source: https://openai.com/index/unrolling-the-codex-agent-loop/
 author:

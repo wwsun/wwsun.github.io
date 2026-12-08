@@ -1,8 +1,8 @@
 ---
 title: 使用 Vercel Sandbox 运行 Claude Agent SDK
 tags:
-  - claude
-  - sandbox
+  - anthropic
+  - agent
   - vercel
 draft: false
 description: >-

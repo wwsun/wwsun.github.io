@@ -1,7 +1,8 @@
 ---
 title: agent skills for nextjs
+date: 2026-06-17
 tags:
-  - nextjs
+  - frontend
   - skills
 description: agent skills for nextjs
 source: https://github.com/vercel/next.js/tree/canary/.agents/skills

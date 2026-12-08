@@ -5,9 +5,9 @@ tags:
   - clippings
   - agent-sdk
   - claude-code
-  - agent-loop
+  - agent
 source: https://code.claude.com/docs/en/agent-sdk/agent-loop
-created: 2026-07-06
+date: 2026-07-06
 ---
 
 ## Agent Loop 的工作原理

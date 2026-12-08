@@ -3,13 +3,11 @@ title: Superpowers 6 —— 更快、更省、更强
 description: Superpowers 6 发布，通过 Fable 自动化研究将构建速度提升 50%、Token 消耗降低 60%
 tags:
   - clippings
-  - ai-agent
-  - coding-agent
-  - superpowers
-  - llm
-  - cost-optimization
+  - agent
+  - ai-coding
+  - skills
 source: https://blog.fsck.com/2026/06/15/Superpowers-6/
-created: 2026-07-07
+date: 2026-07-07
 ---
 
 ## Superpowers 6 —— 更快、更省、更强

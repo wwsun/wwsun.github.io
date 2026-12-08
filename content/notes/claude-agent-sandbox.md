@@ -1,7 +1,8 @@
 ---
 title: Claude Agent Sandbox
+date: 2026-03-12
 tags:
-  - sandbox
+  - agent
   - vercel
 draft: false
 description: Claude Agent SDK 与传统的无状态 LLM API 不同，它维护对话状态并在持久化环境中执行命令，本文涵盖生产环境下代理的架构、托管注意事项和最佳实践。

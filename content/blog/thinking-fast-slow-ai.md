@@ -1,7 +1,7 @@
 ---
 title: 思考——快、慢与 AI
 tags:
-  - thinking
+  - reasoning
   - ai
 draft: false
 description: "从思考的快与慢两套系统出发，讨论人类直觉与 AI 推理的相似与差异。"

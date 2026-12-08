@@ -2,7 +2,7 @@
 title: release-it
 date: 2026-02-02 17:12:18
 tags:
-  - npm
+  - javascript
 draft: false
 description: Automate versioning and package publishing
 source: https://github.com/release-it/release-it

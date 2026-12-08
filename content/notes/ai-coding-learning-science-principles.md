@@ -1,13 +1,13 @@
 ---
-title: "AI 辅助编码中的学习科学原理"
+title: "AI 辅助编码中的学习科学与 Learning Opportunities 插件"
 tags:
-  - learning-science
-  - ai-assisted-coding
-  - cognitive-psychology
-  - skill-development
-description: "整理自 Learning Opportunities 项目的 PRINCIPLES.md，系统梳理 AI 编码中需要警惕的学习陷阱及应对策略"
+  - learning
+  - ai-coding
+  - claude-code
+  - skills
+description: "整理自 Learning Opportunities 项目的 PRINCIPLES.md，梳理 AI 编码中的学习陷阱与应对策略，并附插件安装与使用指南"
 source: "https://github.com/DrCatHicks/learning-opportunities"
-created: 2026-05-15
+date: 2026-05-15
 ---
 
 ## 概述
@@ -247,9 +247,59 @@ mindmap
 
 ---
 
+## Learning Opportunities：把原理做成插件
+
+> [!tip] 一句话定位
+> 在 [[claude-code|Claude Code]] 里装一个「学习教练」：完成架构性工作后，它会主动问「要不要花 10-15 分钟做一个学习练习？」
+
+Learning Opportunities 是心理科学家 Dr. Cat Hicks 基于上述学习科学原理开发的 [[claude-code|Claude Code]] / Codex 插件市场，用刻意练习对冲「产出很多、学到的很少」的陷阱。
+
+### 安装
+
+```bash
+# Claude Code
+/plugin marketplace add https://github.com/DrCatHicks/learning-opportunities.git
+/plugin install learning-opportunities@learning-opportunities
+/plugin install learning-opportunities-auto@learning-opportunities   # 可选：commit 后自动提醒
+/plugin install orient@learning-opportunities                        # 可选：新仓库学习路径
+
+# Codex
+codex plugin marketplace add https://github.com/DrCatHicks/learning-opportunities.git
+```
+
+### 三个插件
+
+| 插件                          | 作用                                               |
+| ----------------------------- | -------------------------------------------------- |
+| `learning-opportunities`      | 核心学习练习引擎，按触发条件主动提问               |
+| `learning-opportunities-auto` | 每次 `git commit` 后自动发出学习提示               |
+| `orient`                      | 接手新仓库时生成 `orientation.md` 与代码库学习路径 |
+
+### 六种练习类型
+
+| 练习           | 提问方式                                   | 学习原理            |
+| -------------- | ------------------------------------------ | ------------------- |
+| 预测→观察→反思 | 「你觉得这个中间件收到请求后会发生什么？」 | 前测效应 + 生成效应 |
+| 生成→对比      | 「在我展示实现之前，你先画一下」           | 生成效应            |
+| 追踪执行路径   | 「请求到这一步，接下来经过哪个函数？」     | 主动加工            |
+| 调试分析       | 「这段代码有 bug，问题出在哪？」           | 错误分析 + 动态测试 |
+| 教我一遍       | 「假设我是新人，解释一下这个模块」         | 检索练习            |
+| 回顾检查       | 「上次做的 X，你还记得关键设计吗？」       | 间隔效应            |
+
+### 关键设计：硬停止
+
+提问后 Claude 会立即停止输出，不给提示、不给示例答案——这是「必要难度」原则的直接实现，与模型默认「总是给完整答案」的行为相反。
+
+### 使用建议
+
+- 在项目级 CLAUDE.md 里写清技术背景，练习起点更精准
+- 触发条件与抑制次数都可以按 `SKILL.md` 调整
+- 团队推广时可配合作者的 [MEASURE-THIS.md](https://github.com/DrCatHicks/learning-opportunities/blob/main/learning-opportunities/docs/MEASURE-THIS.md) 量表
+
+> 项目：<https://github.com/DrCatHicks/learning-opportunities> · 配套：[learning-goal](https://github.com/DrCatHicks/learning-goal) · 作者：Dr. Cat Hicks，研究软件团队的心理学家
+
 ## 相关笔记
 
-- [[learning-opportunities|Learning Opportunities 项目调研]]
 - 可迁移设计模式：**停顿等待输入**、**渐进式去脚手架**、**预测→观察→反思循环**
 
 ## 参考文献

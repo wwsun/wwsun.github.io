@@ -4,10 +4,9 @@ description: Chris Coyier 宣布 CodePen 2.0 发布，分享上线首周的几�
 tags:
   - clippings
   - frontend
-  - codepen
-  - web-development
+  - design
 source: https://chriscoyier.net/2026/07/30/codepen-2-0/
-created: 2026-07-31
+date: 2026-07-31
 author: Chris Coyier
 ---
 

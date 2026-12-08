@@ -3,12 +3,11 @@ title: GitHub Copilot CLI 自动驾驶模式详解
 description: GitHub Copilot CLI 的自动驾驶模式允许它在任务中自主工作，执行多个步骤直到任务完成。
 tags:
   - clippings
-  - github-copilot
+  - copilot
   - cli
-  - ai-agent
-  - autopilot
+  - agent
 source: https://docs.github.com/en/copilot/concepts/agents/copilot-cli/autopilot
-created: 2026-07-23
+date: 2026-07-23
 ---
 
 ## GitHub Copilot CLI 自动驾驶模式详解

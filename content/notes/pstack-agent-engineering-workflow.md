@@ -1,11 +1,11 @@
 ---
 title: pstack 深度解析：工程化严谨 Coding Agent 的架构、剧本与工作流
+date: 2026-10-27
 tags:
   - agent
-  - cursor
   - claude-code
   - workflow
-  - skill
+  - skills
 description: 深度剖析 Lauren Tan (poteto) 为 Cursor / Claude Code 设计的严谨 Agent 工程框架 pstack，提炼 poteto-mode 状态机、24 个技能、22 个剧本、23 项工程原则与多模型对抗性审查的最佳实践。
 source: https://flaviocopes.com/pstack/
 ---

@@ -1,10 +1,10 @@
 ---
 title: 第 1 章：为什么需要评测——给黑箱打分
+date: 2026-09-03
 tags:
   - learning
-  - llm-benchmark
-  - llm
   - benchmark
+  - llm
 description: LLM 是几千亿参数的统计黑箱，内部不可拆解，只能靠外部测量判断好坏。本章讲评测的动机：为什么宣传不可信、考试式测量从何而来、以及「分数」在模型生态里扮演的角色。
 ---
 

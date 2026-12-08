@@ -3,12 +3,11 @@ title: Anthropic 关于开源权重模型的立场
 description: Anthropic CEO Dario Amodei 就开源权重模型争议发表正式声明，澄清公司从未主张禁止开源模型，并提出三项应对国家安全风险的措施
 tags:
   - clippings
-  - ai
   - open-source
   - policy
-  - safety
+  - security
 source: https://www.anthropic.com/news/position-open-weights-models
-created: 2026-07-28
+date: 2026-07-28
 author: Dario Amodei
 ---
 

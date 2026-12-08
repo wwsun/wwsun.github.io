@@ -3,11 +3,10 @@ title: 2026 年，工程师为何仍然被需要
 description: 一位 CTO 对 AI 智能体时代工程师价值的反思：真正难以替代的不是知识，而是亲历经验塑造的问题定义、判断力、品味与直觉。
 tags:
   - clippings
-  - ai-agent
+  - agent
   - software-engineering
-  - engineering-culture
 source: https://x.com/shaharglazner/article/2119796029256032278
-created: 2026-11-13
+date: 2026-11-13
 author: shaharglazner
 ---
 

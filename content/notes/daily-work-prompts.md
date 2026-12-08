@@ -1,10 +1,10 @@
 ---
 title: 日常工作 Prompts
-created: 2025-12-17 16:19
+date: 2025-12-17 16:19
 description: 问题拆解、阅读素材筛选与日常办公提效提示词合集
 source: https://www.latepost.com/news/dj_detail?id=3278
 tags:
-  - prompt
+  - prompt-engineering
 ---
 
 基本结构：将指令拆分为「角色」「目标」「输入」「输出」「约束」「示例」6 个模块，结构更清晰。

@@ -1,5 +1,6 @@
 ---
 title: GitHub Copilot CLI 最佳实践
+date: 2026-04-23
 tags:
   - copilot
   - cli

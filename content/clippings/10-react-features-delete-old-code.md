@@ -3,9 +3,7 @@ title: 2026 年让你删掉旧代码的 10 个 React 特性
 description: 作者逐一实测 React 19.3 与浏览器新特性，列出 10 个可以删除的老旧 React 代码模式
 tags:
   - translation
-  - react
   - frontend
-  - react-server-components
 source: https://blog.logrocket.com/react-2026-features-delete-old-code/
 date: 2026-10-16
 author: Chizaram Ken

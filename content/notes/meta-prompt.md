@@ -1,10 +1,10 @@
 ---
 title: Meta Prompt（元提示词）
-created: 2025-12-26 09:46
+date: 2025-12-26 09:46
 description: 通过向 AI 提问「我应该问你什么问题」快速启动新主题学习的元提示词
 source:
 tags:
-  - prompt
+  - prompt-engineering
 ---
 
 > 我想深入了解 或者系统学习 或者熟练掌握某某某 我应该问你什么问题 请给我列出10个 15个也行

@@ -1,9 +1,10 @@
 ---
 title: 高效管理成本 - Claude Code 文档翻译
+date: 2026-08-31
 description: Claude Code 成本管理指南中文翻译，涵盖用量追踪、团队成本管理和降低 Token 消耗的策略
 tags:
   - claude-code
-  - cost-management
+  - llm
   - clippings
 source: https://code.claude.com/docs/en/costs
 ---

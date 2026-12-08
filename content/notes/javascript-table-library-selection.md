@@ -1,10 +1,10 @@
 ---
 title: JavaScript 表格库选型：按任务而不是按速度
+date: 2026-12-07
 tags:
   - frontend
   - javascript
   - performance
-  - react
 description: 基于九套同数据表格测评，按小表、大表、可编辑表和 React 自建场景选择 JavaScript 表格库，并识别速度以外的真实成本
 source: https://datahub.io/blog/javascript-table-library-bakeoff
 ---

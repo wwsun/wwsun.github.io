@@ -1,10 +1,10 @@
 ---
 title: AI 采用阶段：从一个人盯着到组织编排
+date: 2026-12-07
 tags:
-  - agentic-workflow
-  - ai-coding-agent
-  - engineering-culture
-  - sdlc
+  - workflow
+  - ai-coding
+  - software-engineering
 description: 用五阶段模型说明 AI coding 的瓶颈如何从访问权限、人的注意力，逐步转移到验证信任、决策吞吐和领域自动化
 source: https://claude.ai/artifact/QhDZmzvWmorjQD65d1Emxa
 ---

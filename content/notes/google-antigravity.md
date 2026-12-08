@@ -1,6 +1,6 @@
 ---
 title: Google Antigravity
-created: 2026-01-12 18:00
+date: 2026-01-12 18:00
 source:
 tags:
   - google

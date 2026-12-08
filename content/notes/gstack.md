@@ -1,9 +1,10 @@
 ---
 title: gstack
+date: 2026-04-13
 tags:
   - claude-code
-  - agent-plugin
-  - gstack
+  - agent
+  - skills
 draft: false
 description: gstack 是 Y Combinator CEO Garry Tan 开源的 Claude Code 技能集合，将 Claude Code 转变为虚拟工程团队。
 source: https://github.com/garrytan/gstack

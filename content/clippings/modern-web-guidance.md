@@ -3,14 +3,10 @@ title: 如何用 Modern Web Guidance 阻止 AI 编码智能体写出过时代码
 description: Google Chrome 团队推出的 Modern Web Guidance，通过注入专家审核的现代 Web 标准指导，让 AI 智能体生成符合 2025 年浏览器能力的代码
 tags:
   - clippings
-  - ai-coding-agent
-  - web-development
-  - modern-web-guidance
-  - browser-api
-  - css
-  - google-chrome
+  - ai-coding
+  - frontend
 source: https://www.freecodecamp.org/news/how-to-stop-your-ai-coding-agent-from-writing-outdated-code-with-modern-web-guidance/
-created: 2026-07-07
+date: 2026-07-07
 ---
 
 ## 如何用 Modern Web Guidance 阻止 AI 编码智能体写出过时代码

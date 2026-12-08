@@ -1,10 +1,11 @@
 ---
 title: "动态工作流：大规模编排子代理 — Claude Code 文档"
+date: 2026-08-31
 description: "Claude Code 工作流功能完整翻译，涵盖何时使用工作流、运行内置工作流、让 Claude 编写工作流、管理运行等。"
 tags:
   - claude-code
-  - workflows
-  - subagents
+  - workflow
+  - agent
   - clippings
 source: "https://code.claude.com/docs/en/workflows"
 ---

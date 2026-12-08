@@ -3,9 +3,8 @@ title: VS Code Workspace 指定 TypeScript 版本
 date: 2026-10-21
 description: 如何让 VS Code 使用项目本地安装的 TypeScript 而非内置版本，保证团队协作一致性
 tags:
-  - vscode
-  - typescript
   - dev-tools
+  - javascript
 ---
 
 ## 概述

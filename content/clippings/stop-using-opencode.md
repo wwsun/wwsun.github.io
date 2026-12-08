@@ -3,12 +3,11 @@ title: 停止使用 OpenCode
 description: 开发者 wren 对开源 AI 编程智能体 OpenCode 的全面批判——从缓存失效、上下文裁剪到安全漏洞，逐个拆解其设计与实现缺陷
 tags:
   - clippings
-  - ai-coding-agent
-  - opencode
+  - ai-coding
   - security
   - llm
 source: https://wren.wtf/shower-thoughts/stop-using-opencode/
-created: 2026-07-21
+date: 2026-07-21
 ---
 
 ## 停止使用 OpenCode

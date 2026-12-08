@@ -5,10 +5,8 @@ tags:
   - clippings
   - ai
   - career
-  - programming-jobs
-  - junior-developers
 source: https://seldo.com/posts/ai-has-torched-the-market-for-junior-programmers/
-created: 2026-07-06
+date: 2026-07-06
 ---
 
 ## AI 已经烧毁了初级程序员的就业市场

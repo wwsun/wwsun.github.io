@@ -4,13 +4,11 @@ source: "https://www.bestblogs.dev/article/9ba3fc"
 author:
   - "[[AINLP]]"
 published: 2025-08-19
-created: 2025-08-21
+date: 2025-08-21
 description: "深入解析了字节跳动开源的多智能体协同框架 DeerFlow 的架构、核心 Agent 职责及数据流转逻辑，并提炼了关键 Prompt 设计。"
 tags:
   - clippings
-  - ai-agent
-  - agent-architecture
-  - orchestration
+  - agent
   - prompt-engineering
 ---
 

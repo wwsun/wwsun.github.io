@@ -4,10 +4,10 @@ source: https://www.reddit.com/r/ClaudeCode/comments/1oivs81/claude_code_is_a_be
 author:
   - "[[JokeGold5455]]"
 published: 2025-10-29
-created: 2025-11-03
+date: 2025-11-03
 description: "六个月重度使用 Claude Code 的经验总结，涵盖工作流、上下文管理与常见陷阱。"
 tags:
-  - claude
+  - anthropic
   - clippings
 ---
 

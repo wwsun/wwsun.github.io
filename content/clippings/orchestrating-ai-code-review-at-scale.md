@@ -3,13 +3,11 @@ title: 大规模构建 CI 原生 AI 代码审查系统：Cloudflare 实战架构
 description: Cloudflare 揭秘其基于 OpenCode、Bun 与 GitLab CI 构建的 CI 原生 AI 代码审查体系。系统采用多专家协作与 Coordinator 仲裁架构，配合风险分级模型路由、自愈式熔断器（Circuit Breaker）与双层 Prompt 缓存，在处理数万个 MR 的同时实现严苛阻断与秒级交付。
 tags:
   - clippings
-  - cloudflare
-  - ai-code-review
   - devops
+  - code-review
   - llm
-  - software-engineering
 source: https://blog.cloudflare.com/ai-code-review
-created: 2026-04-20
+date: 2026-04-20
 author: Ryan Skidmore
 ---
 

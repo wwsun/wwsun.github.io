@@ -5,8 +5,7 @@ tags:
   - clippings
   - ai-coding
   - security
-  - lovable
-  - accessibility
+  - frontend
 source: https://www.freecodecamp.org/news/how-to-use-lovable-responsibly/
 date: 2026-09-18
 author: Eva J Patel

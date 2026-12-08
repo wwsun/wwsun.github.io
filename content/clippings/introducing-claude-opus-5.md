@@ -3,11 +3,10 @@ title: Claude Opus 5 发布
 description: Anthropic 发布 Claude Opus 5 模型，以 Opus 4.8 一半价格接近 Fable 5 前沿智能水平，在编码和知识工作评测中达到新 SOTA
 tags:
   - clippings
-  - claude
+  - anthropic
   - llm
-  - ai-model
 source: https://www.anthropic.com/news/claude-opus-5
-created: 2026-07-28
+date: 2026-07-28
 author: Anthropic
 ---
 

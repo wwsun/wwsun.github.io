@@ -1,5 +1,6 @@
 ---
 title: 番外：现代 LLM 的工程魔法
+date: 2026-09-03
 tags:
   - learning
   - llm

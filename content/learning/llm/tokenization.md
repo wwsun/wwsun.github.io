@@ -1,5 +1,6 @@
 ---
 title: 第 2 章：分词——把文字切成模型能吃的块
+date: 2026-09-03
 tags:
   - learning
   - llm

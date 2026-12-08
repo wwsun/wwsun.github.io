@@ -4,10 +4,10 @@ source: https://www.claudecode101.com/zh/tutorial/workflows/explore-plan-code
 author:
   - "[[Claude Code 教程中心]]"
 published: 2025-07-19
-created: 2025-11-03
+date: 2025-11-03
 description: Claude Code 最通用和有效的工作流程模式
 tags:
-  - claude
+  - anthropic
   - clippings
 ---
 
@@ -76,6 +76,14 @@ tags:
 5. **测试策略** - 如何验证功能
 
 **示例输出** ：
+
+### 规划产物
+
+一次完整的规划会产出三份文件：
+
+- 计划：执行摘要、阶段、任务、风险、成功指标与时间线
+- 上下文：收集到的项目背景与结构分析
+- 任务清单：按优先级拆分的可执行任务
 
 ### 第三步：编码阶段
 

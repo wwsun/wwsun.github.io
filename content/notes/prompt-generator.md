@@ -1,10 +1,10 @@
 ---
 title: Prompt Generator
-created: 2025-12-26 10:01
+date: 2025-12-26 10:01
 description: 使用推理模型与 Claude 为 Agent 生成结构化指令的元提示词
 source:
 tags:
-  - prompt
+  - prompt-engineering
 ---
 
 ## 使用推理模型为 Agent 生成指令

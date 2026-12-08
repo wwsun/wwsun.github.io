@@ -1,5 +1,6 @@
 ---
 title: 来自 Codex 官方团队的分享：如何把 Codex 用到极致
+date: 2026-05-26
 description: 大多数开发者最初使用编程智能体，是为了写代码：检查仓库、生成 diff、跑测试、开 pull request。
 source: https://x.com/jxnlco/status/2057153744630890620
 author:
@@ -9,7 +10,6 @@ tags:
   - codex
   - openai
   - ai-coding
-  - best-practices
 ---
 
 作者：jason (@jxnlco)  

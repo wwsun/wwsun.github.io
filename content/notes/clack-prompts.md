@@ -1,5 +1,6 @@
 ---
 title: Clack - 现代、灵活、强大的 CLI 界面库
+date: 2026-03-19
 tags:
   - cli
 draft: false

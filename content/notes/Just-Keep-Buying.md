@@ -1,7 +1,8 @@
 ---
 title: 《持续买入》读书笔记
+date: 2026-02-09
 tags:
-  - reading-note
+  - learning
 draft: false
 description: 持续买入
 source:

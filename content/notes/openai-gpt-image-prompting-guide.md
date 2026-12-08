@@ -1,10 +1,11 @@
 ---
 title: OpenAI GPT 图像生成模型提示工程指南
+date: 2026-10-27
 tags:
-  - ai-art
+  - design
   - openai
-  - prompt
-  - multimodal
+  - prompt-engineering
+  - llm
 description: 深度解析 OpenAI 官方 GPT 图像生成模型（以 gpt-image-2 为核心）提示工程指南，涵盖核心参数、结构化提示词模板、文生图高阶技法及多图参考/局部精密编辑（虚拟试衣、线稿渲染、风格迁移、透明背景与角色一致性）的生产级最佳实践。
 source: https://developers.openai.com/cookbook/examples/multimodal/image-gen-models-prompting-guide
 ---

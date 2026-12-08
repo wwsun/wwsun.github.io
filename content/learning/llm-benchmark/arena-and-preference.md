@@ -1,10 +1,10 @@
 ---
 title: 第 3 章：竞技场与人类偏好——让用户当裁判
+date: 2026-09-03
 tags:
   - learning
-  - llm-benchmark
-  - llm
   - benchmark
+  - llm
 description: Chatbot Arena 用匿名投票让用户比较两个模型，再用 Elo 评分排出名次。本章讲投票机制、Elo 与置信区间的原理，以及偏好评测为什么能捕捉到考试测不到的东西。
 ---
 

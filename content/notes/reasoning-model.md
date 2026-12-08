@@ -1,6 +1,6 @@
 ---
 title: Reasoning Model
-created: 2026-01-08 17:10
+date: 2026-01-08 17:10
 source:
 tags:
   - ai

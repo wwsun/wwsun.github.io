@@ -2,13 +2,11 @@
 title: Claude Cowork 入门指南
 description: Anthropic 官方支持文档的完整中文翻译，涵盖 Claude Cowork 的可用性、核心能力、任务执行机制、安装设置、权限安全、使用限制及故障排查等内容。
 tags:
-  - claude-cowork
-  - ai-agent
-  - claude-desktop
-  - clippings
   - anthropic
+  - agent
+  - clippings
 source: https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork
-created: 2026-06-02
+date: 2026-06-02
 ---
 
 本文介绍如何使用 **Claude Cowork**，它将 Claude Code 的智能体能力引入 Claude Desktop，用于编程之外的知识工作。

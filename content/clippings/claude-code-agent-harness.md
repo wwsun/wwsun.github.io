@@ -4,11 +4,10 @@ description: 通过专业化子智能体、门控流水线、MCP 遥测和持久
 tags:
   - clippings
   - claude-code
-  - agent
   - mcp
   - devops
 source: https://blog.logrocket.com/building-an-agent-harness-with-claude-code/
-created: 2026-07-22
+date: 2026-07-22
 ---
 
 ## 使用 Claude Code 构建 Agent 编排框架

@@ -1,10 +1,10 @@
 ---
 title: State of LLMs 2026 RLVR, GRPO, Inference Scaling
+date: 2026-02-07
 tags:
   - clippings
   - llm
-  - rlvr
-  - inference-scaling
+  - reasoning
 draft: false
 description: State of LLMs 2026 RLVR, GRPO, Inference Scaling
 source: https://www.youtube.com/watch?v=K5WPr5dtne0

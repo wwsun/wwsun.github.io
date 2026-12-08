@@ -3,12 +3,10 @@ title: 让你的数据为 Agentic AI 做好准备
 description: Pramod Sadalage 与 Prem Chandrasekaran 阐述数据层如何决定智能体 AI 的成败：通过数据契约、可追溯性、上下文层与可操作的访问模式，把原本依赖人类分析师直觉的隐性工作，显式地构建进数据架构本身。
 tags:
   - clippings
-  - agentic-ai
-  - data-architecture
-  - data-contracts
-  - semantic-layer
+  - agent
+  - architecture
 source: https://martinfowler.com/articles/making-data-ready-for-agentic-ai.html
-created: 2026-09-01
+date: 2026-09-01
 author: Pramod Sadalage & Prem Chandrasekaran
 ---
 

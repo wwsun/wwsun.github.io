@@ -1,10 +1,10 @@
 ---
 title: Gemini Deep Research Prompt
-created: 2026-01-13 19:42
+date: 2026-01-13 19:42
 description: Gemini Pro 深度研究提示词结构说明与实战示例
 source:
 tags:
-  - prompt
+  - prompt-engineering
 ---
 
 ## 说明

@@ -4,11 +4,11 @@ source: https://www.anthropic.com/engineering/claude-code-best-practices
 author:
   - "[[@AnthropicAI]]"
 published: 2025-04-18
-created: 2025-09-12
+date: 2025-09-12
 description: A blog post covering tips and tricks that have proven effective for using Claude Code across various codebases, languages, and environments.
 tags:
   - agent
-  - claude
+  - anthropic
   - clippings
 ---
 

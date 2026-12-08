@@ -4,12 +4,11 @@ description: 这期播客的两位主角是Cat和Boris，他们是Claude Code的
 source: https://mp.weixin.qq.com/s/px9RtXWOsT2QUOc9Rvc6cg
 author:
   - "[[loonggg]]"
-created: 2026-01-26
+date: 2026-01-26
 tags:
   - clippings
   - claude-code
-  - ai-agent
-  - agent-architecture
+  - agent
 ---
 
 原创 loonggg _2025年12月8日 11:30_

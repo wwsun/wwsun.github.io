@@ -1,8 +1,9 @@
 ---
 title: Fake random japan address
+date: 2026-02-27
 tags:
   - macos
-  - shell
+  - cli
 draft: false
 description: >-
   sometimes you need a faked address, you can use this generatorTranslated

@@ -3,12 +3,11 @@ title: eve — Vercel 开源的智能体框架
 description: Vercel 正式发布 eve，一个内置持久化执行、沙盒计算、人工审批、多渠道支持、追踪和测评的智能体框架，让构建生产级智能体像定义文件一样简单。
 tags:
   - clippings
-  - agent-framework
-  - eve
+  - agent
   - vercel
   - open-source
 source: https://vercel.com/blog/introducing-eve
-created: 2026-07-06
+date: 2026-07-06
 ---
 
 ## eve — Vercel 开源的智能体框架

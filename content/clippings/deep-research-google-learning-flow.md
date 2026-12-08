@@ -4,13 +4,12 @@ source: "https://www.playpcesor.com/2025/05/deep-research-google-6.html"
 author:
   - "[[Esor Huang]]"
 published: 2025-05-19
-created: 2025-05-27
+date: 2025-05-27
 description: "分享各種行動工作技巧、雲端生活應用，善用數位工具改變你我的工作效率與生活品質。"
 tags:
   - clippings
   - learning
-  - google-ai
-  - productivity
+  - google
   - workflow
 ---
 

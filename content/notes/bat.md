@@ -1,5 +1,6 @@
 ---
 title: bat -- 支持 git 集成和语法高亮的 cat
+date: 2026-06-23
 tags:
   - github
 description: "bat 的语法高亮、Git 集成与主题配置速查。"

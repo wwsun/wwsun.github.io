@@ -1,7 +1,8 @@
 ---
 title: Claude design system prompt
+date: 2026-04-28
 tags:
-  - prompt
+  - prompt-engineering
 description: Claude 前端与设计制品（HTML/UI/演示文稿/原型）系统提示词全文
 source: https://github.com/elder-plinius/CL4R1T4S/blob/main/ANTHROPIC/Claude-Design-Sys-Prompt.txt
 ---

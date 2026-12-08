@@ -1,7 +1,8 @@
 ---
 title: Thinking in age 35
+date: 2026-02-06
 tags:
-  - thinking
+  - reasoning
 draft: false
 description: >-
   财务和技术技术复盘： AI Agent 工程化、低代码、稳定性、可观测。财务复盘：

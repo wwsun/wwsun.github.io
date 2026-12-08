@@ -1,5 +1,6 @@
 ---
 title: 高对比度动画片的危害
+date: 2026-03-13
 tags:
   - parenting
 draft: false

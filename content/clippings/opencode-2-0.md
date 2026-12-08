@@ -3,9 +3,9 @@ title: OpenCode 2.0
 description: OpenCode 2.0 发布公告——统一后台服务、全新 API、Code Mode、后台子智能体、插件体系与 SDK
 tags:
   - translation
-  - ai-agent
-  - coding-agent
-  - developer-tools
+  - agent
+  - ai-coding
+  - dev-tools
 source: https://anoma.ly/notes/opencode-2-0/
 date: 2026-10-16
 author: Anomaly

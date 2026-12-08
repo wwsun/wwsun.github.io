@@ -4,11 +4,10 @@ description: Claude Code 利用 Git Worktree 实现会话隔离，多个并行�
 tags:
   - clippings
   - claude-code
-  - git-worktree
-  - agent
-  - devtools
+  - git
+  - dev-tools
 source: https://code.claude.com/docs/en/worktrees
-created: 2026-07-24
+date: 2026-07-24
 ---
 
 ## 使用 Worktree 并行运行会话

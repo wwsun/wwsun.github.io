@@ -1,6 +1,6 @@
 ---
 title: grep
-created: 2025-12-18 09:52
+date: 2025-12-18 09:52
 source:
 tags:
   - linux

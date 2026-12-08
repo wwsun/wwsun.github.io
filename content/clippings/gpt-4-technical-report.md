@@ -1,13 +1,11 @@
 ---
 title: AI 论文精读：GPT-4 技术报告
+date: 2026-08-31
 description: 翻译自 freeCodeCamp 的 AI Paper Review 系列，深入解读 OpenAI 2023 年发布的 GPT-4 技术报告，涵盖可预测扩展、多模态学习、RLHF 对齐、基准测试、安全风险等核心主题。
 tags:
-  - ai-paper-review
-  - gpt-4
+  - ai
   - llm
-  - multimodal
-  - alignment
-  - rlhf
+  - security
   - clippings
 source: https://www.freecodecamp.org/news/ai-paper-review-gpt-4-technical-report/
 ---

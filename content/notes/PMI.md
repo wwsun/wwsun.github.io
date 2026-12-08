@@ -1,9 +1,9 @@
 ---
 title: PMI (制造业采购经理指数)
+date: 2026-03-04
 tags:
-  - economic-indicators
-  - financial
-  - macro-economy
+  - economics
+  - finance
 draft: false
 description: 制造业采购经理指数 (PMI) 是宏观经济的“晴雨表”。本文深入解析 PMI 的核心定义、计算逻辑、关键分项指标及其对经济趋势的预判作用。
 source:

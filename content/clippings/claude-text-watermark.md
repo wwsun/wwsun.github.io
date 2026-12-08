@@ -4,11 +4,10 @@ description: Anthropic 官方解读 Claude 文本水印机制——基于 SynthI
 tags:
   - clippings
   - anthropic
-  - watermark
-  - ai-regulation
+  - policy
   - llm
 source: https://www.anthropic.com/news/claude-text-watermark
-created: 2026-08-20
+date: 2026-08-20
 author: Anthropic
 ---
 

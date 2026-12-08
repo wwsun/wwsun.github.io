@@ -1,5 +1,6 @@
 ---
 title: Claude Code with Vercel AI Gateway
+date: 2026-02-27
 tags:
   - claude-code
   - vercel

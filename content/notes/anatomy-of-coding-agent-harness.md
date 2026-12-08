@@ -1,9 +1,9 @@
 ---
 title: 现代 Coding Agent Harness 解剖：以 Claude Code 为例
+date: 2026-10-21
 tags:
   - agent
   - claude-code
-  - harness
   - context-engineering
 description: 基于斯坦福《The Modern Software Developer》课程实录（Mihail Eric 主讲），通过网络抓包拆解 Claude Code 的底层请求结构，系统剖析 Tool Lists、System Prompt、Memory、CLAUDE.md、Plan Mode、Skills、Subagents 与 Compaction 的工程设计哲学。
 source: https://themodernsoftware.dev/materials/9-24-26-transcript.txt
@@ -84,7 +84,7 @@ Anthropic 团队通过后训练（Post-training）让模型针对这 ~40 个原�
 
 ### 3. `CLAUDE.md` 与 `AGENTS.md`：警惕“指令过拟合”
 
-- **定位**：如果说 System Prompt 是 Harness 控制的静态护栏，那么 [[claude-md]] / [[agents-md]] 就是**用户可控的系统提示词对等物**。在抓包 Trace 中，它被 Harness 包装在 `<system-reminder>` 中塞入第一条 User 消息顶部，并声明：`these instructions override default behavior and must be followed exactly as written`。
+- **定位**：如果说 System Prompt 是 Harness 控制的静态护栏，那么 [[claude-md-guide]] / [[agents-md]] 就是**用户可控的系统提示词对等物**。在抓包 Trace 中，它被 Harness 包装在 `<system-reminder>` 中塞入第一条 User 消息顶部，并声明：`these instructions override default behavior and must be followed exactly as written`。
 - **生态收敛**：业界基本已围绕 `AGENTS.md` 达成通用标准，Claude Code 目前也已支持将 `CLAUDE.md` 软链接（symlink）到 `AGENTS.md`。
 - **编写反模式（Overconstraining）**：许多开发者误以为往 `CLAUDE.md` 里塞入越多的代码片段和死板规则越好。实际上，**写得过多会过度约束（Overconstrain）模型，导致模型“过拟合”于你的局部指令**，丧失自主推理弹性。最佳实践是保持极简：只放项目高频核心路径说明，以及 1~2 条运行单测或启动服务的精确命令。参见 [[claude-agent-prompting-best-practices]]。
 

@@ -1,5 +1,6 @@
 ---
 title: 如何编写优秀的 CLAUDE.md 文件
+date: 2026-04-10
 tags:
   - claude-code
 draft: false

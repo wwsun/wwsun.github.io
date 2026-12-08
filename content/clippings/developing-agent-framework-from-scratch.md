@@ -4,7 +4,7 @@ source: https://www.bestblogs.dev/en/article/bc280b72
 author:
   - "[[Datawhale]]"
 published: 2025-11-17
-created: 2025-11-26
+date: 2025-11-26
 description: Datawhale explains in detail how to build a lightweight, education-oriented AI Agent Framework (HelloAgents) from scratch, implementing its core components and various Agent paradigms.
 tags:
   - agent

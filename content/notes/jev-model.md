@@ -1,13 +1,10 @@
 ---
 title: Jev Model
-created: 2026-09-21 14:15
+date: 2026-09-21 14:15
 tags:
   - ai
   - llm
-  - system-one
   - agent
-  - decision-making
-  - gui-agent
 description: "TypeSafe AI 推出的 System One 决策模型。不进行自回归文本生成，采用单次前向传播与 RLCD 强化学习，输出强类型判定与校准概率，用于状态断言、高频分支路由与端到端智能体执行。"
 ---
 

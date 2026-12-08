@@ -1,9 +1,8 @@
 ---
 title: 贝塔 (Beta)
+date: 2026-02-25
 tags:
-  - financial
-  - investing
-  - risk-management
+  - finance
 draft: false
 description: 贝塔（Beta）是衡量资产相对于市场波动性或系统性风险的核心指标。本文详细介绍了贝塔值的含义、系统性风险的定义、以及贝塔收益与阿尔法收益的区别。
 source:

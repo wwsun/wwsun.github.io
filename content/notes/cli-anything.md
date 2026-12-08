@@ -1,5 +1,6 @@
 ---
 title: CLI-Anything
+date: 2026-03-24
 tags:
   - cli
   - agent

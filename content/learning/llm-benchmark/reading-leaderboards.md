@@ -1,10 +1,10 @@
 ---
 title: 第 6 章：如何读榜与自测——在噪声中做决定
+date: 2026-09-03
 tags:
   - learning
-  - llm-benchmark
-  - llm
   - benchmark
+  - llm
 description: 排行榜不是答案，是证据。本章总结读榜方法论：看置信区间、区分自报与第三方、按场景选基准；以及最重要的——用几个固定问题亲手测出适合自己的模型。
 ---
 

@@ -1,7 +1,8 @@
 ---
 title: 足够详细的规范就是代码
+date: 2026-03-19
 tags:
-  - sdd
+  - workflow
 draft: false
 description: AI 的价值在于辅助编码（Pair Programmer），而非完全替代；试图用规范消除编码工作注定失败。
 source: https://haskellforall.com/2026/03/a-sufficiently-detailed-spec-is-code

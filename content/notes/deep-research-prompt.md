@@ -1,10 +1,10 @@
 ---
 title: Deep Research Prompt
-created: 2025-12-26 09:42
+date: 2025-12-26 09:42
 description: 利用 AI 建立知识架构并开展深度研究的结构化提示词模板
 source: https://www.reddit.com/r/ChatGPTPro/comments/1in87ic/mastering_aipowered_research_my_guide_to_deep/
 tags:
-  - prompt
+  - prompt-engineering
 ---
 
 通过 AI 先建立基本知识架构，可以**更准确地深入搜索研读资料** 。

@@ -1,9 +1,9 @@
 ---
 title: 第 4 站：封装与测试
+date: 2026-09-01
 tags:
   - learning
-  - chip-manufacturing
-  - semiconductor
+  - tech-industry
 description: 晶圆如何被划片切割成裸片、封装成可插接的芯片、再经过晶圆级测试与终测筛出合格品——芯片制造的最后一站。
 ---
 

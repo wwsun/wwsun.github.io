@@ -5,8 +5,7 @@ tags:
   - clippings
   - llm
   - openai
-  - model-release
-  - alignment
+  - security
 source: https://openai.com/index/gpt-6-astra/
 date: 2026-09-16
 author: OpenAI

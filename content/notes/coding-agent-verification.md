@@ -1,9 +1,10 @@
 ---
 title: Coding Agent 的验证闭环
+date: 2026-12-04
 tags:
-  - coding-agent
+  - ai-coding
   - claude-code
-  - ai-code-review
+  - code-review
   - software-engineering
 description: 用端到端、属性、差分测试与独立检查，让 Coding Agent 提供可复核的完成证据，而不是只报告“已经完成”
 source: https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/

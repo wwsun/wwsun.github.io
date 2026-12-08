@@ -4,10 +4,9 @@ description: "Eighteen months since launch, Devin’s gone from tackling small p
 source: "https://cognition.ai/blog/devin-annual-performance-review-2025#whats-next-"
 author:
   - "[[Cognition]]"
-created: 2026-01-08
+date: 2026-01-08
 tags:
   - clippings
-  - coding-agent
   - ai-coding
   - software-engineering
 ---

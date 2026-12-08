@@ -1,7 +1,7 @@
 ---
 title: How to write good agent skills
 tags:
-  - agent-skill
+  - skills
 draft: false
 description: 只写 "When" 而完全不写 "What"，当有多个相似 skill 时，agent 无法区分该选哪个。
 source: null

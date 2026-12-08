@@ -1,8 +1,9 @@
 ---
 title: Claude Code 的 Superpowers 插件：真正有效的结构化工作流
+date: 2026-04-11
 tags:
   - claude-code
-  - superpowers
+  - skills
 draft: false
 description: "Superpowers 插件如何用可组合技能增强 Claude Code 的工程工作流。"
 source: https://www.builder.io/blog/claude-code-superpowers-plugin

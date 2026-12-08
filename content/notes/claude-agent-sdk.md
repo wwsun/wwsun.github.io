@@ -1,8 +1,9 @@
 ---
 title: Claude-Agent-SDK
+date: 2026-05-09
 tags:
-  - claude
-  - sdk
+  - anthropic
+  - agent-sdk
 description: 对比 systemPrompt 与 CLAUDE.md 在 Claude Agent SDK 中的职责分工：systemPrompt 定义平台层身份与约束，CLAUDE.md 定义知识层行为流程与领域知识。
 source:
 ---

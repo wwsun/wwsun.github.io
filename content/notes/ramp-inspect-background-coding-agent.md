@@ -1,10 +1,10 @@
 ---
 title: "Ramp Inspect：后台 Coding Agent 的工程栈"
+date: 2026-11-26
 tags:
-  - ai-coding-agent
-  - agentic-ai
+  - ai-coding
+  - agent
   - architecture
-  - sandbox
 description: Ramp 如何用预热 Sandbox、Session API 和多个客户端，把 Coding Agent 做成可并发、可协作的远程开发服务。
 source: https://builders.ramp.com/post/why-we-built-our-background-agent
 ---

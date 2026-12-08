@@ -4,10 +4,10 @@ description: 当 Claude 编写了 Claude Code 项目中 90% 的代码时，团�
 tags:
   - clippings
   - claude-code
-  - ai-coding-agent
+  - ai-coding
   - software-engineering
 source: https://x.com/addyosmani/status/2114604912520921136
-created: 2026-10-26
+date: 2026-10-26
 author: Addy Osmani
 ---
 

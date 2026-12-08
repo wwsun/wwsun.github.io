@@ -1,7 +1,7 @@
 ---
 title: macOS Ghostty + Zsh (.zshrc) 配置与使用指南
 tags:
-  - zsh
+  - cli
 draft: false
 description: "macOS (Intel/Apple Silicon) + Ghostty + Zsh 完整 .zshrc 配置文件与快捷键、别名、迁移指南"
 source:

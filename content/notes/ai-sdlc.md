@@ -3,9 +3,9 @@ title: AI SDLC
 date: 2025-12-25T15:23:00.000Z
 tags:
   - ai
-  - sdlc
-  - software-development
-  - tools
+  - workflow
+  - software-engineering
+  - dev-tools
 draft: false
 description: 新兴 AI 软件开发技术栈概览，包括代码搜索、构建运行器、Agent 编排器和代码沙箱。
 source: "https://a16z.com/the-trillion-dollar-ai-software-development-stack"

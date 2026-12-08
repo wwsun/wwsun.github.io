@@ -4,7 +4,7 @@ description: 在这篇文章中，我们将重点介绍我们构建 Claude Agent
 source: https://baoyu.io/translations/building-agents-with-the-claude-agent-sdk
 author:
   - "[[@AnthropicAI]]"
-created: 2025-12-15
+date: 2025-12-15
 tags:
   - agent
   - claude-code

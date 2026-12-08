@@ -4,12 +4,12 @@ description: "Anthropic founder Boris demonstrates Claude Co-work and Claude Cod
 source: "https://www.bestblogs.dev/en/video/69dbe54"
 author:
   - "[[Greg Isenberg]]"
-created: 2026-01-26
+date: 2026-01-26
 tags:
   - clippings
   - claude-code
-  - claude-cowork
-  - ai-agent
+  - anthropic
+  - agent
 ---
 
 ![I got a private lesson on Claude Cowork & Claude Code](https://img.youtube.com/vi/DW4a1Cm8nG4/maxresdefault.jpg)

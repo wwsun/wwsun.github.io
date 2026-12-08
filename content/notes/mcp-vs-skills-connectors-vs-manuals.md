@@ -1,9 +1,10 @@
 ---
 title: MCP 与 Skills 的架构思辨：为什么能力接入依然需要连接器而非仅凭说明书
+date: 2026-10-27
 tags:
   - agent
   - mcp
-  - skill
+  - skills
   - architecture
 description: 深度剖析当前 AI 领域「Skills 万能论」与「MCP 已死」的争论，对比 MCP 作为标准连接器（Connectors）与 Skills 作为领域说明书（Manuals）的本质差异，解析 Capability Skills 依赖 CLI 导致的生态碎片化，并提出 Skills+MCP 协同的最佳工程实践。
 source: https://david.coffee/i-still-prefer-mcp-over-skills/

@@ -1,9 +1,10 @@
 ---
 title: "Design System 设计系统"
+date: 2026-09-20
 tags:
-  - wiki
+  - writing
   - design
-  - quartz
+  - dev-tools
 description: "wwsun.github.io 站点设计系统规范与组件展厅，包含设计原则、Design Tokens、排版标尺及 UI 组件全景展示。"
 source: "https://github.com/wwsun/wwsun.github.io"
 ---

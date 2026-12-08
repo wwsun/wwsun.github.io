@@ -4,7 +4,7 @@ date: 2025-12-15 15:51:00
 tags:
   - ai
   - software-engineering
-  - vibe-engineering
+  - ai-coding
 draft: false
 description: "探索 Vibe Engineering，以及大模型如何奖励优秀的软件工程实践（如测试、规划和文档）。"
 source:

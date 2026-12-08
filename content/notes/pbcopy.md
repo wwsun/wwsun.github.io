@@ -1,6 +1,6 @@
 ---
 title: pbcopy
-created: 2025-12-19 17:01
+date: 2025-12-19 17:01
 source:
 tags:
   - macos

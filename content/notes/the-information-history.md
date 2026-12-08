@@ -2,7 +2,7 @@
 title: 信息简史
 date: 2026-02-06 10:16:55
 tags:
-  - reading-note
+  - learning
 draft: false
 description: 信息简史摘要
 source:

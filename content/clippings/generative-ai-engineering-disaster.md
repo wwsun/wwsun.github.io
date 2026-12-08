@@ -5,10 +5,9 @@ tags:
   - clippings
   - ai
   - llm
-  - engineering
-  - scaling
+  - software-engineering
 source: https://www.theatlantic.com/technology/2026/07/generative-ai-engineering-disaster/687901/
-created: 2026-07-21
+date: 2026-07-21
 ---
 
 ## 生成式 AI 是一场工程灾难

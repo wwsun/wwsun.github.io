@@ -1,12 +1,9 @@
 ---
 title: Hermes Agent 如何改变了我对执行边界的认知
+date: 2026-08-31
 description: 翻译自 dev.to 上关于 Hermes Agent 架构的深度分析文章，探讨了 Agent 系统中执行边界、验证循环和运行时约束的重要性。
 tags:
-  - ai-agents
-  - execution-boundaries
-  - agent-architecture
-  - autonomous-systems
-  - hermes-agent
+  - agent
   - clippings
 source: https://dev.to/hemapriya_kanagala/hermes-agent-changed-how-i-think-about-execution-boundaries-3h2n
 ---

@@ -1,5 +1,6 @@
 ---
 title: PinchBench
+date: 2026-05-09
 tags:
   - llm
   - agent

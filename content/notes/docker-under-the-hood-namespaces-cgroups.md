@@ -1,10 +1,10 @@
 ---
 title: Docker 底层原理：Namespaces 视图隔离与 cgroups 资源配额实战
+date: 2026-10-27
 tags:
-  - docker
+  - container
   - linux
   - devops
-  - container
 description: 深入解析 Docker 与 Linux 容器的底层运作机制，拆解 docker run 下沉到 runc 的执行链路，通过 unshare 与 cgroups v2 实验验证 Namespaces 进程隔离与 Fork 炸弹防护原理。
 source: https://dev.to/devopsdaily/how-docker-works-under-the-hood-watch-namespaces-isolate-a-container-and-cgroups-stop-a-fork-bomb-2k22
 ---

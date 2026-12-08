@@ -4,11 +4,9 @@ description: Postman 博客关于 Bearer Token 工作原理、类型、安全实
 tags:
   - clippings
   - api
-  - authentication
-  - oauth2
   - security
 source: https://blog.postman.com/what-is-a-bearer-token/
-created: 2026-08-13
+date: 2026-08-13
 author: Postman
 ---
 

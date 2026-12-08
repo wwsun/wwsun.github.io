@@ -1,9 +1,10 @@
 ---
 title: OpenClaw
+date: 2026-03-07
 tags:
   - agent
-  - openclaw
-  - wiki
+  - ai-coding
+  - writing
 draft: false
 description: OpenClaw 是一款开源本地优先的自主 AI 智能体，本文整理了关于 OpenClaw 的核心架构、配置文件体系及高阶安全与协作边界设定。
 source: https://docs.openclaw.ai/zh-CN/start/openclaw

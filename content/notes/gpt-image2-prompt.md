@@ -1,7 +1,8 @@
 ---
 title: GPT-image2 生图指令
+date: 2026-04-29
 tags:
-  - prompt
+  - prompt-engineering
 description: Q 版表情包与贴图生成的结构化生图提示词
 source:
 ---

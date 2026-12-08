@@ -4,11 +4,11 @@ source: https://dev.to/therealmrmumba/my-20-favorite-chatgpt-prompts-for-coding-
 author:
   - "[[DEV Community]]"
 published: 2025-07-25
-created: 2025-07-25
+date: 2025-07-25
 description: I use ChatGPT almost every day as part of my coding workflow. Over time, I’ve learned that how you... Tagged with webdev, programming, java.
 tags:
   - clippings
-  - prompt
+  - prompt-engineering
 ---
 
 ## I. Code Generation & Scaffolding

@@ -4,7 +4,7 @@ date: 2026-04-03
 tags:
   - linux
   - devops
-  - wiki
+  - writing
 description: 作为 Web 开发者，登录服务器排查问题是家常便饭，以下是必备且最高频的 Linux 命令集合，按场景分类。
 ---
 

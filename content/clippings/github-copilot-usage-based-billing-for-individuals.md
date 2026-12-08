@@ -1,12 +1,11 @@
 ---
 title: GitHub Copilot 个人用户按量计费指南
+date: 2026-08-31
 description: GitHub Copilot 个人用户按量计费（Usage-based Billing）的完整说明，包括 AI 积分机制、各套餐额度、超额处理方案及迁移准备。
 tags:
   - github
   - copilot
-  - billing
-  - usage-based
-  - ai-credits
+  - llm
   - clippings
 source: https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-individuals
 ---

@@ -1,9 +1,10 @@
 ---
 title: Claude Code Plan Mode 系统提示词解析
+date: 2026-10-21
 tags:
   - agent
   - claude-code
-  - prompt
+  - prompt-engineering
   - workflow
 description: 深度拆解 Claude Code 计划模式（Plan Mode）的系统提示词设计，涵盖读写权限沙盒、Explore/Plan 多子代理并发编排、人机协同状态机与高质量技术方案模板。
 source: https://drive.google.com/file/d/1ben7eiAjEre_6lNl_QrIVyJZF9X3hPKZ/view?usp=sharing
@@ -11,7 +12,7 @@ source: https://drive.google.com/file/d/1ben7eiAjEre_6lNl_QrIVyJZF9X3hPKZ/view?u
 
 本文档收录并拆解了 [[claude-code]] 在进入 **Plan Mode（计划模式，可通过 `/plan` 触发）** 时注入给模型的系统提示词（System Prompt）。
 
-这份提示词不仅是了解 Claude Code 内部工作机制的一手资料，更是一份工业级 Coding Agent 工作流编排与 Prompt 工程的典范。如果你正在设计自己的 Agent 工作流或编写复杂提示词，可以结合 [[claude-agent-prompting-best-practices]] 与 OpenAI 的 [[codex-exec-plans]] 对比阅读。
+这份提示词不仅是了解 Claude Code 内部工作机制的一手资料，更是一份工业级 Coding Agent 工作流编排与 Prompt 工程的典范。如果你正在设计自己的 Agent 工作流或编写复杂提示词，可以结合 [[claude-agent-prompting-best-practices]] 与 OpenAI 的 [[codex-plans-md-guide]] 对比阅读。
 
 > [!note] 核心设计哲学
 > 将「理解与规划」和「代码修改执行」在权限与状态机层面彻底解耦：通过只读沙盒防止模型盲目改代码，通过 `Explore` + `Plan` 双阶段子代理并发控制上下文膨胀，最终收敛为一份高信噪比的单文件实施方案。

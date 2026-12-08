@@ -1,5 +1,6 @@
 ---
 title: "Karpathy 的第二大脑：如何构建它"
+date: 2026-04-23
 description: "本文拆解了 Andrej Karpathy 用 LLM 构建个人知识库的方法：让 AI 读取原始资料、整理成 wiki、持续维护并把知识变成可复利的研究系统。"
 source: "https://x.com/godofprompt/status/2041265656893489419"
 author:
@@ -7,8 +8,7 @@ author:
 tags:
   - clippings
   - llm
-  - obsidian
-  - wiki
+  - writing
   - learning
 ---
 

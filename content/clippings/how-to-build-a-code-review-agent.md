@@ -3,13 +3,11 @@ title: 如何构建代码审查智能体：从基础流水线到五大架构优�
 description: Greptile 联合创始人 Daksh Gupta 深度拆解如何构建企业级 AI 代码审查智能体：从基础 Webhook 沙盒到 Prompt 调优、模型反转（Model Inversion）、代码库全局上下文索引、自主动态测试与分层模型推理降本的五大工程演进。
 tags:
   - clippings
-  - greptile
-  - ai-code-review
-  - ai-agent
+  - code-review
+  - agent
   - devops
-  - software-engineering
 source: https://www.greptile.com/blog/how-to-build-a-code-review-agent
-created: 2026-10-09
+date: 2026-10-09
 author: Daksh Gupta
 ---
 

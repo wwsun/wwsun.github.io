@@ -1,7 +1,6 @@
 ---
 title: 如何阅读一本书
 tags:
-  - reading
   - learning
 draft: false
 description: >-

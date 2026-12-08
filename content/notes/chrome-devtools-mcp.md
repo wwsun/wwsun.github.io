@@ -1,7 +1,8 @@
 ---
 title: Chrome DevTools MCP
+date: 2026-03-13
 tags:
-  - chrome
+  - frontend
   - mcp
 draft: false
 description: >-

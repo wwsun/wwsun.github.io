@@ -6,9 +6,8 @@ tags:
   - copilot
   - github
   - cli
-  - agent
 source: https://docs.github.com/en/copilot/how-tos/copilot-cli/cli-best-practices
-created: 2026-08-28
+date: 2026-08-28
 author: GitHub Docs
 ---
 

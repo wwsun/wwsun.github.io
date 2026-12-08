@@ -1,7 +1,8 @@
 ---
 title: Anthropic Skills
+date: 2026-05-21
 tags:
-  - claude
+  - anthropic
   - skills
 description: "Anthropic Agent Skills 的概念、结构与编写方式。"
 source:
