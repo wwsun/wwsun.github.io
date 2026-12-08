@@ -3,7 +3,7 @@ title: 几分钟内就能自定义的 Claude Code 设置
 tags:
   - claude-code
 draft: false
-description: 未命名
+description: "Claude Code 的常用设置、别名与工作流配置。"
 source: https://www.builder.io/blog/claude-code-settings
 ---
 

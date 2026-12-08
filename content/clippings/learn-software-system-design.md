@@ -1,12 +1,12 @@
 ---
 title: 学习软件系统设计
-description:
+description: "一份软件系统设计学习路线，覆盖可扩展性、可靠性、缓存、消息队列与数据库等核心主题。"
 tags:
   - system-design
   - software-engineering
   - course
   - clippings
-source:
+source: https://www.freecodecamp.org/news/learn-software-system-design/
 ---
 
 # 学习软件系统设计

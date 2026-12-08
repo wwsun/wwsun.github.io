@@ -109,6 +109,6 @@ eza --tree -I "node_modules|.git"
 >
 > - `eza`：日常目录浏览与状态查看
 > - [[fd]]：按名称或属性快速搜索文件
-> - [[ripgrep]]：基于正则在文件内部搜索文本内容
+> - [ripgrep](https://github.com/BurntSushi/ripgrep)：基于正则在文件内部搜索文本内容
 >
 > 这三者构成了现代终端的铁三角。

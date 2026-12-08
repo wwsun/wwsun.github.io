@@ -2,7 +2,7 @@
 title: 我的 Agent Skills Workflow
 tags:
   - skills
-description: 未命名
+description: "常用 Agent Skill 清单与工作流参考。"
 source:
 ---
 
@@ -36,4 +36,4 @@ https://github.com/vercel/next.js/tree/canary/.agents/skills
 
 ### skills for real engineers
 
-[[mattpocok-skills]]
+[[matt-pocock-skills]]

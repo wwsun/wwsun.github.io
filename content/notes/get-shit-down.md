@@ -58,7 +58,7 @@ npx get-shit-done-cc@latest
 > Claude Code 2.1.88+ 和 Codex 以 skill 形式安装（`skills/gsd-*/SKILL.md`）。Cline 使用 `.clinerules`。安装器会自动处理所有格式。
 
 > [!TIP]
-> 基于源码安装或无法使用 npm 的环境，请参阅 **[docs/manual-update.md](docs/manual-update.md)**。
+> 基于源码安装或无法使用 npm 的环境，请参阅 **[docs/manual-update.md](https://github.com/gsd-build/get-shit-done/blob/main/docs/manual-update.md)**。
 
 ### 保持更新
 
@@ -588,7 +588,7 @@ lmn012o feat(08-02): create registration endpoint
 
 ## 配置
 
-GSD 将项目设置保存在 `.planning/config.json`。你可以在 `/gsd-new-project` 时配置，也可以稍后通过 `/gsd-settings` 修改。完整的配置 schema、工作流开关、git branching 选项以及各代理的模型分配，请查看[用户指南](docs/USER-GUIDE.md#configuration-reference)。
+GSD 将项目设置保存在 `.planning/config.json`。你可以在 `/gsd-new-project` 时配置，也可以稍后通过 `/gsd-settings` 修改。完整的配置 schema、工作流开关、git branching 选项以及各代理的模型分配，请查看[用户指南](https://github.com/gsd-build/get-shit-done/blob/main/docs/USER-GUIDE.md#configuration-reference)。
 
 ### 核心设置
 

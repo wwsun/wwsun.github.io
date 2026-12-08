@@ -1,6 +1,8 @@
 ---
 title: Fake random japan address
 tags:
+  - macos
+  - shell
 draft: false
 description: >-
   sometimes you need a faked address, you can use this generatorTranslated

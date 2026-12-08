@@ -2,9 +2,31 @@
 title: Skills For Real Engineers
 tags:
   - skills
+  - ai-agent
+  - skills-design
+  - claude-code
+  - tdd
+  - domain-modeling
+  - matt-pocock
 description: Matt Pocock 的 Agent Skills 仓库 README 完整中文翻译，阐述其设计理念、四大失败模式及解决方案、所有技能的职责与调用模式
 source: https://github.com/mattpocock/skills
 ---
+
+> 原文：[github.com/mattpocock/skills](https://github.com/mattpocock/skills)
+
+## 真正的工程师技能
+
+> 翻译注：标题原文为 "Skills For Real Engineers"，与当前流行的 "vibe coding"（氛围编程）形成鲜明对比——强调了扎实工程实践在 AI 时代的价值。
+
+我每天都在使用的 Agent Skills——为了做真正的工程，而非氛围编程。
+
+开发真正的应用是困难的。GSD、BMAD 和 Spec-Kit 等方法试图通过掌控流程来帮忙。但这样做会剥夺你的掌控权，并使流程中的 Bug 难以修复。
+
+这些技能设计得小巧、易于修改且可组合。它们适用于任何模型。它们建立在数十年的工程经验之上。随便折腾。让它们成为你自己的。享受吧。
+
+如果你想跟进这些技能的更新以及我创建的任何新技能，你可以和约 60,000 名开发者一起订阅我的 newsletter：
+
+[订阅 Newsletter](https://www.aihero.dev/s/skills-newsletter)
 
 ## 快速开始
 

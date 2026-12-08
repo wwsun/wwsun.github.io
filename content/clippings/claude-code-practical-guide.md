@@ -1,4 +1,5 @@
 ---
+title: "Claude Code 实战指南"
 description: "This article provides senior engineer Eyad's practical guide to using Claude Code, emphasizing planning, context management, prompt engineering, and systematic use of AI tools to improve software development efficiency."
 source: "https://www.bestblogs.dev/en/article/bb756d4b"
 created: 2026-01-14

@@ -1,5 +1,8 @@
 ---
 title: About Me
+description: "Weiwei Sun 的个人简介、当前关注方向、工作经历与技术栈。"
+tags:
+  - about
 ---
 
 ## Current Focus

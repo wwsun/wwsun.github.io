@@ -1,5 +1,6 @@
 ---
 title: OpenSandbox 架构
+description: "OpenSandbox 的整体架构：控制平面、运行时后端与沙箱内执行组件如何协作。"
 source: https://open-sandbox.ai/architecture/
 created: 2026-06-30
 tags:
@@ -17,7 +18,7 @@ OpenSandbox 是一个面向 AI 应用的通用沙箱平台。它提供客户端 
 
 ## 架构总览
 
-![OpenSandbox 架构](/assets/architecture-overview.Cg2ApyhO.svg)
+![OpenSandbox 架构](https://open-sandbox.ai/assets/architecture-overview.X4bzuOJk.svg)
 
 OpenSandbox 围绕六个实用层面组织：
 
@@ -387,20 +388,20 @@ Docker 将出口边车作为独立容器启动，并在边车网络命名空间�
 
 ## 10. 参考
 
-- [快速入门](/getting-started/)
+- [快速入门](https://open-sandbox.ai/getting-started/)
 - [Sandbox 生命周期规范](https://github.com/opensandbox-group/OpenSandbox/blob/main/specs/sandbox-lifecycle.yml)
 - [诊断规范](https://github.com/opensandbox-group/OpenSandbox/blob/main/specs/diagnostic-api.yml)
 - [Sandbox 执行规范](https://github.com/opensandbox-group/OpenSandbox/blob/main/specs/execd-api.yaml)
 - [Egress 规范](https://github.com/opensandbox-group/OpenSandbox/blob/main/specs/egress-api.yaml)
-- [Server](/components/server)
+- [Server](https://open-sandbox.ai/components/server)
 - [服务器配置](https://github.com/opensandbox-group/OpenSandbox/blob/main/server/configuration.md)
-- [Execd](/components/execd)
-- [Ingress](/components/ingress)
-- [Egress](/components/egress)
-- [Kubernetes](/kubernetes/)
-- [暂停与恢复](/guides/pause-resume)
-- [安全容器运行时指南](/guides/secure-container)
-- [网络隔离](/architecture/network-isolation)
-- [CLI](/cli/)
-- [MCP 服务器](/sdks/mcp)
-- [示例](/examples/)
+- [Execd](https://open-sandbox.ai/components/execd)
+- [Ingress](https://open-sandbox.ai/components/ingress)
+- [Egress](https://open-sandbox.ai/components/egress)
+- [Kubernetes](https://open-sandbox.ai/kubernetes/)
+- [暂停与恢复](https://open-sandbox.ai/guides/pause-resume)
+- [安全容器运行时指南](https://open-sandbox.ai/guides/secure-container)
+- [网络隔离](https://open-sandbox.ai/architecture/network-isolation)
+- [CLI](https://open-sandbox.ai/cli/)
+- [MCP 服务器](https://open-sandbox.ai/sdks/mcp)
+- [示例](https://open-sandbox.ai/examples/)

@@ -14,7 +14,7 @@ source: null
 
 Agent Skill 的文件形态很简单，一个带 YAML frontmatter 的 Markdown 文件就能开始。真正落地时，难点集中在四个问题：模型何时加载它，加载后要读多少上下文，指令该写到多细，以及怎样确认它确实有用。它们分别对应触发边界、知识组织、正文写法和校验迭代。
 
-本文梳理了三个官方仓库的 282 个 Skill：[anthropics/skills](https://github.com/anthropics/skills)（19 个，重点是 `skill-creator` 与 pdf、xlsx、pptx、frontend-design 等生产级 Skill）、[google/skills](https://github.com/google/skills)（`skills/` 目录下 219 个）以及 [openai/skills](https://github.com/openai/skills)（`skills/` 目录下 44 个，含 `.system` 5 个与 `.curated` 39 个），统计了 frontmatter、正文行数、目录结构与元数据写法，整理出 20 条经验。基础原则可以参考 [[How to write good agent skills]]、[[Agent Skills 构建指南]]；复杂 Skill 的上下文拆分，可以继续看 [[用 Sub-Agent 设计复杂 Skill]]。
+本文梳理了三个官方仓库的 282 个 Skill：[anthropics/skills](https://github.com/anthropics/skills)（19 个，重点是 `skill-creator` 与 pdf、xlsx、pptx、frontend-design 等生产级 Skill）、[google/skills](https://github.com/google/skills)（`skills/` 目录下 219 个）以及 [openai/skills](https://github.com/openai/skills)（`skills/` 目录下 44 个，含 `.system` 5 个与 `.curated` 39 个），统计了 frontmatter、正文行数、目录结构与元数据写法，整理出 20 条经验。基础原则可以参考 [[blog/write-agent-skill|How to write good agent skills]]、[[blog/building-skills-for-claude|Agent Skills 构建指南]]；复杂 Skill 的上下文拆分，可以继续看 [[blog/agent-skill-sub-agent-pattern|用 Sub-Agent 设计复杂 Skill]]。
 
 | 仓库                | 样本数 | 正文中位行数（最大 / >500 行） | 典型目录与配置特征                                                     |
 | ------------------- | ------ | ------------------------------ | ---------------------------------------------------------------------- |
@@ -258,6 +258,6 @@ OpenAI `skill-creator` 用两套脚本把这件事自动化：`init_skill.py` �
 - [anthropics/skills](https://github.com/anthropics/skills)
 - [google/skills](https://github.com/google/skills)
 - [openai/skills](https://github.com/openai/skills)
-- [[How to write good agent skills]]
-- [[Agent Skills 构建指南]]
-- [[用 Sub-Agent 设计复杂 Skill]]
+- [[blog/write-agent-skill|How to write good agent skills]]
+- [[blog/building-skills-for-claude|Agent Skills 构建指南]]
+- [[blog/agent-skill-sub-agent-pattern|用 Sub-Agent 设计复杂 Skill]]

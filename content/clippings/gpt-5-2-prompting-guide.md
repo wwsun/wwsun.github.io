@@ -1,4 +1,5 @@
 ---
+title: "GPT-5.2 提示词指南"
 description: GPT-5.2 is our newest flagship model for enterprise and agentic workloads, designed to deliver higher accuracy, stronger instruction foll...
 source: https://cookbook.openai.com/examples/gpt-5/gpt-5-2_prompting_guide
 created: 2026-01-09

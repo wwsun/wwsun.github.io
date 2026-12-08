@@ -3,7 +3,7 @@ title: Codex CLI 功能特性
 tags:
   - codex
 draft: false
-description: 未命名
+description: "Codex CLI 的交互模式、工具调用与核心功能速览。"
 source: https://developers.openai.com/codex/cli/features
 ---
 

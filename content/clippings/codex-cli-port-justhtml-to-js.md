@@ -1,4 +1,5 @@
 ---
+title: "用 Codex CLI 把 JustHTML 从 Python 移植到 JavaScript"
 description: "作者使用 Codex CLI 和 GPT-5.2 在 4.5 小时内成功将 Emil Stenström 的 JustHTML（Python HTML5 解析器）移植到 JavaScript，展示了前沿大型语言模型在复杂任务中的高级功能。"
 source: "https://www.bestblogs.dev/article/e6f6dbcc"
 author:

@@ -127,9 +127,9 @@ The deciding facts:
 
 ---
 
-2. **Container egress is restricted.** [adapters/sandbox-manager.ts:825](adapters/sandbox-manager.ts:825) literally injects `APP_ENV=prod` for the PRD flow _because_ "沙箱出网受限" — intranet reachable, public egress limited. Reachability of `open-inner.popo.netease.com` from the container is **unverified**, and nothing in the repo grants it.
+2. **Container egress is restricted.** `adapters/sandbox-manager.ts:825` literally injects `APP_ENV=prod` for the PRD flow _because_ "沙箱出网受限" — intranet reachable, public egress limited. Reachability of `open-inner.popo.netease.com` from the container is **unverified**, and nothing in the repo grants it.
 
-3. **容器出网受限。** [adapters/sandbox-manager.ts:825](adapters/sandbox-manager.ts:825) 在 PRD 流程里字面上注入了 `APP_ENV=prod`，_正因为_「沙箱出网受限」——内网可达，公网出网受限。容器能否触达 `open-inner.popo.netease.com` **未经验证**，且仓库里没有任何东西授予它这个能力。
+3. **容器出网受限。** `adapters/sandbox-manager.ts:825` 在 PRD 流程里字面上注入了 `APP_ENV=prod`，_正因为_「沙箱出网受限」——内网可达，公网出网受限。容器能否触达 `open-inner.popo.netease.com` **未经验证**，且仓库里没有任何东西授予它这个能力。
 
 ---
 

@@ -96,5 +96,5 @@ JetBrains 发布的官方指南中提到了如何通过 Agent Skills 避免 Java
 > 更多关于 Claude Code 的使用技巧，欢迎参考：
 >
 > - [[claude-code-best-practice|Claude Code 最佳实践]]
-> - [[superpowers-ai-agent-workflow|Superpowers 深度解析]]
+> - [[superpower|Superpowers 深度解析]]
 > - [[write-agent-skill|如何编写自定义 Skill]]

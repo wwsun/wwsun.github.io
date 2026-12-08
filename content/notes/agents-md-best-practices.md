@@ -3,7 +3,7 @@ title: 使用 AGENTS.md 提升 AI 代码输出质量
 tags:
   - agents-md
 draft: true
-description: 未命名
+description: "AGENTS.md 的作用、结构以及跨工具编写最佳实践。"
 source:
 ---
 

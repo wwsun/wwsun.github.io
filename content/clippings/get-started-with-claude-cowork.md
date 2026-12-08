@@ -11,7 +11,7 @@ source: https://support.claude.com/en/articles/13345190-get-started-with-claude-
 created: 2026-06-02
 ---
 
-本文介绍如何使用 **[[Claude Cowork]]**，它将 Claude Code 的智能体能力引入 Claude Desktop，用于编程之外的知识工作。
+本文介绍如何使用 **Claude Cowork**，它将 Claude Code 的智能体能力引入 Claude Desktop，用于编程之外的知识工作。
 
 ## 可用性
 

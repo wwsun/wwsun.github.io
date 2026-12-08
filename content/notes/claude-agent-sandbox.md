@@ -16,7 +16,7 @@ Claude Agent SDK 与传统的无状态 LLM API 不同，它维护对话状态并
 
 为了安全性和隔离性，SDK 应在沙箱容器环境中运行。这提供了进程隔离、资源限制、网络控制和临时文件系统。
 
-SDK 还支持用于命令执行的[编程式沙箱配置](/docs/zh-CN/agent-sdk/typescript#sandbox-settings)。
+SDK 还支持用于命令执行的[编程式沙箱配置](https://platform.claude.com/docs/zh-CN/agent-sdk/typescript#sandbox-settings)。
 
 ### 系统要求
 
@@ -53,7 +53,7 @@ SDK 还支持用于命令执行的[编程式沙箱配置](/docs/zh-CN/agent-sdk/
 - **[Fly Machines](https://fly.io/docs/machines/)**
 - **[Vercel Sandbox](https://vercel.com/docs/functions/sandbox)**
 
-有关自托管选项（Docker、gVisor、Firecracker）和详细的隔离配置，请参阅[隔离技术](/docs/zh-CN/agent-sdk/secure-deployment#isolation-technologies)。
+有关自托管选项（Docker、gVisor、Firecracker）和详细的隔离配置，请参阅[隔离技术](https://platform.claude.com/docs/zh-CN/agent-sdk/secure-deployment#isolation-technologies)。
 
 ## 生产部署模式
 

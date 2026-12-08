@@ -1,7 +1,9 @@
 ---
 title: Anthropic Skills
 tags:
-description: 未命名
+  - claude
+  - skills
+description: "Anthropic Agent Skills 的概念、结构与编写方式。"
 source:
 ---
 

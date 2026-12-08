@@ -10,7 +10,7 @@ description: MMLU、GPQA、HumanEval、MATH、ARC——五张代表性「考卷�
 
 # 第 2 章：考试式基准——用考卷丈量知识与能力
 
-> 上一章：[[why-benchmark|为什么需要评测]] | 回到 [[llm-benchmark|学习主页]] | 下一章：[[arena-and-preference|竞技场与人类偏好]]
+> 上一章：[[why-benchmark|为什么需要评测]] | 回到 [[learning/llm-benchmark/index|学习主页]] | 下一章：[[arena-and-preference|竞技场与人类偏好]]
 
 如果说评测 LLM 是给黑箱出考卷，那这一章就是**出题的艺术**：考什么、怎么算分、怎么防止作弊。这一代「考卷」各有分工——有的考知识广度，有的考博士级难题，有的考写代码。理解它们，就理解了厂商对比表里那一串缩写的真实含义。
 
@@ -66,5 +66,5 @@ GPQA 的价值在于区分「前沿模型」和「好模型」：普通模型在
 
 - [[knowledge-benchmarks|本项目的下一站：竞技场与人类偏好]]
 - [[what-is-an-llm|LLM 是什么]] — 理解「做题」在概率续写框架下的含义
-- [[AI 论文精读：GPT-4 技术报告]] — MMLU 等基准在 GPT-4 发布中的角色
-- [[GPT-5.4 vs GLM-5：开源终于追上闭源 AI 了吗？]] — 厂商对比表中的基准实战
+- [[clippings/gpt-4-technical-report|AI 论文精读：GPT-4 技术报告]] — MMLU 等基准在 GPT-4 发布中的角色
+- [[clippings/gpt-5-4-vs-glm-5-comparison|GPT-5.4 vs GLM-5：开源终于追上闭源 AI 了吗？]] — 厂商对比表中的基准实战

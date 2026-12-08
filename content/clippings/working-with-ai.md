@@ -1,5 +1,6 @@
 ---
 title: "与 AI 协作编程：一个具体案例"
+description: "Carson Gross 用一个具体案例展示如何与 AI 协作编程，以及哪些环节应交给人类判断。"
 source: "https://htmx.org/essays/working-with-ai/"
 created: 2026-06-30
 tags:

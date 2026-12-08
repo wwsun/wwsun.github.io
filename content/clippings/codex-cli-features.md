@@ -1,13 +1,13 @@
 ---
 title: Codex CLI 功能特性
-description:
+description: "Codex CLI 的核心功能与使用方式速览，覆盖交互模式、工具调用与配置要点。"
 tags:
   - codex
   - openai
   - cli
   - ai-coding
   - clippings
-source:
+source: https://developers.openai.com/codex/cli/features
 ---
 
 # Codex CLI 功能特性

@@ -101,7 +101,7 @@ curl -k https://localhost:8443
 
 ### JSON 美化 (配合 jq)
 
-`curl` 返回的 JSON 通常是压缩的一行。配合 [[jq]] 使用：
+`curl` 返回的 JSON 通常是压缩的一行。配合 [jq](https://jqlang.github.io/jq/) 使用：
 
 ```bash
 curl -s https://api.example.com/data | jq
@@ -140,4 +140,4 @@ curl -O https://example.com/downloads/v1.0.zip
 ## 相关资源
 
 - [[linux-commands]]
-- [[jq]] (JSON 处理利器)
+- [jq](https://jqlang.github.io/jq/) (JSON 处理利器)

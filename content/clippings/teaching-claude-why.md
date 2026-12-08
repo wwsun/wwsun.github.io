@@ -1,13 +1,13 @@
 ---
 title: 教 Claude 理解「为什么」
-description:
+description: "Anthropic 如何通过训练让 Claude 理解行为背后的“为什么”，提升对齐与泛化能力。"
 tags:
   - claude
   - alignment
   - anthropic
   - ai-safety
   - clippings
-source:
+source: https://www.anthropic.com/research/teaching-claude-why
 ---
 
 # 教 Claude 理解「为什么」

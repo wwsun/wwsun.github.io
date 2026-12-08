@@ -1,7 +1,8 @@
 ---
 title: Git rebase 理解
 tags:
-description: 未命名
+  - git
+description: "Git rebase 的核心概念、冲突处理与常用操作。"
 source:
 ---
 

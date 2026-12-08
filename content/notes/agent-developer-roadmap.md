@@ -1,7 +1,9 @@
 ---
 title: Agent Developer Roadmap
 tags:
-description: 未命名
+  - ai-agent
+  - roadmap
+description: "从 LLM Playground 到多智能体应用的 Agent 开发者学习路线。"
 source:
 ---
 

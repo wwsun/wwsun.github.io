@@ -10,7 +10,7 @@ description: 学习主页：LLM 基准测试的知识库索引与 3D 模拟入�
 
 # LLM Benchmark——如何衡量一个模型有多强
 
-> 学习主页 | 方法论参考：[[我是如何用大语言模型学习复杂主题的]]
+> 学习主页 | 方法论参考：[[clippings/how-i-use-llms-to-learn|我是如何用大语言模型学习复杂主题的]]
 
 每家模型发布都说自己「史上最强」，每张对比表里自家都是第一名。但真相只能靠测量：LLM 是几千亿参数的统计黑箱，谁也拆不开，只能向它提问、看它怎么答、让别人投票、让它去干活。
 
@@ -49,9 +49,9 @@ description: 学习主页：LLM 基准测试的知识库索引与 3D 模拟入�
 
 ## 相关剪报与笔记
 
-- [[llm|大语言模型——从预测下一个词到对话助手]] — 本项目的前置知识库
+- [[learning/llm/index|大语言模型——从预测下一个词到对话助手]] — 本项目的前置知识库
 - [[PinchBench]] — 智能体基准的开源实例（第 5 章重点参考）
-- [[Kimi K3 与鹈鹕基准测试的启示]] — 厂商自报与独立评测落差的实录
-- [[DeepSeek V4 Flash 0731 — 智能、性能与价格分析]] — 智能指数与效率维度的实例
-- [[AI 论文精读：GPT-4 技术报告]] — 只报评测不报架构的典型案例
-- [[GLM-5.2 vs Claude Opus：亲手跑了一次 3D 游戏构建对比]] — 自报分数与实测的差距
+- [[clippings/kimi-k3-pelican-benchmark|Kimi K3 与鹈鹕基准测试的启示]] — 厂商自报与独立评测落差的实录
+- [[clippings/deepseek-v4-flash-0731|DeepSeek V4 Flash 0731 — 智能、性能与价格分析]] — 智能指数与效率维度的实例
+- [[clippings/gpt-4-technical-report|AI 论文精读：GPT-4 技术报告]] — 只报评测不报架构的典型案例
+- [[clippings/glm-5-2-vs-opus|GLM-5.2 vs Claude Opus：亲手跑了一次 3D 游戏构建对比]] — 自报分数与实测的差距

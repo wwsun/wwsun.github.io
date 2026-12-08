@@ -1,8 +1,10 @@
 ---
 title: 查找并清理进程占用
 tags:
+  - shell
+  - troubleshooting
 draft: false
-description: 未命名
+description: "在 macOS/Linux 上查找并释放被占用端口的常用命令。"
 source:
 ---
 

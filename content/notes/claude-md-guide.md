@@ -3,7 +3,7 @@ title: 如何编写优秀的 CLAUDE.md 文件
 tags:
   - claude-code
 draft: false
-description:
+description: "如何编写高质量的 CLAUDE.md：结构、约定、维护方式与常见反模式。"
 source: https://www.builder.io/blog/claude-md-guide
 ---
 

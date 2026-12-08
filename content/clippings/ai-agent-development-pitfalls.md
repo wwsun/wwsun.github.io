@@ -4,7 +4,7 @@ source: https://mp.weixin.qq.com/s/7Lt3WKmHoQY5HifnPFjxoQ
 author:
   - "[[文想]]"
 created: 2025-08-28
-description:
+description: "从零开始开发 AI Agent 的踩坑记录，覆盖架构、工具调用与工程化落地中的常见问题。"
 tags:
   - agent
   - clippings

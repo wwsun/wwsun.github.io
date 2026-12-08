@@ -8,7 +8,7 @@ description: 从 embedding 把 token 变成向量，到自注意力让词与词�
 
 # 第 3 章：Transformer 如何读懂一句话——推理的完整旅程
 
-> 上一章：[[tokenization|分词]] | 回到 [[llm|学习主页]] | 下一章：[[pre-training|预训练：在文本海洋里学会预测]]
+> 上一章：[[tokenization|分词]] | 回到 [[learning/llm/index|学习主页]] | 下一章：[[pre-training|预训练：在文本海洋里学会预测]]
 
 前面两章解决了「文字怎么进模型」。这一章走进模型内部，看推理时刻（inference）——你按回车之后、回答蹦出来之前，Transformer 在干什么。整个过程可以分成四步：**嵌入 → 注意 → 堆叠 → 生成**。
 
@@ -72,10 +72,9 @@ $$\text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)
 
 - GPT-3 共 96 层、嵌入维度 12288、96 个注意力头：已核实（GPT-3 论文 Table 2.1）
 - Llama 3 70B 共 80 层：已核实（Llama 3 技术报告）
-- 注意力公式、QKV 机制、采样策略（贪心/温度/top-k/top-p）：教科书级标准内容，与 [[llm-overview|LLM]]、[[attention-is-all-you-need]] 笔记一致
+- 注意力公式、QKV 机制、采样策略（贪心/温度/top-k/top-p）：教科书级标准内容，与 [[llm-overview|LLM]] 笔记一致
 
 ## 相关笔记
 
 - [[llm-overview|LLM]] — 核心架构部分，QKV 数学本质与 Decoder-Only 架构
-- [[attention-is-all-you-need]] — Transformer 原始论文精读剪报
 - [[reasoning-model|Reasoning Model]] — 推理模型如何在这个架构上长出思考过程

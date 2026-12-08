@@ -9,7 +9,7 @@ description: 石英砂如何提纯为电子级多晶硅，再通过直拉法生�
 
 # 第 1 站：从沙子到晶圆
 
-> 回到 [[chip-manufacturing|学习主页]] | 下一站：[[lithography-and-etching|光刻与蚀刻]]
+> 回到 [[learning/chip-manufacturing/index|学习主页]] | 下一站：[[lithography-and-etching|光刻与蚀刻]]
 
 芯片的起点是世界上最不值钱的材料之一：沙子。但芯片用的不是普通沙子，而是其中的石英——二氧化硅（SiO₂）。从一堆石英砂到一片可以造芯片的晶圆，要经过提纯、拉晶、切割三步。
 

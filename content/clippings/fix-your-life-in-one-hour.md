@@ -1,5 +1,6 @@
 ---
-description:
+title: "Fix Your Life in One Hour"
+description: "一篇关于如何在一小时内重新审视人生目标、注意力与行动方式的长文。"
 source: "https://x.com/thedankoe/article/2012956603297964167"
 author:
   - "[[DAN KOE@thedankoe·1月19日]]"

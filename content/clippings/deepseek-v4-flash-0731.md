@@ -1,5 +1,6 @@
 ---
 title: DeepSeek V4 Flash 0731 — 智能、性能与价格分析
+description: "DeepSeek V4 Flash 的智能水平、推理性能与价格对比分析。"
 source: https://artificialanalysis.ai/models/deepseek-v4-flash-ga
 created: 2026-08-02
 tags:

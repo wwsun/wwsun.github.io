@@ -104,6 +104,6 @@ source: "https://developers.openai.com/codex/use-cases/follow-goals"
 
 ## 相关用例
 
-- [[添加评估到你的 AI 应用]]
-- [[使用 Expo 构建 React Native 应用]]
-- [[创建 Codex 可用的 CLI]]
+- 添加评估到你的 AI 应用
+- 使用 Expo 构建 React Native 应用
+- 创建 Codex 可用的 CLI

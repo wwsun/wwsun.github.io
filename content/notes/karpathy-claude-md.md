@@ -2,7 +2,7 @@
 title: 受 Karpathy 启发的 CLAUDE.md
 tags:
   - claude-code
-description: 未命名
+description: "Andrej Karpathy 关于 CLAUDE.md 的观点与项目级代理指令实践。"
 source: https://github.com/forrestchang/andrej-karpathy-skills
 ---
 

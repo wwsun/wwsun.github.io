@@ -79,9 +79,9 @@ Copilot CLI automatically combines applicable user-level, repository, and path-s
 
 Copilot CLI 会自动合并适用的用户级、仓库级和路径特定的指令。用仓库级指令承载项目约定，用用户级指令承载跨项目通用的偏好。
 
-For the complete list of supported locations and details about discovery, file references, and how multiple instruction files interact, see [Adding custom instructions for GitHub Copilot CLI](/en/copilot/how-tos/copilot-cli/customize-copilot/add-custom-instructions).
+For the complete list of supported locations and details about discovery, file references, and how multiple instruction files interact, see [Adding custom instructions for GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-custom-instructions).
 
-关于支持的指令位置完整列表，以及发现机制、文件引用、多个指令文件如何交互的细节，请参阅[为 GitHub Copilot CLI 添加自定义指令](/en/copilot/how-tos/copilot-cli/customize-copilot/add-custom-instructions)。
+关于支持的指令位置完整列表，以及发现机制、文件引用、多个指令文件如何交互的细节，请参阅[为 GitHub Copilot CLI 添加自定义指令](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-custom-instructions)。
 
 ##### Best practice
 
@@ -117,9 +117,9 @@ Avoid conflicting instructions. For example, this is a simple `.github/copilot-i
 > [!TIP]
 > 指令要简洁、可执行。冗长的指令会稀释其效果。
 
-For more information, see [About customizing GitHub Copilot responses](/en/copilot/concepts/prompting/response-customization?tool=webui).
+For more information, see [About customizing GitHub Copilot responses](https://docs.github.com/en/copilot/concepts/prompting/response-customization?tool=webui).
 
-更多信息请参阅[关于自定义 GitHub Copilot 响应](/en/copilot/concepts/prompting/response-customization?tool=webui)。
+更多信息请参阅[关于自定义 GitHub Copilot 响应](https://docs.github.com/en/copilot/concepts/prompting/response-customization?tool=webui)。
 
 #### Configure allowed tools
 
@@ -168,14 +168,14 @@ Use `/model` to choose from available models based on your task complexity:
 
 | Model                         | Best For                                                       | Tradeoffs                                                                                  |
 | ----------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| **Auto**                      | Reduced rate limiting and lower latency and errors             | See [About Copilot auto model selection](/en/copilot/concepts/models/auto-model-selection) |
+| **Auto**                      | Reduced rate limiting and lower latency and errors             | See [About Copilot auto model selection](https://docs.github.com/en/copilot/concepts/models/auto-model-selection) |
 | **Claude Opus 4.5** (default) | Complex architecture, difficult debugging, nuanced refactoring | Most capable but more costly                                                               |
 | **Claude Sonnet 4.5**         | Day-to-day coding, most routine tasks                          | Fast, cost-effective, handles most work well                                               |
 | **GPT-5.2 Codex**             | Code generation, code review, straightforward implementations  | Excellent for reviewing code produced by other models                                      |
 
 | 模型                        | 最适合                         | 权衡                                                                              |
 | --------------------------- | ------------------------------ | --------------------------------------------------------------------------------- |
-| **Auto**                    | 降低限流、更低延迟与更少错误   | 参见[关于 Copilot 自动模型选择](/en/copilot/concepts/models/auto-model-selection) |
+| **Auto**                    | 降低限流、更低延迟与更少错误   | 参见[关于 Copilot 自动模型选择](https://docs.github.com/en/copilot/concepts/models/auto-model-selection) |
 | **Claude Opus 4.5**（默认） | 复杂架构、棘手调试、精细重构   | 能力最强但成本更高                                                                |
 | **Claude Sonnet 4.5**       | 日常编码、大多数常规任务       | 快速、经济，能很好处理大多数工作                                                  |
 | **GPT-5.2 Codex**           | 代码生成、代码评审、直白的实现 | 非常适合评审其他模型产出的代码                                                    |
@@ -224,21 +224,21 @@ You can configure Copilot CLI to use your own model provider instead of GitHub-h
 - `/delegate` only works if you are also signed in to GitHub. It transfers the session to GitHub's server-side Copilot, not your provider.
 - `/delegate` 仅在你同时登录 GitHub 时才可用。它会把会话转移到 GitHub 服务端 Copilot，而非你的提供者。
 
-See [Using your own model provider](/en/copilot/concepts/agents/copilot-cli/about-copilot-cli#using-your-own-model-provider).
+See [Using your own model provider](https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-copilot-cli#using-your-own-model-provider).
 
-参见[使用你自己的模型提供者](/en/copilot/concepts/agents/copilot-cli/about-copilot-cli#using-your-own-model-provider)。
+参见[使用你自己的模型提供者](https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-copilot-cli#using-your-own-model-provider)。
 
 #### Set AI credit session limits
 
 #### 设置 AI 积分会话上限
 
-You can cap the amount of AI credits that Copilot can spend on a single session so that long-running or complex tasks don't consume more resources than you expect. See [Setting an AI credit session limit in GitHub Copilot CLI](/en/copilot/how-tos/copilot-cli/use-copilot-cli/set-session-limit).
+You can cap the amount of AI credits that Copilot can spend on a single session so that long-running or complex tasks don't consume more resources than you expect. See [Setting an AI credit session limit in GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/set-session-limit).
 
-你可以为单个会话设置 AI 积分消耗上限，避免长时间运行或复杂任务消耗超出预期的资源。参见[在 GitHub Copilot CLI 中设置 AI 积分会话上限](/en/copilot/how-tos/copilot-cli/use-copilot-cli/set-session-limit)。
+你可以为单个会话设置 AI 积分消耗上限，避免长时间运行或复杂任务消耗超出预期的资源。参见[在 GitHub Copilot CLI 中设置 AI 积分会话上限](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/set-session-limit)。
 
-For more information on how to optimize your AI credits usage generally, see [Optimizing your AI usage to maximize efficiency and reduce cost](/en/copilot/tutorials/optimize-ai-usage).
+For more information on how to optimize your AI credits usage generally, see [Optimizing your AI usage to maximize efficiency and reduce cost](https://docs.github.com/en/copilot/tutorials/optimize-ai-usage).
 
-关于如何整体优化 AI 积分用量的更多信息，参见[优化 AI 用量以最大化效率并降低成本](/en/copilot/tutorials/optimize-ai-usage)。
+关于如何整体优化 AI 积分用量的更多信息，参见[优化 AI 用量以最大化效率并降低成本](https://docs.github.com/en/copilot/tutorials/optimize-ai-usage)。
 
 ### 2. Plan before you code
 
@@ -756,13 +756,13 @@ Then fix each issue one by one, checking them off as you go.
 
 #### 自主完成任务
 
-Switch into autopilot mode to allow Copilot to work autonomously on a task until it is complete. This is ideal for long-running tasks that don't require constant supervision. For more information, see [Allowing GitHub Copilot CLI to work autonomously](/en/copilot/concepts/agents/copilot-cli/autopilot).
+Switch into autopilot mode to allow Copilot to work autonomously on a task until it is complete. This is ideal for long-running tasks that don't require constant supervision. For more information, see [Allowing GitHub Copilot CLI to work autonomously](https://docs.github.com/en/copilot/concepts/agents/copilot-cli/autopilot).
 
-切换到自动驾驶模式，让 Copilot 自主处理任务直至完成。这非常适合不需要持续监督的长时间运行任务。更多信息参见[允许 GitHub Copilot CLI 自主工作](/en/copilot/concepts/agents/copilot-cli/autopilot)。
+切换到自动驾驶模式，让 Copilot 自主处理任务直至完成。这非常适合不需要持续监督的长时间运行任务。更多信息参见[允许 GitHub Copilot CLI 自主工作](https://docs.github.com/en/copilot/concepts/agents/copilot-cli/autopilot)。
 
-Optionally, you can usually speed up large tasks by using the `/fleet` slash command at the start of your prompt to allow Copilot to break the task into parallel subtasks that are run by subagents. For more information, see [Running tasks in parallel with the `/fleet` command](/en/copilot/concepts/agents/copilot-cli/fleet).
+Optionally, you can usually speed up large tasks by using the `/fleet` slash command at the start of your prompt to allow Copilot to break the task into parallel subtasks that are run by subagents. For more information, see [Running tasks in parallel with the `/fleet` command](https://docs.github.com/en/copilot/concepts/agents/copilot-cli/fleet).
 
-或者，你通常可以在提示词开头使用 `/fleet` 斜杠命令来加速大型任务，让 Copilot 把任务拆分为由子智能体运行的并行子任务。更多信息参见[使用 `/fleet` 命令并行运行任务](/en/copilot/concepts/agents/copilot-cli/fleet)。
+或者，你通常可以在提示词开头使用 `/fleet` 斜杠命令来加速大型任务，让 Copilot 把任务拆分为由子智能体运行的并行子任务。更多信息参见[使用 `/fleet` 命令并行运行任务](https://docs.github.com/en/copilot/concepts/agents/copilot-cli/fleet)。
 
 ### 7. Team guidelines
 
@@ -899,12 +899,12 @@ Here is what you will learn:
 
 ### 延伸阅读
 
-- [About GitHub Copilot CLI](/en/copilot/concepts/agents/copilot-cli/about-copilot-cli)
-- [关于 GitHub Copilot CLI](/en/copilot/concepts/agents/copilot-cli/about-copilot-cli)
-- [Using GitHub Copilot CLI](/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview)
-- [使用 GitHub Copilot CLI](/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview)
-- [GitHub Copilot CLI command reference](/en/copilot/reference/copilot-cli-reference/cli-command-reference)
-- [GitHub Copilot CLI 命令参考](/en/copilot/reference/copilot-cli-reference/cli-command-reference)
+- [About GitHub Copilot CLI](https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-copilot-cli)
+- [关于 GitHub Copilot CLI](https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-copilot-cli)
+- [Using GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview)
+- [使用 GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview)
+- [GitHub Copilot CLI command reference](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference)
+- [GitHub Copilot CLI 命令参考](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference)
 - [Copilot plans and pricing](https://github.com/features/copilot/plans)
 - [Copilot 套餐与定价](https://github.com/features/copilot/plans)
 

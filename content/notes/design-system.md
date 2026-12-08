@@ -89,7 +89,7 @@ source: "https://github.com/wwsun/wwsun.github.io"
 
 这是一段标准文章正文段落。我们采用了系统默认优先的 CJK 字体栈，中文由 `PingFang SC`、`Microsoft YaHei` 和 `Noto Sans CJK SC` 兜底，拉丁文字优先使用 `Inter` 和 `system-ui`。在正文长文阅读时，行高固定为 `1.8`，让多行中文之间留有充分的呼吸空间。
 
-这是同一段落内的**加粗文字（Bold）**、_斜体文字（Italic）_、~~删除线（Strikethrough）~~ 以及带有高对比度下划线的 [外部链接示例](https://github.com) 和 [[Wiki]] 内部双向链接。
+这是同一段落内的**加粗文字（Bold）**、_斜体文字（Italic）_、~~删除线（Strikethrough）~~ 以及带有高对比度下划线的 [外部链接示例](https://github.com) 和 `[[Wiki]]` 内部双向链接。
 
 ### 引用块（Blockquote）
 

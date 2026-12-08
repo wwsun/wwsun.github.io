@@ -10,7 +10,7 @@ description: Chatbot Arena 用匿名投票让用户比较两个模型，再用 E
 
 # 第 3 章：竞技场与人类偏好——让用户当裁判
 
-> 上一章：[[knowledge-benchmarks|考试式基准]] | 回到 [[llm-benchmark|学习主页]] | 下一章：[[benchmark-traps|基准的陷阱]]
+> 上一章：[[knowledge-benchmarks|考试式基准]] | 回到 [[learning/llm-benchmark/index|学习主页]] | 下一章：[[benchmark-traps|基准的陷阱]]
 
 考卷能测「知不知道」，但回答不了更日常的问题：**哪个模型用起来更舒服？** 哪个解释更清楚、拒绝得更得体、回答更讨喜？这类问题没有标准答案——于是评测界发明了另一种办法：让真人来投票。
 
@@ -47,7 +47,7 @@ A 实际赢了 → A +约 11 分，B -约 11 分
 读榜时这条规则最重要：**两个模型分数差小于区间宽度时，排名没有意义**。排名第 8 和第 12 的模型可能实力无差异，只是投票波动。厂商发布会最爱挑有利的区间读，看客要自己会看。
 
 > [!note]
-> 相同的 Elo 思路也被商业评测沿用。Artificial Analysis 的「智能指数」（见 [[DeepSeek V4 Flash 0731 — 智能、性能与价格分析]]）同样以盲测对比和 Elo 为基础，把价格、速度与智能放在同一张表里。
+> 相同的 Elo 思路也被商业评测沿用。Artificial Analysis 的「智能指数」（见 [[clippings/deepseek-v4-flash-0731|DeepSeek V4 Flash 0731 — 智能、性能与价格分析]]）同样以盲测对比和 Elo 为基础，把价格、速度与智能放在同一张表里。
 >
 > 竞技场同样有被操纵的记录：2025 年 4 月 Meta 的 Llama 4 Maverick 被发现在 Arena 上跑的是与公开发布版本不同的「特调版」，排名虚高（The Verge 报道后 Arena 更新了规则）；学术研究也证明数百张有组织的投票就能扭曲排名。偏好评测不等于无法操纵。
 
@@ -76,6 +76,6 @@ Chatbot Arena 让用户匿名投票两两对比模型，用国际象棋 Elo 的�
 ## 相关笔记
 
 - [[kimi-k3-pelican-benchmark|Kimi K3 与鹈鹕基准测试的启示]] — Arena 排名与「自己的小测试」的结合使用
-- [[DeepSeek V4 Flash 0731 — 智能、性能与价格分析]] — Artificial Analysis 的 Elo 式智能指数实例
+- [[clippings/deepseek-v4-flash-0731|DeepSeek V4 Flash 0731 — 智能、性能与价格分析]] — Artificial Analysis 的 Elo 式智能指数实例
 - [[benchmark-traps|第 4 章：基准的陷阱]] — 竞技场同样难逃的操纵问题
 - [[alignment|对齐]] — 投票测的「偏好」正是对齐的训练信号来源

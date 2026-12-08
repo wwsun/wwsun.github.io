@@ -1,13 +1,13 @@
 ---
 title: OpenAI Codex 精要 —— AI 辅助智能体开发课程
-description:
+description: "OpenAI Codex 精要课程笔记，介绍如何用 Codex 构建和调试 AI 辅助开发工作流。"
 tags:
   - codex
   - openai
   - course
   - ai-agent
   - clippings
-source:
+source: https://www.freecodecamp.org/news/openai-codex-essentials-ai-assisted-agentic-development-course/
 ---
 
 # OpenAI Codex 精要 —— AI 辅助智能体开发课程

@@ -3,7 +3,7 @@ title: 使用 PLANS.md 在 Codex 中进行多小时问题解决
 tags:
   - codex
 draft: false
-description: 未命名
+description: "用 Codex 执行长任务时的计划、执行与验证方法。"
 source: https://developers.openai.com/cookbook/articles/codex_exec_plans
 ---
 

@@ -4,7 +4,7 @@ tags:
   - claude-code
   - superpowers
 draft: false
-description: 未命名
+description: "Superpowers 插件如何用可组合技能增强 Claude Code 的工程工作流。"
 source: https://www.builder.io/blog/claude-code-superpowers-plugin
 ---
 

@@ -3,7 +3,7 @@ title: OWASP Top 10
 tags:
   - security
 draft: false
-description: 未命名
+description: "OWASP Top 10 2025 版的主要变化与安全风险速览。"
 source:
 ---
 

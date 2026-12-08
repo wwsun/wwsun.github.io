@@ -1,13 +1,13 @@
 ---
 title: 使用 PLANS.md 进行多小时问题解决
-description:
+description: "如何用 PLANS.md 组织多小时、多步骤的 Codex 任务，让长任务保持可追踪和可恢复。"
 tags:
   - codex
   - plans-md
   - ai-coding
   - workflow
   - clippings
-source:
+source: https://developers.openai.com/cookbook/articles/codex_exec_plans
 ---
 
 # 使用 PLANS.md 进行多小时问题解决

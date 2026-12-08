@@ -1,4 +1,5 @@
 ---
+title: "如何写好 v0 提示词"
 description: The best v0 prompts include three things. What you're building, who uses it and when, and your design constraints. This guide walks through the framework with side-by-side tests showing faster generation times, less code, and better UX decisions.
 source: https://vercel.com/blog/how-to-prompt-v0
 author:

@@ -1,4 +1,5 @@
 ---
+title: "团队如何转向 Spec-Driven Development"
 description: 你先设计文档/规范，然后用它们作为实现的输入。接着，把实现过程中发生的事情（调研、代理讨论、评审等）记录下来，作为输出规范，供以后参考。
 source: https://www.reddit.com/r/cursor/comments/1op8a5s/how_i_shifted_my_team_into_specdriven_development/
 author:

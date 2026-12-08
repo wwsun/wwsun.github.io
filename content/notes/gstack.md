@@ -120,7 +120,7 @@ cd ~/gstack && ./setup
 | Slate            | `--host slate`    | `~/.slate/skills/gstack-*/`           |
 | Kiro             | `--host kiro`     | `~/.kiro/skills/gstack-*/`            |
 
-**想添加对另一个代理的支持？** 查看 [docs/ADDING_A_HOST.md](docs/ADDING_A_HOST.md)。
+**想添加对另一个代理的支持？** 查看 [docs/ADDING_A_HOST.md](https://github.com/garrytan/gstack/blob/main/docs/ADDING_A_HOST.md)。
 它是一个 TypeScript 配置文件，零代码更改。
 
 ## 观看它工作
@@ -223,7 +223,7 @@ gstack 是一个过程，不是工具的集合。技能按照冲刺运行的顺�
 | `/setup-deploy`        | **部署配置器** —— `/land-and-deploy` 的一次性设置。检测你的平台、生产 URL 和部署命令。                                                                                                                       |
 | `/gstack-upgrade`      | **自我更新器** —— 将 gstack 升级到最新。检测全局 vs vendored 安装，同步两者，显示变更内容。                                                                                                                  |
 
-**[每个技能的深度 dive 与示例和哲学 →](docs/skills.md)**
+**[每个技能的深度 dive 与示例和哲学 →](https://github.com/garrytan/gstack/blob/main/docs/skills.md)**
 
 ## 并行冲刺
 
@@ -326,12 +326,12 @@ rm -rf .agents/skills/gstack* .factory/skills/gstack* 2>/dev/null
 
 | 文档                            | 涵盖内容                                                    |
 | ------------------------------- | ----------------------------------------------------------- |
-| [技能深度 dive](docs/skills.md) | 每个技能的理念、示例和工作流（包括 Greptile 集成）          |
-| [构建者精神](ETHOS.md)          | 构建者哲学：Boil the Lake、Search Before Building、三层知识 |
-| [架构](ARCHITECTURE.md)         | 设计决策和系统内部                                          |
-| [浏览器参考](BROWSER.md)        | `/browse` 的完整命令参考                                    |
-| [贡献](CONTRIBUTING.md)         | 开发设置、测试、贡献者模式和开发模式                        |
-| [变更日志](CHANGELOG.md)        | 每个版本的新内容                                            |
+| [技能深度 dive](https://github.com/garrytan/gstack/blob/main/docs/skills.md) | 每个技能的理念、示例和工作流（包括 Greptile 集成）          |
+| [构建者精神](https://github.com/garrytan/gstack/blob/main/ETHOS.md)          | 构建者哲学：Boil the Lake、Search Before Building、三层知识 |
+| [架构](https://github.com/garrytan/gstack/blob/main/ARCHITECTURE.md)         | 设计决策和系统内部                                          |
+| [浏览器参考](https://github.com/garrytan/gstack/blob/main/BROWSER.md)        | `/browse` 的完整命令参考                                    |
+| [贡献](https://github.com/garrytan/gstack/blob/main/CONTRIBUTING.md)         | 开发设置、测试、贡献者模式和开发模式                        |
+| [变更日志](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md)        | 每个版本的新内容                                            |
 
 [[gstack-skills]]
 
@@ -378,7 +378,7 @@ gstack 包括**选择加入**的使用遥测以帮助改进项目。以下是确
 - **从不发送什么：** 代码、文件路径、仓库名称、分支名称、提示或任何用户生成的内容。
 - **随时更改：** `gstack-config set telemetry off` 立即禁用所有内容。
 
-数据存储在 [Supabase](https://supabase.com)（开源 Firebase 替代方案）中。模式在 [`supabase/migrations/`](supabase/migrations/) 中 —— 你可以验证确切收集了什么。仓库中的 Supabase 可发布密钥是公钥（如 Firebase API 密钥）—— 行级安全策略拒绝所有直接访问。遥测通过验证的边缘函数流动，强制执行模式检查、事件类型允许列表和字段长度限制。
+数据存储在 [Supabase](https://supabase.com)（开源 Firebase 替代方案）中。模式在 [`supabase/migrations/`](https://github.com/garrytan/gstack/blob/main/supabase/migrations/) 中 —— 你可以验证确切收集了什么。仓库中的 Supabase 可发布密钥是公钥（如 Firebase API 密钥）—— 行级安全策略拒绝所有直接访问。遥测通过验证的边缘函数流动，强制执行模式检查、事件类型允许列表和字段长度限制。
 
 **本地分析始终可用。** 运行 `gstack-analytics` 从本地 JSONL 文件查看你的个人使用仪表板 —— 不需要远程数据。
 

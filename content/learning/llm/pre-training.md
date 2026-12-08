@@ -8,7 +8,7 @@ description: 预训练是 LLM 生命周期中最昂贵也最神秘的阶段：�
 
 # 第 4 章：预训练——在文本海洋里学会预测
 
-> 上一章：[[transformer-inference|Transformer 如何读懂一句话]] | 回到 [[llm|学习主页]] | 下一章：[[alignment|对齐：从补全机器到对话助手]]
+> 上一章：[[transformer-inference|Transformer 如何读懂一句话]] | 回到 [[learning/llm/index|学习主页]] | 下一章：[[alignment|对齐：从补全机器到对话助手]]
 
 上一章讲了模型怎么工作，这一章讲模型怎么「学会」工作。**预训练**（Pre-training）是 LLM 生命周期的第一阶段，也是最烧钱、最神秘的阶段。
 

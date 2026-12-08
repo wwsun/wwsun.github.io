@@ -10,7 +10,7 @@ description: "OpenSpec 帮助你和 AI 编码助手在编写任何代码之前�
 
 # 快速上手
 
-本指南介绍了在安装并初始化 OpenSpec 之后如何使用它。安装说明请参阅[主 README](../README.md#quick-start)。
+本指南介绍了在安装并初始化 OpenSpec 之后如何使用它。安装说明请参阅[主 README](https://github.com/Fission-AI/OpenSpec/blob/main/README.md#quick-start)。
 
 安装完成后首先执行 `openspec init`
 

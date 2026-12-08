@@ -10,7 +10,7 @@ description: 考试题测不出真实工作能力。本章讲新一代智能体�
 
 # 第 5 章：智能体与效率基准——从「答题」到「干活」
 
-> 上一章：[[benchmark-traps|基准的陷阱]] | 回到 [[llm-benchmark|学习主页]] | 下一章：[[reading-leaderboards|如何读榜与自测]]
+> 上一章：[[benchmark-traps|基准的陷阱]] | 回到 [[learning/llm-benchmark/index|学习主页]] | 下一章：[[reading-leaderboards|如何读榜与自测]]
 
 选择题可以背，代码题可以刷，但**「把这个真实项目的 bug 修掉」「把这封邮件得体地回掉」**——这类任务没有标准答案，也无法靠背题解决。当 LLM 从「答题机器」进化为「干活代理」（agent），评测也必须跟着进化。
 
@@ -46,8 +46,8 @@ SWE-bench 只测写代码。真实工作远不止于此：回邮件、查日历�
 
 传统评测只问「对不对」。但同样对的模型，一个每次回答烧掉 2 万 token、另一个只用 2 千——对用户而言差异巨大。于是**效率维度**进入评测：
 
-- **token 效率**：每个任务消耗多少 token（推理模型尤其值得盯：见 [[Kimi K3 与鹈鹕基准测试的启示]] 中 K3 一个简单 SVG 任务烧掉 1.6 万 token 的例子）；
-- **成本**：跑完整套评测要花多少钱——[[DeepSeek V4 Flash 0731 — 智能、性能与价格分析]] 里 Artificial Analysis 的智能指数评估单模型成本就有据可查；
+- **token 效率**：每个任务消耗多少 token（推理模型尤其值得盯：见 [[clippings/kimi-k3-pelican-benchmark|Kimi K3 与鹈鹕基准测试的启示]] 中 K3 一个简单 SVG 任务烧掉 1.6 万 token 的例子）；
+- **成本**：跑完整套评测要花多少钱——[[clippings/deepseek-v4-flash-0731|DeepSeek V4 Flash 0731 — 智能、性能与价格分析]] 里 Artificial Analysis 的智能指数评估单模型成本就有据可查；
 - **速度**：首 token 延迟与吞吐，直接决定对话体验。
 
 Artificial Analysis 的「智能指数」正是把智能（Elo 式盲测）、价格、速度合为一张三维坐标，让「性价比」这个直觉变得可测量。
@@ -62,12 +62,12 @@ Artificial Analysis 的「智能指数」正是把智能（Elo 式盲测）、�
 - SWE-bench Verified 由人工重审筛除含糊 issue：待验证（官方站点 swebench.com 口径，本次审查未能直接访问；「约 500 题」的常见说法未直接核实）
 - PinchBench 三重评分与效率指标（score_per_1k_tokens / score_per_dollar）：已核实（[[PinchBench]] 笔记，基于项目源码分析）
 - LLM-as-judge 的偏差问题（偏爱冗长、偏好自身风格）与混合评分制衡：行业共识性结论，未逐条核实——待验证
-- Artificial Analysis 智能指数含盲测与价格/速度维度、单模型评估成本 237.07 美元——已核实（[[DeepSeek V4 Flash 0731 — 智能、性能与价格分析]] 笔记）
+- Artificial Analysis 智能指数含盲测与价格/速度维度、单模型评估成本 237.07 美元——已核实（[[clippings/deepseek-v4-flash-0731|DeepSeek V4 Flash 0731 — 智能、性能与价格分析]] 笔记）
 
 ## 相关笔记
 
 - [[PinchBench]] — 本知识库中完整的智能体基准实例解析
-- [[Kimi K3 与鹈鹕基准测试的启示]] — 推理 token 消耗的直观案例
-- [[DeepSeek V4 Flash 0731 — 智能、性能与价格分析]] — 智能指数与效率指标的实例
+- [[clippings/kimi-k3-pelican-benchmark|Kimi K3 与鹈鹕基准测试的启示]] — 推理 token 消耗的直观案例
+- [[clippings/deepseek-v4-flash-0731|DeepSeek V4 Flash 0731 — 智能、性能与价格分析]] — 智能指数与效率指标的实例
 - [[beyond|番外：工程魔法]] — KV Cache、量化等影响「速度与成本」的工程手段
 - [[reading-leaderboards|第 6 章：如何读榜与自测]] — 综合使用这些基准的方法

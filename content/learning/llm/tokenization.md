@@ -8,7 +8,7 @@ description: 神经网络只认数字不认字，分词（Tokenization）就是�
 
 # 第 2 章：分词——把文字切成模型能吃的块
 
-> 上一章：[[what-is-an-llm|LLM 是什么]] | 回到 [[llm|学习主页]] | 下一章：[[transformer-inference|Transformer 如何读懂一句话]]
+> 上一章：[[what-is-an-llm|LLM 是什么]] | 回到 [[learning/llm/index|学习主页]] | 下一章：[[transformer-inference|Transformer 如何读懂一句话]]
 
 神经网络是矩阵运算的机器，只吃数字。所以任何文本进入 LLM 之前，都要先经过一道翻译工序：**分词**（Tokenization），把字符串切成一个个 **token**，再映射成整数编号（token ID）。
 

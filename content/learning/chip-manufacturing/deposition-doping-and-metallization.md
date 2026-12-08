@@ -9,7 +9,7 @@ description: 沉积如何长出新材料薄膜、离子注入如何给硅掺入�
 
 # 第 3 站：沉积、掺杂与金属化
 
-> 上一站：[[lithography-and-etching|光刻与蚀刻]] | 回到 [[chip-manufacturing|学习主页]] | 下一站：[[packaging-and-testing|封装与测试]]
+> 上一站：[[lithography-and-etching|光刻与蚀刻]] | 回到 [[learning/chip-manufacturing/index|学习主页]] | 下一站：[[packaging-and-testing|封装与测试]]
 
 刻好一层图案后，芯片进入「生长」阶段：长出新材料、掺入杂质、连上导线。晶体管不是「雕」出来的，而是「长」出来的。
 

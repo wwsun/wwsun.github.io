@@ -8,7 +8,7 @@ description: LLM 的本质是一个在巨量文本上训练出来的「下一个
 
 # 第 1 章：LLM 是什么——一台预测下一个词的机器
 
-> 回到 [[llm|学习主页]] | 下一章：[[tokenization|分词：把文字切成模型能吃的块]]
+> 回到 [[learning/llm/index|学习主页]] | 下一章：[[tokenization|分词：把文字切成模型能吃的块]]
 
 大语言模型（Large Language Model, LLM）这个名字拆开看：**大**、**语言**、**模型**。三者都重要，但最反直觉的是——它从头到尾只做一件事：**预测下一个 token**（token 大致可以理解为「词的碎片」，下一章细说）。
 
@@ -70,4 +70,3 @@ LLM 是一台在人类全部文本上训练出来的「下一个 token 预测器
 - [[llm-overview|Large Language Model]] — 知识库总览，覆盖架构与生命周期全图
 - [[llm-vs-nlp|LLM 与 NLP 的区别]] — 为什么说 LLM 是新范式而非 NLP 的延续
 - [[scaling-laws|Scaling Laws]] — 规模与能力的幂律关系
-- [[attention-is-all-you-need]] — Transformer 原始论文精读剪报

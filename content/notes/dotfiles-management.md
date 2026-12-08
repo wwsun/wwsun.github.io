@@ -4,7 +4,7 @@ tags:
   - zsh
   - git
 draft: false
-description: 未命名
+description: "用 Git bare repo 管理 dotfiles 的初始化、别名与跨机器同步方法。"
 source:
 ---
 

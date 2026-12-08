@@ -9,7 +9,7 @@ description: 晶圆如何被划片切割成裸片、封装成可插接的芯片�
 
 # 第 4 站：封装与测试
 
-> 上一站：[[deposition-doping-and-metallization|沉积、掺杂与金属化]] | 回到 [[chip-manufacturing|学习主页]]
+> 上一站：[[deposition-doping-and-metallization|沉积、掺杂与金属化]] | 回到 [[learning/chip-manufacturing/index|学习主页]]
 
 晶圆上的电路造完了，但离「芯片」还差最后一站：切成一颗颗裸片、包上外壳、筛出合格品。
 

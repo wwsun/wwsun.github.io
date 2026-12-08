@@ -1,8 +1,10 @@
 ---
 title: 思考——快、慢与 AI
-tags: null
+tags:
+  - thinking
+  - ai
 draft: false
-description: 未命名
+description: "从思考的快与慢两套系统出发，讨论人类直觉与 AI 推理的相似与差异。"
 source: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6097646"
 date: 2026-03-31T06:02:38.679Z
 ---

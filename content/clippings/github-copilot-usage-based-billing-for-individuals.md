@@ -100,11 +100,11 @@ Copilot Free 每月包含 2,000 次代码补全、AI 积分额度和自动模型
 - 在续订时降级为 Copilot Free。
 
 > [!warning] 注意
-> 从 **2026 年 6 月 1 日** 起，仍在**原有年付计费方案**上的 Copilot Pro 和 Copilot Pro+ 订阅用户，将经历模型倍率变化。请参阅 [[Model multipliers for annual plans staying on request-based billing]]。
+> 从 **2026 年 6 月 1 日** 起，仍在**原有年付计费方案**上的 Copilot Pro 和 Copilot Pro+ 订阅用户，将经历模型倍率变化。请参阅 “Model multipliers for annual plans staying on request-based billing”。
 
 ### 后续步骤
 
-有关如何为按量计费做准备的指南，请参阅 [[Preparing for your move to usage-based billing]]。
+有关如何为按量计费做准备的指南，请参阅 “Preparing for your move to usage-based billing”。
 
 ---
 

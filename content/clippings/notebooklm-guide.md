@@ -1,4 +1,5 @@
 ---
+title: "NotebookLM 使用指南"
 description: 很多人第一次用 NotebookLM，会出现一种“两极分化”的体验：这里的差距，往往不在于对NotebookLM的功能熟不熟悉，而在于你是把 NotebookLM 当成一个聊天工具，还是当成一套信息转化流程
 source: https://mp.weixin.qq.com/s/M5Hb0oX-ExpiPT2xizE2Ig
 author:

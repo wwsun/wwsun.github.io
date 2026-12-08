@@ -9,7 +9,7 @@ description: 光刻如何把电路图案从掩膜投射到晶圆的光刻胶上�
 
 # 第 2 站：光刻与蚀刻
 
-> 上一站：[[from-sand-to-wafer|从沙子到晶圆]] | 回到 [[chip-manufacturing|学习主页]] | 下一站：[[deposition-doping-and-metallization|沉积、掺杂与金属化]]
+> 上一站：[[from-sand-to-wafer|从沙子到晶圆]] | 回到 [[learning/chip-manufacturing/index|学习主页]] | 下一站：[[deposition-doping-and-metallization|沉积、掺杂与金属化]]
 
 拿到镜面晶圆之后，问题变成：怎么把电路图案「画」上去？答案是一套组合拳——光刻（lithography）负责印图案，蚀刻（etching）负责刻出来。这一对工序在芯片制造中要重复几十次，因为芯片是层层堆出来的。
 

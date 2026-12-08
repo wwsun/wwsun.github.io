@@ -1,6 +1,6 @@
 ---
 title: GPT-5.4 vs GLM-5：开源终于追上闭源 AI 了吗？
-description:
+description: "GPT-5.4 与 GLM-5 的实测对比，讨论开源模型是否已经追平闭源模型。"
 tags:
   - gpt-5
   - glm-5
@@ -8,7 +8,7 @@ tags:
   - llm
   - ai-comparison
   - clippings
-source:
+source: https://www.freecodecamp.org/news/gpt-5-4-vs-glm-5-is-open-source-finally-matching-proprietary-ai/
 ---
 
 # GPT-5.4 vs GLM-5：开源终于追上闭源 AI 了吗？

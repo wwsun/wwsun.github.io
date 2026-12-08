@@ -52,9 +52,9 @@ For clarifying questions, Claude generates the questions and options. Your role 
 
 对于澄清问题，问题和选项由 Claude 生成。你的角色是把它们呈现给用户并返回用户的选择。你不能在此流程中追加自己的问题；如果需要自己向用户提问，请在应用程序逻辑中单独处理。
 
-The callback can stay pending indefinitely. Execution remains paused until your callback returns, and the SDK only cancels the wait when the query itself is cancelled. If a user might take longer to respond than your process can reasonably stay running, return the [`defer` hook decision](/docs/en/hooks#defer-a-tool-call-for-later), which lets the process exit and resume later from the persisted session.
+The callback can stay pending indefinitely. Execution remains paused until your callback returns, and the SDK only cancels the wait when the query itself is cancelled. If a user might take longer to respond than your process can reasonably stay running, return the [`defer` hook decision](https://code.claude.com/docs/en/hooks#defer-a-tool-call-for-later), which lets the process exit and resume later from the persisted session.
 
-回调可以无限期地保持挂起状态。执行会一直暂停，直到你的回调返回，SDK 只有在查询本身被取消时才会取消等待。如果用户可能需要比进程合理存续时间更久才响应，请返回 [`defer` 钩子决策](/docs/en/hooks#defer-a-tool-call-for-later)，它允许进程退出，之后从持久化的会话中恢复。
+回调可以无限期地保持挂起状态。执行会一直暂停，直到你的回调返回，SDK 只有在查询本身被取消时才会取消等待。如果用户可能需要比进程合理存续时间更久才响应，请返回 [`defer` 钩子决策](https://code.claude.com/docs/en/hooks#defer-a-tool-call-for-later)，它允许进程退出，之后从持久化的会话中恢复。
 
 ## Detect when Claude needs input
 
@@ -87,10 +87,10 @@ The callback fires in two cases:
 
 回调在两种情况下触发：
 
-1. **Tool needs approval**: Claude wants to use a tool that isn't auto-approved by a [permission rule](/docs/en/agent-sdk/permissions) or permission mode. Check `tool_name` for the tool (e.g., `"Bash"`, `"Write"`).
+1. **Tool needs approval**: Claude wants to use a tool that isn't auto-approved by a [permission rule](https://code.claude.com/docs/en/agent-sdk/permissions) or permission mode. Check `tool_name` for the tool (e.g., `"Bash"`, `"Write"`).
 2. **Claude asks a question**: Claude calls the `AskUserQuestion` tool. Check if `tool_name == "AskUserQuestion"` to handle it differently. If you specify a `tools` array, include `AskUserQuestion` for this to work. See [Handle clarifying questions](#handle-clarifying-questions) for details.
 
-3. **工具需要审批**：Claude 想使用一个未被[权限规则](/docs/en/agent-sdk/permissions)或权限模式自动批准的工具。检查 `tool_name` 来判断是哪个工具（例如 `"Bash"`、`"Write"`）。
+3. **工具需要审批**：Claude 想使用一个未被[权限规则](https://code.claude.com/docs/en/agent-sdk/permissions)或权限模式自动批准的工具。检查 `tool_name` 来判断是哪个工具（例如 `"Bash"`、`"Write"`）。
 4. **Claude 提问**：Claude 调用了 `AskUserQuestion` 工具。检查 `tool_name == "AskUserQuestion"` 来区别处理。如果你指定了 `tools` 数组，需要把 `AskUserQuestion` 包含进去才能生效。详见[处理澄清问题](#handle-clarifying-questions)。
 
 The callback never fires for auto-approved tools. Any approval earlier in the permission evaluation flow, an allow rule or a mode like `acceptEdits` or `bypassPermissions`, resolves the call before `canUseTool` is consulted. If you list a tool bare in `allowed_tools`, a `canUseTool` check for that tool runs only when the evaluation flow routes the call back to a prompt, such as an ask rule or `plan` mode. For logic that must apply to every tool call, use a `PreToolUse` hook, which executes before the rest of the flow and can allow, deny, or modify requests.
@@ -117,13 +117,13 @@ Once you've passed a `canUseTool` callback in your query options, it fires when 
 | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `toolName`                          | The name of the tool Claude wants to use (e.g., `"Bash"`, `"Write"`, `"Edit"`)                                                                                                                                                                                                                                                             |
 | `input`                             | The parameters Claude is passing to the tool. Contents vary by tool.                                                                                                                                                                                                                                                                       |
-| `options` (TS) / `context` (Python) | Additional context including optional `suggestions` (proposed `PermissionUpdate` entries to avoid re-prompting) and a cancellation signal. In TypeScript, `signal` is an `AbortSignal`; in Python, the signal field is reserved for future use. See [`ToolPermissionContext`](/docs/en/agent-sdk/python#toolpermissioncontext) for Python. |
+| `options` (TS) / `context` (Python) | Additional context including optional `suggestions` (proposed `PermissionUpdate` entries to avoid re-prompting) and a cancellation signal. In TypeScript, `signal` is an `AbortSignal`; in Python, the signal field is reserved for future use. See [`ToolPermissionContext`](https://code.claude.com/docs/en/agent-sdk/python#toolpermissioncontext) for Python. |
 
 | 参数                                 | 描述                                                                                                                                                                                                                                                                                 |
 | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `toolName`                           | Claude 想使用的工具名称（例如 `"Bash"`、`"Write"`、`"Edit"`）                                                                                                                                                                                                                        |
 | `input`                              | Claude 传递给工具的参数。内容因工具而异。                                                                                                                                                                                                                                            |
-| `options`（TS）/ `context`（Python） | 额外上下文，包括可选的 `suggestions`（为避免重复询问而提议的 `PermissionUpdate` 条目）和一个取消信号。在 TypeScript 中，`signal` 是 `AbortSignal`；在 Python 中，signal 字段保留供将来使用。Python 参见 [`ToolPermissionContext`](/docs/en/agent-sdk/python#toolpermissioncontext)。 |
+| `options`（TS）/ `context`（Python） | 额外上下文，包括可选的 `suggestions`（为避免重复询问而提议的 `PermissionUpdate` 条目）和一个取消信号。在 TypeScript 中，`signal` 是 `AbortSignal`；在 Python 中，signal 字段保留供将来使用。Python 参见 [`ToolPermissionContext`](https://code.claude.com/docs/en/agent-sdk/python#toolpermissioncontext)。 |
 
 The `input` object contains tool-specific parameters. Common examples:
 
@@ -143,9 +143,9 @@ The `input` object contains tool-specific parameters. Common examples:
 | `Edit`  | `file_path`、`old_string`、`new_string` |
 | `Read`  | `file_path`、`offset`、`limit`          |
 
-See the SDK reference for complete input schemas: [Python](/docs/en/agent-sdk/python#tool-input%2Foutput-types) | [TypeScript](/docs/en/agent-sdk/typescript#tool-input-types).
+See the SDK reference for complete input schemas: [Python](https://code.claude.com/docs/en/agent-sdk/python#tool-input%2Foutput-types) | [TypeScript](https://code.claude.com/docs/en/agent-sdk/typescript#tool-input-types).
 
-完整的输入结构参见 SDK 参考：[Python](/docs/en/agent-sdk/python#tool-input%2Foutput-types) | [TypeScript](/docs/en/agent-sdk/typescript#tool-input-types)。
+完整的输入结构参见 SDK 参考：[Python](https://code.claude.com/docs/en/agent-sdk/python#tool-input%2Foutput-types) | [TypeScript](https://code.claude.com/docs/en/agent-sdk/typescript#tool-input-types)。
 
 You can display this information to the user so they can decide whether to allow or reject the action, then return the appropriate response.
 
@@ -1035,13 +1035,13 @@ Custom tools give you full control over the interaction, but require more implem
 
 ## 相关资源
 
-- [Configure permissions](/docs/en/agent-sdk/permissions): set up permission modes and rules
-- [Control execution with hooks](/docs/en/agent-sdk/hooks): run custom code at key points in the agent lifecycle
-- [TypeScript SDK reference](/docs/en/agent-sdk/typescript#canusetool): full canUseTool API documentation
+- [Configure permissions](https://code.claude.com/docs/en/agent-sdk/permissions): set up permission modes and rules
+- [Control execution with hooks](https://code.claude.com/docs/en/agent-sdk/hooks): run custom code at key points in the agent lifecycle
+- [TypeScript SDK reference](https://code.claude.com/docs/en/agent-sdk/typescript#canusetool): full canUseTool API documentation
 
-- [配置权限](/docs/en/agent-sdk/permissions)：设置权限模式和规则
-- [使用钩子控制执行](/docs/en/agent-sdk/hooks)：在智能体生命周期的关键节点运行自定义代码
-- [TypeScript SDK 参考](/docs/en/agent-sdk/typescript#canusetool)：完整的 canUseTool API 文档
+- [配置权限](https://code.claude.com/docs/en/agent-sdk/permissions)：设置权限模式和规则
+- [使用钩子控制执行](https://code.claude.com/docs/en/agent-sdk/hooks)：在智能体生命周期的关键节点运行自定义代码
+- [TypeScript SDK 参考](https://code.claude.com/docs/en/agent-sdk/typescript#canusetool)：完整的 canUseTool API 文档
 
 ---
 

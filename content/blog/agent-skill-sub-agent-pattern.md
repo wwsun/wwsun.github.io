@@ -14,7 +14,7 @@ source: null
 
 复杂 Skill 最容易失败的地方，不是步骤写得不够细，而是主 agent 在收集信息、执行任务、处理中间状态时把上下文搅在一起。一个更稳的做法是：==先收集，再分派==。
 
-这篇文章记录一种适合 [[Claude Code]] 的 Skill 设计模式：主 agent 只负责轻量的信息收集和用户交互，真正的长链路执行交给 sub-agent。它可以和 [[How to write good agent skills]]、[[Agent Skills 构建指南]] 里的基础设计原则配合使用。
+这篇文章记录一种适合 [[notes/claude-code|Claude Code]] 的 Skill 设计模式：主 agent 只负责轻量的信息收集和用户交互，真正的长链路执行交给 sub-agent。它可以和 [[blog/write-agent-skill|How to write good agent skills]]、[[blog/building-skills-for-claude|Agent Skills 构建指南]] 里的基础设计原则配合使用。
 
 ## 问题背景
 
@@ -28,7 +28,7 @@ source: null
 
 ## 从 Superpowers 学到的设计原则
 
-[[Superpowers - 流行的 Claude 插件包]] 的一个关键设计哲学是：每个 Skill 只做一件事，复杂工作通过 sub-agent 分派完成。
+[[notes/superpower|Superpowers - 流行的 Claude 插件包]] 的一个关键设计哲学是：每个 Skill 只做一件事，复杂工作通过 sub-agent 分派完成。
 
 以 `subagent-driven-development` 为例，它的流程可以抽象成这样：
 

@@ -874,7 +874,7 @@ Claude: > browse resume
 
 **安全说明：** `/browse` 运行持久的 Chromium 会话。Cookies、localStorage 和会话状态在命令之间延续。不要针对敏感的生产环境使用它，除非你有意为之 —— 它是一个具有真实状态的真实浏览器。会话在空闲30分钟后自动关闭。
 
-有关完整的命令参考，请参阅 [BROWSER.md](../BROWSER.md)。
+有关完整的命令参考，请参阅 [BROWSER.md](https://github.com/garrytan/gstack/blob/main/BROWSER.md)。
 
 ---
 

@@ -5,7 +5,7 @@ tags:
   - superpowers
   - claude-code
 draft: false
-description: 未命名
+description: "以 Agent 为中心的开发工作流、工具链与协作模式。"
 source:
 ---
 
