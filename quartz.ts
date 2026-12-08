@@ -7,6 +7,7 @@ import {
   TopNav,
 } from "./quartz/components"
 import { PageTypeDispatcher } from "./quartz/plugins/pageTypes"
+import { applySiteLayout } from "./quartz/site-layout"
 
 const config = await loadQuartzConfig()
 const baseLayout = await loadQuartzLayout()
@@ -59,21 +60,12 @@ export const layout = await loadQuartzLayout({
   },
 })
 
-// Replace FolderPage body with custom FolderContent so directory pages share the feed style
-const folderPageType = config.plugins.pageTypes?.find(
-  (pt) => typeof pt === "object" && pt !== null && "name" in pt && pt.name === "FolderPage",
+// Replace FolderPage body and PageTypeDispatcher layout with the site customizations.
+applySiteLayout(config, layout, FolderContent, (siteLayout) =>
+  PageTypeDispatcher({
+    defaults: siteLayout.defaults as typeof layout.defaults,
+    byPageType: siteLayout.byPageType as typeof layout.byPageType,
+  }),
 )
-if (folderPageType && "body" in folderPageType) {
-  folderPageType.body = FolderContent
-}
-
-// Replace PageTypeDispatcher in config.plugins.emitters with customized layout
-const dispatcherIdx = config.plugins.emitters.findIndex((e) => e.name === "PageTypeDispatcher")
-if (dispatcherIdx !== -1) {
-  config.plugins.emitters[dispatcherIdx] = PageTypeDispatcher({
-    defaults: layout.defaults,
-    byPageType: layout.byPageType,
-  })
-}
 
 export default config
