@@ -13,15 +13,15 @@
 
 所有笔记与静态资源均位于 `content/` 目录下：
 
-| 目录 / 文件          | 说明                                                                  |
-| -------------------- | --------------------------------------------------------------------- |
-| `content/blog/`      | 原创深度长文与体系化思考（AI Agent 架构、Claude Code 实践、工程化等） |
-| `content/learning/`  | 系统化专题学习产出（结合「知识库 + 低多边形 3D 模拟动画」的交互笔记） |
-| `content/clippings/` | 精选业界前沿技术文章、工程规范与中英双语对照译文                      |
-| `content/notes/`     | 通用知识卡片、技术词条、工具链手册、提示词模板、读书笔记与实践备忘    |
-| `content/assets/`    | 图片与静态媒体资源                                                    |
-| `content/*.base`     | Obsidian Bases 数据视图配置文件                                       |
-| `content/tags.json`  | 全站标签汇总索引（由 `scripts/sync-tags.ts` 自动扫描生成）            |
+| 目录 / 文件          | 说明                                                                         |
+| -------------------- | ---------------------------------------------------------------------------- |
+| `content/blog/`      | 原创深度长文与体系化思考（AI Agent 架构、Claude Code 实践、工程化等）        |
+| `content/learning/`  | 系统化专题学习产出（结合「知识库 + 低多边形 3D 模拟动画」的交互笔记）        |
+| `content/clippings/` | 精选业界前沿技术文章、工程规范与中英双语对照译文                             |
+| `content/notes/`     | 通用知识卡片、技术词条、工具链手册、提示词模板、读书笔记与实践备忘           |
+| `content/assets/`    | 图片与静态媒体资源                                                           |
+| `content/*.base`     | Obsidian Bases 数据视图配置文件                                              |
+| `content/tags.json`  | 全站标签白名单（`npm run sync-tags` 登记，上限见 `scripts/tag-policy.json`） |
 
 ## 技术栈
 
@@ -57,8 +57,14 @@ npm start
 # 本地构建并启动预览服务
 npm start
 
-# 同步全站 Frontmatter 标签至 content/tags.json
+# 把内容里的新标签登记进 content/tags.json 白名单
 npm run sync-tags
+
+# 校验标签白名单、单篇上限（4 个）与近重复变体
+npm run check:tags
+
+# 打印标签词频分布，辅助合并与退役
+npm run tags:report
 
 # 单文件格式化（日常编辑推荐）
 npx prettier --write content/path/to/file.md
@@ -84,19 +90,20 @@ npx quartz sync
 
 ## 写作与维护约定
 
-1. **Frontmatter 规范**：新建笔记参考 `templates/default.md`，必须包含完整的 `title`、`tags`、`description`（外部剪藏或引用需补充 `source`）：
+1. **Frontmatter 规范**：新建笔记参考 `templates/default.md`，必须包含完整的 `title`、`date`、`tags`、`description`（外部剪藏或引用需补充 `source`）；`date` 决定文章列表的排序：
    ```yaml
    ---
    title: "笔记标题"
+   date: 2026-01-01
    tags:
-     - ai-agent
+     - agent
    description: 一句话概括核心内容
    source: https://example.com/optional-source
    ---
    ```
 2. **文件命名**：使用描述性、URL 友好的短横线格式（`foo-bar.md`）。
 3. **内部链接**：统一使用最短路径的 `[[Wiki-link]]` 格式（如 `[[my-note|显示文本]]`）。
-4. **标签同步**：新增或修改笔记 `tags` 后，执行 `npm run sync-tags` 更新标签索引。
+4. **标签预算**：每篇最多 4 个标签，从 `scripts/tag-taxonomy.md` 的 51 个类目里选；确需新标签时先合并或退役旧类目，再 `npm run sync-tags` 登记，与已有标签仅差复数或连字符会直接失败。
 
 ## Agent Skills
 
@@ -112,4 +119,4 @@ npx quartz sync
 
 ## 内容体检
 
-`npm run check` 会先跑 TypeScript 类型检查，再执行 `scripts/check-content.ts`，校验 frontmatter、标签格式、本地链接与媒体引用，并确认 `content/tags.json` 与正文标签同步。历史遗留问题可记录在 `scripts/content-baseline.json` 作为 warning 放行（当前清单为空）；新增的断链或缺失媒体会直接让检查失败，已修复的 baseline 条目会提示移除。
+`npm run check` 会先跑 TypeScript 类型检查，再执行 `scripts/check-content.ts` 与 `scripts/sync-tags.ts --check`，校验 frontmatter、标签格式、本地链接与媒体引用，并校验标签白名单、单篇上限（4 个）与近重复变体；白名单上限和存量超限债务记录在 `scripts/tag-policy.json`。历史遗留问题可记录在 `scripts/content-baseline.json` 作为 warning 放行（当前清单为空）；新增的断链或缺失媒体会直接让检查失败，已修复的 baseline 条目会提示移除。
