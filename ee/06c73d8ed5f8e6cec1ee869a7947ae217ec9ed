@@ -1,0 +1,561 @@
+quartz.ts
+  cda8870ea7036efa 10,63-68
+quartz/site-layout.ts
+  cda8870ea7036efa 1-49
+quartz/site-layout.test.ts
+  cda8870ea7036efa 1-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "ee06c73d8ed5f8e6cec1ee869a7947ae217ec9ed",
+  "prompts": {
+    "cda8870ea7036efa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25426-60f9-73d0-86ed-99a4a905568c",
+        "model": "raven/deepseek-flash"
+      },
+      "human_author": "wwsun",
+      "messages": [],
+      "total_additions": 1092,
+      "total_deletions": 317,
+      "accepted_lines": 469,
+      "overriden_lines": 13,
+      "per_file_stats": {
+        "content/clippings/openai-codex-essentials-course.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "content/clippings/claude-code-practical-guide.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "quartz/site-layout.ts": {
+          "additions": 49,
+          "accepted_lines": 49
+        },
+        "content/learning/llm/beyond.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/learning/index.md": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "content/clippings/claude-agent-sdk-complete-guide.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "content/notes/dotfiles-management.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/notes/claude-agent-sandbox.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "scripts/check-content.mjs": {
+          "additions": 277,
+          "deletions": 3
+        },
+        "content/learning/llm-benchmark/benchmark-traps.md": {
+          "additions": 8,
+          "deletions": 8,
+          "accepted_lines": 8
+        },
+        "content/notes/eza.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/popo-doc-sandbox-execution-model.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "content/learning/llm-benchmark/arena-and-preference.md": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "content/clippings/codex-cli-port-justhtml-to-js.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "package.json": {
+          "additions": 6,
+          "deletions": 4,
+          "accepted_lines": 4,
+          "overriden_lines": 1
+        },
+        "content/notes/claude-md-guide.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/claude-cowork-code-lesson.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/copilot-cli-best-practices.md": {
+          "additions": 22,
+          "deletions": 22,
+          "accepted_lines": 22
+        },
+        "content/notes/anthropic-skills.md": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "content/clippings/attention-is-all-you-need.md": {
+          "additions": 1
+        },
+        "quartz.ts": {
+          "additions": 19,
+          "deletions": 27,
+          "accepted_lines": 7
+        },
+        "content/clippings/agentic-software-development.md": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "content/learning/llm-benchmark/index.md": {
+          "additions": 6,
+          "deletions": 6,
+          "accepted_lines": 6
+        },
+        "scripts/sync-tags.ts": {
+          "additions": 39,
+          "deletions": 21,
+          "accepted_lines": 18,
+          "overriden_lines": 9
+        },
+        "content/blog/claude-code-deep-usage-summary.md": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "content/learning/chip-manufacturing/packaging-and-testing.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/notes/claude-code-superpower-plugin.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/notes/gstack.md": {
+          "additions": 9,
+          "deletions": 9,
+          "accepted_lines": 9
+        },
+        "content/notes/stitch-2-with-claude-code.md": {
+          "additions": 5,
+          "deletions": 2
+        },
+        "content/notes/agents-md-best-practices.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/notes/agent-developer-roadmap.md": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "content/blog/agent-skill-design-lessons.md": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 4
+        },
+        "content/clippings/workflow-to-skill-five-steps.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/how-to-prompt-v0.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "content/notes/pai.md": {
+          "additions": 218
+        },
+        "content/notes/bat.md": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "content/clippings/handle-approvals-and-user-input.md": {
+          "additions": 14,
+          "deletions": 14,
+          "accepted_lines": 14
+        },
+        "content/clippings/generate-editable-ppt.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "content/tags.json": {
+          "additions": 6,
+          "accepted_lines": 5
+        },
+        "content/clippings/codex-plans-md-guide.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "content/learning/chip-manufacturing/from-sand-to-wafer.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/notes/codex-features.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/learning/llm-benchmark/agentic-and-efficiency.md": {
+          "additions": 6,
+          "deletions": 6,
+          "accepted_lines": 6
+        },
+        "content/notes/fake-random-address.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "content/learning/llm/pre-training.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/gemini-3-0-system-prompt.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/opensandbox-architecture.md": {
+          "additions": 14,
+          "deletions": 13,
+          "accepted_lines": 14
+        },
+        "content/learning/llm/tokenization.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/notes/gpt-5-6.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/notes/get-shit-down.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "content/clippings/codex-follow-goals.md": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "content/clippings/get-started-with-claude-cowork.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/notebooklm-guide.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/claude-code-6-months-review.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/blog/agent-skill-sub-agent-pattern.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "content/notes/context-document.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "content/blog/thinking-fast-slow-ai.md": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "content/learning/chip-manufacturing/deposition-doping-and-metallization.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/claude-code-tutorial-level-2.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "content/notes/curl.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "quartz/site-layout.test.ts": {
+          "additions": 74,
+          "deletions": 7,
+          "accepted_lines": 67
+        },
+        "content/learning/llm-benchmark/knowledge-benchmarks.md": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "content/clippings/ai-agent-development-pitfalls.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/working-with-ai.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "content/blog/how-to-read-a-book.md": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "content/learning/llm-benchmark/reading-leaderboards.md": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 4
+        },
+        "content/notes/gstack-skills.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/deepseek-v4-flash-0731.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "content/learning/llm/what-is-an-llm.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/notes/git-rebase.md": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "content/blog/how-i-use-openclaw.md": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 4
+        },
+        "content/notes/claude-code-settings.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/claude-code-worktrees.md": {
+          "additions": 25,
+          "deletions": 25,
+          "accepted_lines": 25
+        },
+        "scripts/content-baseline.json": {
+          "additions": 24,
+          "deletions": 1,
+          "accepted_lines": 4,
+          "overriden_lines": 2
+        },
+        "content/clippings/gpt-5-2-prompting-guide.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "content/learning/llm/transformer-inference.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/notes/codex-exec-plans.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/notes/kill-port.md": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "content/clippings/teaching-claude-why.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "content/notes/OWASP-Top-10.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        ".github/workflows/deploy.yaml": {
+          "additions": 6,
+          "deletions": 4,
+          "accepted_lines": 6
+        },
+        "content/notes/openspec.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/learning/chip-manufacturing/index.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/claude-skills-tutorial.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/gpt-5-4-vs-glm-5-comparison.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "content/notes/colima-rancher-podman-comparsion.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/learning/llm/alignment.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/devin-2025-performance-review.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "AGENTS.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "README.md": {
+          "additions": 15,
+          "deletions": 8,
+          "accepted_lines": 13,
+          "overriden_lines": 1
+        },
+        "quartz/site-config.test.ts": {
+          "additions": 21
+        },
+        "content/notes/design-system.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/blog/claude-code-java-skills-guide.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/learn-software-system-design.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "content/clippings/team-spec-driven-development.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "content/learning/chip-manufacturing/lithography-and-etching.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/notes/karpathy-claude-md.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/skills-for-real-engineers.md": {
+          "additions": 29,
+          "deletions": 31
+        },
+        "content/clippings/cont3xt-ai-context.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "content/learning/llm-benchmark/why-benchmark.md": {
+          "additions": 5,
+          "deletions": 5,
+          "accepted_lines": 5
+        },
+        ".github/workflows/site-ci.yaml": {
+          "additions": 47,
+          "accepted_lines": 47
+        },
+        "content/learning/llm/index.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "content/notes/agent-driven-workflow.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/building-agents-with-claude-agent-sdk.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/fix-your-life-in-one-hour.md": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "content/about.md": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "content/clippings/claude-code-team-podcast.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "content/clippings/github-copilot-usage-based-billing-for-individuals.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "content/clippings/codex-cli-features.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "content/notes/agent-skills-list.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "content/notes/ios-us-app-subscribe.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "content/clippings/technical-co-founder-prompt.md": {
+          "additions": 1,
+          "deletions": 1
+        },
+        "scripts/sync-translations.py": {
+          "additions": 6,
+          "deletions": 3
+        }
+      }
+    }
+  }
+}
