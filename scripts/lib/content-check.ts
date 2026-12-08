@@ -20,6 +20,8 @@ const MEDIA_EXT = new Set([
   ".pdf",
 ])
 const TITLE_EMOJI_RE = /[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u
+// 接受 YYYY-MM-DD 以及带时分的写法，拒绝空值与随意格式
+const FM_DATE_RE = /^\d{4}-\d{2}-\d{2}(?:[ T].*)?$/
 const EMPTY_BASELINE: Required<ContentBaseline> = {
   missingMedia: [],
   brokenLinks: [],
@@ -208,6 +210,15 @@ export function runContentCheck({ root, baseline }: ContentCheckOptions = {}): C
       }
       if (typeof data.title === "string" && TITLE_EMOJI_RE.test(data.title)) {
         errors.push({ file: rel, line: 1, message: "Frontmatter title contains emoji" })
+      }
+
+      // 文章列表按 date 排序；缺失会让所有列表退回文件修改时间
+      if (!isIndex && !FM_DATE_RE.test(String(data.date ?? ""))) {
+        errors.push({
+          file: rel,
+          line: 1,
+          message: "Frontmatter is missing a valid date (YYYY-MM-DD); article lists sort by it",
+        })
       }
 
       if (!isIndex) {

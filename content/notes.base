@@ -7,10 +7,10 @@ views:
     order:
       - title
       - file.name
-      - file.ctime
+      - date
       - tags
     sort:
-      - property: file.mtime
+      - property: date
         direction: DESC
     indentProperties: false
     separator: " "

@@ -7,11 +7,11 @@ views:
     order:
       - file.name
       - description
-      - file.ctime
+      - date
     sort:
-      - property: file.ctime
+      - property: date
         direction: DESC
     columnSize:
       file.name: 336
       note.description: 432
-      file.ctime: 228
+      date: 228

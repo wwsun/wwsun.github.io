@@ -7,7 +7,7 @@ import type { ContentBaseline, ContentIssue } from "./lib/content-check"
 import { runContentCheck } from "./lib/content-check"
 
 // 合法 frontmatter，用于把断言聚焦在被测的引用检查上
-const FM = '---\ntitle: "t"\ndescription: d\ntags:\n  - ok\n---\n'
+const FM = '---\ntitle: "t"\ndescription: d\ndate: 2026-01-01\ntags:\n  - ok\n---\n'
 
 function fixture(t: { after: (fn: () => void) => void }, files: Record<string, string>): string {
   const root = mkdtempSync(join(tmpdir(), "content-check-"))
@@ -33,8 +33,8 @@ test("reports line numbers aligned with the source file", (t) => {
 
   assert.equal(errors.length, 1, `unexpected errors: ${messages(errors)}`)
   assert.match(errors[0].message, /Unresolved wikilink/)
-  // frontmatter 6 行 + 代码围栏，真实行号是 12
-  assert.equal(errors[0].line, 12)
+  // frontmatter 7 行 + 代码围栏，真实行号是 13
+  assert.equal(errors[0].line, 13)
 })
 
 test("reports missing markdown images", (t) => {
@@ -124,8 +124,9 @@ test("warns about baseline entries that no longer match", (t) => {
 
 test("reports tag problems with the shared rule set", (t) => {
   const root = fixture(t, {
-    "content/notes/a.md": "---\ntitle: t\ndescription: d\ntags: foo, bar\n---\n",
-    "content/notes/b.md": "---\ntitle: t\ndescription: d\ntags:\n  - Bad Tag\n---\n",
+    "content/notes/a.md": "---\ntitle: t\ndescription: d\ndate: 2026-01-01\ntags: foo, bar\n---\n",
+    "content/notes/b.md":
+      "---\ntitle: t\ndescription: d\ndate: 2026-01-01\ntags:\n  - Bad Tag\n---\n",
   })
 
   const { errors } = runContentCheck({ root, baseline: {} })
@@ -134,4 +135,22 @@ test("reports tag problems with the shared rule set", (t) => {
     "tags must be a YAML list, not a comma-separated string",
     'Invalid tag "Bad Tag"; use lowercase letters, digits and hyphens',
   ])
+})
+
+test("requires a valid frontmatter date for list ordering", (t) => {
+  const root = fixture(t, {
+    "content/notes/missing.md": "---\ntitle: t\ndescription: d\ntags:\n  - ok\n---\n",
+    "content/notes/bad.md": "---\ntitle: t\ndescription: d\ndate: 2026/01/01\ntags:\n  - ok\n---\n",
+  })
+
+  const { errors } = runContentCheck({ root, baseline: {} })
+
+  const dateErrors = messages(errors).filter((message) => message.includes("valid date"))
+  assert.equal(dateErrors.length, 2, `unexpected errors: ${messages(errors)}`)
+
+  const ok = fixture(t, {
+    "content/notes/ok.md":
+      "---\ntitle: t\ndescription: d\ndate: 2026-01-01 10:30:00\ntags:\n  - ok\n---\n",
+  })
+  assert.deepEqual(runContentCheck({ root: ok, baseline: {} }).errors, [])
 })
