@@ -54,7 +54,8 @@ Frontmatter 缺 date：N 个文件
 - 已有有效值时保留不变
 - 缺失或为空：根据文件名或 H1 标题推断并填入
 - 格式统一为 kebab-case，如 `ai-agent`、`frontend-design`
-- 优先匹配 `content/tags.json` 中已有的标签，减少碎片化
+- 只能从 `content/tags.json` 白名单中选取，每篇最多 4 个，优先复用高频标签
+- 确需新标签时先运行 `npm run sync-tags` 登记；与已有标签仅差复数或连字符会被拒绝
 
 ### 执行步骤
 

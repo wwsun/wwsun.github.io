@@ -10,7 +10,7 @@
 ## 2. 检索关联笔记与标签
 
 1. 搜索 `content/notes/` 及其他子目录，找出 1–3 篇主题相关的真实笔记，用最短路径 `[[Wiki-link]]`（如 `[[macro-economy-notes]]`）建立连接；没有强相关笔记时不要硬凑不存在的链接。
-2. 参考 `content/tags.json` 挑选 2–4 个小写 `kebab-case` 标签（优先复用已有标签，如 `policy`、`macro-economy`、`economics`、`analysis-framework`、`management`、`communication`、`tech-industry`、`reading-note`）。禁止中文、空格、大小写混写或 `/` 层级写法。
+2. 只能从 `content/tags.json` 白名单里挑 2–4 个（单篇上限 4）小写 `kebab-case` 标签（如 `policy`、`macro-economy`、`economics`、`analysis-framework`、`management`、`communication`、`tech-industry`、`reading-note`）。禁止中文、空格、大小写混写与 `/` 层级写法；确需新标签先运行 `npm run sync-tags` 登记。
 
 ## 3. 笔记格式模板
 

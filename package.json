@@ -13,6 +13,7 @@
   },
   "scripts": {
     "sync-tags": "tsx scripts/sync-tags.ts",
+    "tags:report": "tsx scripts/sync-tags.ts --report",
     "start": "npx quartz build --serve",
     "quartz": "./quartz/bootstrap-cli.mjs",
     "docs": "npx quartz build --serve -d docs",

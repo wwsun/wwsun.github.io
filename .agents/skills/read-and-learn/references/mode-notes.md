@@ -8,7 +8,7 @@
 ## A.1 检索关联笔记与标签
 
 1. 搜索 `content/notes/` 及其他子目录下主题相近的已有笔记，准备用最短路径 `[[Wiki-link]]`（如 `[[claude-code]]`）建立连接（控制在 1–3 个强相关且确实存在的笔记）。
-2. 参考 `content/tags.json` 中已有的标签体系，挑选 2–4 个准确的 `kebab-case` 标签（如 `agent`、`context-engineering`、`architecture`）。
+2. 从 `content/tags.json` 白名单里挑选 2–4 个（单篇上限 4）准确的 `kebab-case` 标签（如 `agent`、`context-engineering`、`architecture`），不要自造变体；确需新标签先运行 `npm run sync-tags` 登记。
 
 ## A.2 压缩与表达原则
 

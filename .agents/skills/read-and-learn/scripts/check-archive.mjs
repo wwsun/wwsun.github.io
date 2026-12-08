@@ -14,6 +14,7 @@ import { basename, dirname, join, relative, resolve } from "node:path"
 import { fileURLToPath } from "node:url"
 
 const MAX_DESCRIPTION = 1024
+const MAX_TAGS = 4
 const NOTE_CHARS = { min: 200, idealMin: 300, idealMax: 800, max: 1500 }
 const GLOSSARY_ROWS = { min: 5, max: 20 }
 const EMOJI = /\p{Extended_Pictographic}/u
@@ -163,6 +164,9 @@ function checkCommon(raw, body, errors) {
     if (!KEBAB.test(tag)) {
       issue(errors, `标签「${tag}」不合规：只能用小写英文与短横线，不许空格、中文或 / 层级`)
     }
+  }
+  if (tagList.length > MAX_TAGS) {
+    issue(errors, `tags 最多 ${MAX_TAGS} 个，当前 ${tagList.length} 个；合并冗余标签`)
   }
 
   const fences = (body.match(/^```/gm) ?? []).length
