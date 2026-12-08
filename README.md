@@ -7,7 +7,7 @@
 
 ## 项目定位
 
-本仓库是 **Weiwei Sun** 的个人技术博客。项目通过 **Obsidian** 进行本地双链笔记管理，结合 **Quartz v5** 静态站点生成器发布为支持全文检索、关系图谱、双向链接与暗色模式的在线知识库，并内置一套 **AI Agent Skills** 辅助日常写作、中英双语网页剪藏、3D 模拟交互学习与知识库治理。
+本仓库是 **Weiwei Sun** 的个人技术博客。项目通过 **Obsidian** 进行本地双链笔记管理，结合 **Quartz v5** 静态站点生成器发布为支持全文检索、双向链接与暗色模式的在线知识库，并内置一套 **AI Agent Skills** 辅助日常写作、中英双语网页剪藏、3D 模拟交互学习与知识库治理。
 
 ## 内容架构
 
@@ -44,7 +44,7 @@
 git clone https://github.com/wwsun/wwsun.github.io.git
 cd wwsun.github.io
 
-# 2. 安装依赖（prebuild 会自动同步社区插件）
+# 2. 安装依赖
 npm install
 
 # 3. 启动本地预览服务器（默认 http://localhost:8080，支持热重载）
@@ -66,8 +66,11 @@ npx prettier --write content/path/to/file.md
 # 全量代码与文档格式化
 npm run format
 
-# TypeScript 类型检查与构建完整性验证
+# TypeScript 类型检查 + 内容完整性检查
 npm run check
+
+# 只跑内容检查（frontmatter、标签、链接、媒体）
+npm run check:content
 
 # 运行全量单元测试
 npm test
@@ -86,7 +89,7 @@ npx quartz sync
    ---
    title: "笔记标题"
    tags:
-     - 分类/标签
+     - ai-agent
    description: 一句话概括核心内容
    source: https://example.com/optional-source
    ---
@@ -99,10 +102,14 @@ npx quartz sync
 
 仓库在 `.agents/skills/` 下沉淀了面向知识库创作与维护的专用技能：
 
-- `write-blog`：原创技术博客构思、起草与润色
-- `post-clipping`：网页抓取、中英双语逐段对照翻译与费曼学习复盘
+- `read-and-learn`：外部资料精读，产出极简概念笔记或中英双语剪藏
 - `learn-with-simulation`：「知识库构建 + 准确性验证 + 低多边形 3D 模拟动画」系统学习工作流
 - `vault-manager`：Frontmatter 补全、目录索引同步、断链检查与非语义化附件重命名
-- `content-to-html`：将结构化大纲或技术文档转化为适合分享的单文件 HTML 页面
+- `news-decoder`：政策通稿、会议纪要与公关辞令的解读与拆解
+- `frontend-design`：面向 Web 页面的视觉设计与实现规范
 - `critical-thinking-skill`：基于《学会提问》方法论的逻辑与论证审计
 - `obsidian-markdown` / `obsidian-bases` / `json-canvas`：Obsidian 专属语法与视图编辑支持
+
+## 内容体检
+
+`npm run check` 会先跑 TypeScript 类型检查，再执行 `scripts/check-content.ts`，校验 frontmatter、标签格式、本地链接与媒体引用，并确认 `content/tags.json` 与正文标签同步。历史遗留问题可记录在 `scripts/content-baseline.json` 作为 warning 放行（当前清单为空）；新增的断链或缺失媒体会直接让检查失败，已修复的 baseline 条目会提示移除。
