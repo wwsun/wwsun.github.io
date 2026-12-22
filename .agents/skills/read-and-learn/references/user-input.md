@@ -1,6 +1,6 @@
 # 宿主用户输入适配
 
-仅在需求有多个合理答案、必须由用户选择时读取本文件。`read-and-learn` 用它处理归档模式和可选的英语复盘入口。
+仅在需求有多个合理答案、必须由用户选择时读取本文件。`read-and-learn` 用它处理归档模式、Notes 信息图和可选的英语复盘入口。
 
 ## 共同约束
 
@@ -23,7 +23,7 @@
 3. Codex Plan mode 暴露 `request_user_input` 且当前模式允许调用时，使用 Codex 结构化问题格式。
 4. 以上工具都不可用时，用普通文本提出一条简短澄清并等待回复。
 
-不要根据产品名称盲猜工具是否存在。`request_option_picker` 通常可在 Codex 普通对话中使用；`request_user_input` 当前只在 Plan mode 可用，Default mode 或非交互环境中不得调用。若两者都可用，优先选择更轻量的 `request_option_picker`，因为它与归档模式这种单选决策更匹配。
+按实际可用工具选择。`request_option_picker` 通常可在 Codex 普通对话中使用。`request_user_input` 仅在 Plan mode 可用。两者都可用时，优先使用 `request_option_picker`。
 
 ## 归档模式问题
 
@@ -122,6 +122,13 @@ Codex 每次调用支持 1-3 个问题、每题 2-3 个选项。不要传 `multi
 请明确归档到 content/notes/ 还是 content/clippings/；收到回复前我不会写入文件。
 ```
 
+## Notes 信息图选择
+
+- 问题用「这篇笔记要配一张专业信息图吗？」。支持 `header` 时用「配图选择」，需要 `id` 时用 `notes_infographic`。
+- 「配一张专业信息图」的说明写明图会呈现的具体关系或取舍。
+- 「直接归档」的说明写明会采用的表达方式，例如用三行小表说明各层的职责和复用方式。
+- 根据这篇笔记的理解成本给出推荐，收益接近时推荐「直接归档」。没有可用 picker 时，在会话里给出同样的两个选项并等待回复。
+
 ## 英语复盘入口
 
 归档完成后，可用同一 adapter 询问：
@@ -142,6 +149,7 @@ choice picker 不是权限审批器：
 | 操作                                 | 正确入口                                                                         |
 | ------------------------------------ | -------------------------------------------------------------------------------- |
 | 选择 `notes` / `clippings`           | `AskUserQuestion`、`request_option_picker`，或 Plan mode 的 `request_user_input` |
+| 选择 Notes 是否配信息图              | `AskUserQuestion`、`request_option_picker`，或 Plan mode 的 `request_user_input` |
 | 选择是否开始英语复盘                 | `AskUserQuestion`、`request_option_picker`，或 Plan mode 的 `request_user_input` |
 | Claude Code 计划批准                 | `ExitPlanMode`                                                                   |
 | Claude Code 工具权限                 | `canUseTool` 或宿主 permission UI                                                |

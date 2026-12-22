@@ -1,8 +1,8 @@
 ---
 name: read-and-learn
 description: |
-  外部资料入库工作流：读取网页 URL、本地文件（.md/.txt/.pdf）或粘贴文本，产出极简概念笔记（归档 content/notes/）或全文双语对照剪藏（归档 content/clippings/）。
-  当用户给出资料（URL、文件路径或一段文本）并说「读一下这篇」「帮我学习/消化这份资料」「整理学习笔记」「沉淀到知识库」「存进 notes」「用大白话梳理这个概念」「画张架构图整理」「说清它解决什么问题与适用边界」「全文翻译」「剪藏」「双语对照」「整理一下这份资料」时触发；英文说法 "summarize this into my notes"、"clip/translate this article" 同样适用。
+  外部资料入库工作流：读取网页 URL、本地文件（.md/.txt/.pdf）或粘贴文本，产出可配专业信息图的极简概念笔记（归档 content/notes/）或全文双语对照剪藏（归档 content/clippings/）。
+  当用户给出资料（URL、文件路径或一段文本）并说「读一下这篇」「帮我学习/消化这份资料」「整理学习笔记」「沉淀到知识库」「存进 notes」「用大白话梳理这个概念」「画张架构图整理」「写一篇带信息图的笔记」「说清它解决什么问题与适用边界」「全文翻译」「剪藏」「双语对照」「整理一下这份资料」时触发。英文说法 "summarize this into my notes"、"clip/translate this article" 同样适用。
   不适用于：系统学习一个新主题并配模拟动画（用 learn-with-simulation）；维护已有笔记的 frontmatter、标签、索引或断链（用 vault-manager）；没有外部资料的纯知识库问答。
 ---
 
@@ -37,7 +37,7 @@ description: |
 
 在动笔撰写前，先判断用户是否已明确归档模式：
 
-1. **意图明确 → 直接执行**：明确要「学习笔记 / 沉淀到 notes / 大白话 / 架构图 / 概念与边界」走模式 A；明确要「全文翻译 / 剪藏 / 双语对照 / 逐段翻译」走模式 B。
+1. **意图明确时直接进入对应模式**。明确要「学习笔记 / 沉淀到 notes / 大白话 / 架构图 / 带信息图的笔记 / 概念与边界」走模式 A。明确要「全文翻译 / 剪藏 / 双语对照 / 逐段翻译」走模式 B。
 2. **意图模糊 → 先问再动**：用户只说「帮我整理一下这份资料」「把这个存进知识库」时，读取 [references/user-input.md](references/user-input.md)，按宿主能力发一个单选问题（2 个互斥选项，推荐项在第一位并标 `(Recommended)`，结合资料特征给推荐理由：新概念、架构、方案、提示词或配置清单通常推荐 `notes`；观点鲜明的英文长文、随笔通常推荐 `clippings`）。
 3. **问不到就停**：宿主没有结构化输入工具时，用一条普通文本澄清并等待明确指定；用户取消或未回答时停止归档，不根据沉默做推断。收到回复前不得创建或修改归档文件。
 4. 选择器只用于澄清需求，不得用于文件覆盖、删除或权限批准。
@@ -46,7 +46,7 @@ description: |
 
 按决策表读取并遵循对应 reference：
 
-- 模式 A → [references/mode-notes.md](references/mode-notes.md)：写作原则、三问骨架、格式约束与归档前自查。
+- 模式 A → [references/mode-notes.md](references/mode-notes.md)：写作原则、信息图决策、三问骨架、格式约束与归档前自查。拿不准信息图有没有额外收益时，请用户选择。
 - 模式 B → [references/mode-clippings.md](references/mode-clippings.md)：术语检索、翻译原则、术语表、输出格式、质量检查与可选英语复盘。
 
 两份 reference 只在命中时读取，不要把另一分支的规则也读进上下文。reference 没写到的内容，以仓库 `AGENTS.md` 为准。
@@ -57,7 +57,7 @@ description: |
 2. **写入**：模式 A 一次写完；模式 B 遇到超长文（如超过 2,500 词）先写头部与前半部分，再分章节追加，严禁删减、合并段落或中途截断。
 3. **格式化**：`npx prettier --write <path>`。命令不可用时如实说明未格式化，不要假装执行过。
 4. **同步标签**：`npm run sync-tags`；失败时退回 `npx tsx scripts/sync-tags.ts`；两者都失败则明确告知标签索引未更新，不得静默跳过。
-5. **输出归档摘要**：文件路径、模式、字数或术语数、校验脚本的 errors / warnings 数量。哪一步没做成，就在摘要里写清没做成。
+5. **完成静态校验后输出归档摘要**。报告文件路径、模式、字数或术语数、校验脚本的 errors / warnings 数量，以及未完成事项。有信息图时附上本地图片路径。生图遇阻时说明实际采用的表达方式。
 
 ## Step 4：静态校验（必做）
 
@@ -69,6 +69,7 @@ node .agents/skills/read-and-learn/scripts/check-archive.mjs content/clippings/<
 脚本负责确定性检查：frontmatter 必填字段、`description` 长度与尖括号、tag 格式、emoji、三问章节、Mermaid 节点引号、术语表行数、双语段落是否成对、是否出现 `EN:` / `译:` 前缀。
 
 - `errors` 非空 → 修完再收尾。**退出码 0 不代表内容合格**，还要看 JSON 里的 `warnings`。
+- 模式 A 引用了本地信息图时，再运行 `npm run check:content` 验证图片引用。
 - 脚本跑不起来（缺少 node）→ 按 reference 里的自查 / 质量检查清单人工过一遍，并在摘要里说明。
 - 译文准确性、表达是否像人话这类判断交给人工或 eval，不硬塞进脚本。
 
