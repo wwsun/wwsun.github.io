@@ -136,6 +136,10 @@ header.site-header {
       padding: 0.75rem 1.25rem;
       flex-wrap: wrap;
     }
+
+    > .flex-component {
+      margin-left: auto;
+    }
   }
 
   .top-nav-left {
@@ -262,6 +266,46 @@ header.site-header {
       &:hover {
         opacity: 1;
       }
+    }
+  }
+
+  // 右侧社交链接 (GitHub + RSS)
+  .header-links {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  a.header-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    padding: 0 !important;
+    color: var(--ds-color-text-secondary) !important;
+    background-color: transparent !important;
+    text-decoration: none !important;
+    opacity: 0.75;
+    transition:
+      opacity var(--ds-transition-fast),
+      color var(--ds-transition-fast);
+
+    &:hover {
+      color: var(--ds-color-text-primary) !important;
+      opacity: 1;
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--ds-color-text-primary);
+      outline-offset: 3px;
+      border-radius: 3px;
+    }
+
+    svg {
+      display: block;
+      width: 22px;
+      height: 22px;
     }
   }
 }

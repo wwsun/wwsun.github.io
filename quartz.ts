@@ -2,7 +2,9 @@ import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/conf
 import {
   ArticleSource,
   ConditionalRender,
+  Flex,
   FolderContent,
+  HeaderLinks,
   RecentPosts,
   TopNav,
 } from "./quartz/components"
@@ -14,7 +16,14 @@ const baseLayout = await loadQuartzLayout()
 
 const topNav = TopNav()
 const articleSource = ArticleSource()
-const sharedHeader = [topNav, ...(baseLayout.defaults.header ?? [])]
+const headerActions = Flex({
+  components: [
+    ...(baseLayout.defaults.header ?? []).map((Component) => ({ Component })),
+    { Component: HeaderLinks() },
+  ],
+  gap: "0.75rem",
+})
+const sharedHeader = [topNav, headerActions]
 
 const homeAfterBody = [
   ConditionalRender({

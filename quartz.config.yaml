@@ -219,10 +219,6 @@ plugins:
       condition: not-index
   - source: "@quartz-community/footer"
     enabled: true
-    options:
-      links:
-        GitHub: https://github.com/wwsun
-        RSS: /index.xml
     layout:
       position: footer
       priority: 50

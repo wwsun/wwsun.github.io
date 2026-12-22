@@ -8,6 +8,7 @@ import ConditionalRender from "./ConditionalRender"
 import RecentPosts from "./RecentPosts"
 import RecentTags from "./RecentTags"
 import TopNav from "./TopNav"
+import HeaderLinks from "./HeaderLinks"
 import FolderContent from "./FolderContent"
 import ArticleSource from "./ArticleSource"
 
@@ -27,6 +28,7 @@ export {
   RecentPosts,
   RecentTags,
   TopNav,
+  HeaderLinks,
   FolderContent,
   ArticleSource,
 }
