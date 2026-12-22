@@ -4,6 +4,7 @@
 
 | 英文 | 中文 | 说明 |
 | `<dialog>` | `<dialog>` 元素 | 原生 HTML 对话框元素，支持模态和顶层行为 |
+| adversarial editor | 对抗式编辑 | 让模型专门寻找草稿弱点、反驳观点，而不是直接代写 |
 | agency | 能动性 | 自主设定方向、作出选择并采取行动的能力 |
 | agent | 智能体 | 能自主执行任务的 AI 程序，文中指作者组建的「AI 员工」 |
 | agent harness | 智能体编排框架 | 管理和编排智能体的基础设施层，包括系统提示词、工具集成等 |
@@ -17,9 +18,11 @@
 | allowed tools | 允许的工具 | 无需每次请求许可即可由 Copilot 运行的工具白名单 |
 | allowlist | 白名单 | 明确允许 Copilot 执行的操作清单 |
 | ANTHROPIC_* | ANTHROPIC_*（保留） | 唯一被允许进入沙盒容器的机密（Anthropic API 密钥） |
+| anti-pattern | 反模式 | 在旧条件下有效，环境变化后会带来反效果的做法 |
 | API key | API 密钥 | 用于标识应用程序的长期凭证 |
 | Arc-AGI 3 | ARC-AGI 3 | 评估模型解决新颖问题的评测基准 |
 | artifacts | 工件 | Claude 生成的独立交互式内容（如 HTML 页面），可作为引用传递给智能体 |
+| ASD-STE100 | ASD-STE100 简化技术英语 | 面向技术文档的受控自然语言写作标准 |
 | AskUserQuestion | AskUserQuestion 工具 | Claude 用于向用户提出澄清问题的内置工具 |
 | attacker-defender asymmetry | 攻防不对称 | 攻击方与防御方在成本和难度上的结构性差距 |
 | Authority Map | 权威性映射表 | 将代码库中各类工件（文件、目录、工单、对话）明确划归不同权威等级的体系结构表 |
@@ -91,6 +94,7 @@
 | drift risk | 漂移风险 | 双份实现因不同步而产生行为差异的风险 |
 | dual-use | 双重用途 | 同一技术可同时用于有益和有害目的 |
 | economies of scale | 规模经济 | 规模扩大带来单位成本下降的正向效应 |
+| effort parameter | 努力程度参数 | 控制模型为任务投入多少计算与推理资源的接口参数 |
 | effort setting | 努力程度设置 | 用户可调参数，决定模型投入多少计算资源以在智能和成本间取舍 |
 | egress | 出网/出站 | 容器向外部网络发起请求的能力 |
 | embedding | 嵌入 | 将文本映射为高维向量的表示方式，用于语义检索 |
@@ -99,12 +103,14 @@
 | Ergonomic for Agents | 智能体人体工学 | 让代码库的上下文组织、规则指令与工具链高度契合智能体的理解和推理习惯，减少幻觉与摩擦 |
 | EU AI Act | 欧盟《人工智能法案》 | 要求 AI 系统提供商标记 AI 生成内容 |
 | evals | 评估 | 用带标注的测试集量化模型或系统质量的机制 |
+| evaluator agent | 评估智能体 | 检查阶段产物或最终结果是否符合标准的专用智能体 |
 | exponential backoff | 指数退避 | 重试失败请求时逐次成倍延长等待时间的策略 |
 | failback chain | 故障降级链 | 当首选大模型遇到限流或宕机时，系统按预设拓扑逐级回退至同代或上一代备用模型的路由链 |
 | fan-in / fan-out | 扇入 / 扇出 | 一个模块被依赖的广度 / 一个模块依赖他人的广度 |
 | FDE (Forward Deployed Engineer) | 前线部署工程师 | 深入客户现场协助定制化部署、基础设施调优与环境接入的专业工程师 |
 | feature flag | 特性标记 | 在运行时动态开启或关闭特定功能的技术，支持解耦代码部署与业务发布 |
 | fine-tuning | 微调 | 在预训练模型上针对特定任务或风格继续训练 |
+| fluff | 空话 | 看似通顺、可复制到任何同题文章，却不提供独特信息的内容 |
 | forensic accountant | 法务会计师 | 运用会计与调查技能专门排查财务隐患与舞弊的专业审计人员 |
 | Fork | Fork/派生 | 复制他人的项目到自己的账户中继续开发 |
 | free tier | 免费档 | 产品不收取费用、面向所有用户的档位 |
@@ -115,7 +121,9 @@
 | gotchas | 暗坑 | 代码库中的反直觉设计或陷阱，需要在配置文件中特别说明 |
 | GraphRAG | GraphRAG | 微软提出的图检索增强生成方法，用社区检测处理传统 RAG 无法回答的抽象查询 |
 | guardrails | 护栏 | AI 系统的安全防护机制，用于限制有害输出 |
+| harness engineering | 编排框架工程 | 设计提示词、工具、流程和资源信号来塑造智能体行为的实践 |
 | Head of Growth | 增长负责人 | 企业内负责用户增长策略的高管职位 |
+| hedging | 模糊限定 | 用 probably、I think 等表达降低断言强度的写法 |
 | held-out test set | 留存测试集 | 迭代优化工具时不参与调优、专门用来检验是否过拟合的独立测试集 |
 | Hermes | Hermes | 一种 Agent 运行时框架 |
 | high-impact workflows | 高影响力工作流 | 频繁执行且对业务结果影响大的关键任务场景，是工具设计应优先覆盖的对象 |
@@ -143,6 +151,7 @@
 | lethal trifecta | 致命三要素 | Simon Willison 提出的三个危险条件：能访问私有数据、接触不可信内容、具备对外通信渠道 |
 | Linear | Linear | 项目管理/工单跟踪工具 |
 | Live View | 实时视图 | CodePen 提供的可分享的实时预览页面 |
+| long-horizon tasks | 长周期任务 | 需要持续多步执行、跨越较长时间才能完成的任务 |
 | magic value | 魔法值 | 代码中含义不明的硬编码数值或常量 |
 | materiality | 实质重要性 / 架构变更度 | 评估某项改动是否涉及测试框架、包管理器或目录结构等重大架构契约的标准 |
 | MCP | MCP（模型上下文协议） | 连接智能体与外部工具的开放协议 |
@@ -178,6 +187,7 @@
 | over-engineering | 过度设计 | 为尚未出现或不存在的问题提前引入不必要的复杂度 |
 | package.json | package.json | Node.js 项目的依赖和元数据配置文件 |
 | pagination | 分页 | 把工具返回结果拆分为多页返回，避免单次响应占用过多上下文 |
+| Pangram | Pangram | 用于判断文本更接近人类写作还是 AI 生成风格的检测工具 |
 | Pen | Pen/Pen | CodePen 上的单个项目/代码片段 |
 | permission mode | 权限模式 | 如 acceptEdits、bypassPermissions、plan 等模式 |
 | permission rule | 权限规则 | 决定工具调用是否自动批准的规则 |
@@ -246,6 +256,7 @@
 | testing culture | 「做测试」文化 | 企业中即便点子看起来不靠谱也倾向于先小范围上线测试、用数据验证的做法 |
 | The Context Pyramid | 上下文金字塔 | 从全局通用（Root AGENTS.md），到按需匹配（Skills），再到局部目录规则（Nested AGENTS.md）的分层加载模型 |
 | token | Token | 语言模型生成文本的最小单位 |
+| token budget | Token 预算 | 为一次任务或会话预设的 Token 使用上限 |
 | tool affordances | 工具行动空间 | 代理能够感知并借助工具采取的行动方式的集合，源自人机交互中的“示能”概念 |
 | top layer | 顶层 | 浏览器渲染中位于所有元素之上的特殊层级，用于 dialog、popover 等 |
 | traces and spans | 追踪与跨度 | 从分布式系统可观测性借用的审计模型：一条 trace 记录端到端工作流，每个 span 是一个步骤 |
@@ -256,7 +267,9 @@
 | updatedPermissions | 更新权限 | 回显建议的权限规则，让后续匹配调用跳过询问 |
 | user churn | 用户流失 | 客户在一段时间内停止使用某项产品或服务的现象与比例 |
 | vector database | 向量数据库 | 存储和检索向量嵌入的数据库，用于语义相似度搜索 |
+| verification ritual | 验证仪式 | 固定要求模型重复检查的提示词或流程模板 |
 | verifier agent | 验证智能体 | 根据评定标准检查其他智能体输出的专用子智能体 |
+| voice dictation | 语音口述 | 先通过口头表达形成草稿，以保留个人语气和表达习惯 |
 | watermark detection API | 水印检测 API | Anthropic 即将提供的检测文本是否由 Claude 生成的服务 |
 | watermarking | 水印 | 在生成文本中嵌入可检测模式，用于判断文本来源 |
 | Worktree | 工作树（Git Worktree） | Git 支持的同一仓库并行签出多个工作分支的机制，使工程师能够同时并行驾驭多个编码智能体 |
