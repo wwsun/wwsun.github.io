@@ -15,8 +15,8 @@ interface Options {
 const defaultNavItems: NavItem[] = [
   { label: "博客", slug: "blog/index" as FullSlug, matchPrefix: "blog" },
   { label: "剪藏", slug: "clippings/index" as FullSlug, matchPrefix: "clippings" },
-  { label: "学习", slug: "learning/index" as FullSlug, matchPrefix: "learning" },
   { label: "笔记", slug: "notes/index" as FullSlug, matchPrefix: "notes" },
+  { label: "标签", slug: "tags" as FullSlug, matchPrefix: "tags" },
   { label: "关于", slug: "about" as FullSlug, matchPrefix: "about" },
 ]
 
