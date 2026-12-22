@@ -10,7 +10,7 @@ source: https://www.warp.dev/factories/benchmarks/warpbench
 ---
 
 > [!note] 一句话概念
-> WarpBench 不是又一个公开榜单，而是从团队真实 Agent 运行记录里抽任务、固定当时的代码和 Factory 配置、在 sandbox 里重放，再用质量与成本挑模型的路由依据。可结合 [[agentic-and-efficiency]] 理解公开 benchmark 与内部 benchmark 的分工。
+> WarpBench 不是又一个公开榜单，而是从团队真实 Agent 运行记录里抽任务、固定当时的代码和 Factory 配置、在 sandbox 里重放，再用质量与成本挑模型的路由依据。它体现了公开 benchmark 与内部 benchmark 的分工：前者用于横向比较，后者用于指导自家模型选型。
 
 ## 它解决什么问题
 
