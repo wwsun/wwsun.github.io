@@ -6,6 +6,7 @@ import {
   FolderContent,
   HeaderLinks,
   RecentPosts,
+  TagIndexContent,
   TopNav,
 } from "./quartz/components"
 import { PageTypeDispatcher } from "./quartz/plugins/pageTypes"
@@ -70,7 +71,7 @@ export const layout = await loadQuartzLayout({
 })
 
 // Replace FolderPage body and PageTypeDispatcher layout with the site customizations.
-applySiteLayout(config, layout, FolderContent, (siteLayout) =>
+applySiteLayout(config, layout, FolderContent, TagIndexContent, (siteLayout) =>
   PageTypeDispatcher({
     defaults: siteLayout.defaults as typeof layout.defaults,
     byPageType: siteLayout.byPageType as typeof layout.byPageType,

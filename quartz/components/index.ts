@@ -11,6 +11,7 @@ import TopNav from "./TopNav"
 import HeaderLinks from "./HeaderLinks"
 import FolderContent from "./FolderContent"
 import ArticleSource from "./ArticleSource"
+import TagIndexContent from "./TagIndexContent"
 
 export { componentRegistry, defineComponent } from "./registry"
 export { External } from "./external"
@@ -31,4 +32,5 @@ export {
   HeaderLinks,
   FolderContent,
   ArticleSource,
+  TagIndexContent,
 }
