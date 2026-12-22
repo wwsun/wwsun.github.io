@@ -3,7 +3,7 @@ title: "Gemini 3.0 系统提示词解析"
 description: 本文揭示了 Gemini 3.0 大语言模型的系统提示词，深入分析了其构建严密逻辑、引导推理深度并严格控制安全风险的指令设计，为 AI 开发者提供了宝贵的实践参考。
 source: https://www.bestblogs.dev/article/2811ae0d
 author:
-  - "[[Datawhale]]"
+  - "Datawhale"
 date: 2025-12-15
 tags:
   - clippings

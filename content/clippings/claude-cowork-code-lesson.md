@@ -3,7 +3,7 @@ title: "Claude Cowork 与 Claude Code 实操课"
 description: "Anthropic founder Boris demonstrates Claude Co-work and Claude Code, showcasing how agentic AI can automate file management, browser tasks, and complex software engineering through a user-friendly interface."
 source: "https://www.bestblogs.dev/en/video/69dbe54"
 author:
-  - "[[Greg Isenberg]]"
+  - "Greg Isenberg"
 date: 2026-01-26
 tags:
   - clippings

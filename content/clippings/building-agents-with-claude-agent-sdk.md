@@ -3,7 +3,7 @@ title: "使用 Claude Agent SDK 构建智能体"
 description: 在这篇文章中，我们将重点介绍我们构建 Claude Agent SDK 的原因、如何使用它构建你自己的智能体，并分享我们团队在实际部署中总结出的最佳实践。
 source: https://baoyu.io/translations/building-agents-with-the-claude-agent-sdk
 author:
-  - "[[@AnthropicAI]]"
+  - "@AnthropicAI"
 date: 2025-12-15
 tags:
   - agent

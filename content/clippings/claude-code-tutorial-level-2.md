@@ -3,7 +3,7 @@ title: "Claude Code 教程（进阶篇）"
 description: 这是官方 Claude Code 教程的第二部分，我将在这里讲解更多进阶概念，帮助你更好地利用 Claude Code。如果你还没有阅读第一部分，强烈建议你先看那篇文章。本篇内容是在第一部分基础上进一步拓展的。
 source: https://x.com/eyad_khrais/article/2010810802023141688
 author:
-  - "[[Eyad@eyad_khrais·1月13日·]]"
+  - "Eyad@eyad_khrais·1月13日·"
 date: 2026-01-14
 tags:
   - clippings

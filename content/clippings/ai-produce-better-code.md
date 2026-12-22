@@ -4,7 +4,7 @@ date: 2026-03-13
 description: AI should help us produce better code - Agentic Engineering Patterns
 source: https://simonwillison.net/guides/agentic-engineering-patterns/better-code/
 author:
-  - "[[Simon Willison]]"
+  - "Simon Willison"
 tags:
   - clippings
   - ai-coding

@@ -2,7 +2,7 @@
 title: My 20 Favorite ChatGPT Prompts for Coding in 2025
 source: https://dev.to/therealmrmumba/my-20-favorite-chatgpt-prompts-for-coding-in-2025-5hk3
 author:
-  - "[[DEV Community]]"
+  - "DEV Community"
 published: 2025-07-25
 date: 2025-07-25
 description: I use ChatGPT almost every day as part of my coding workflow. Over time, I’ve learned that how you... Tagged with webdev, programming, java.

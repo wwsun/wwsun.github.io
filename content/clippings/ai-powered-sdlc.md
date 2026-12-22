@@ -2,7 +2,7 @@
 title: AI Powered Software Development Life Cycle
 source: https://medium.com/@rama.sathish/ai-powered-software-development-life-cycle-1ac599ad38bb
 author:
-  - "[[Rama Sathish]]"
+  - "Rama Sathish"
 published: 2023-08-10
 date: 2025-06-03
 description: In today’s fast-paced technology landscape, software development has become a critical driver of innovation and business success. With the advent of AI technologies like Codex and AI-powered pair…

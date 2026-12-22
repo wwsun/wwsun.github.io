@@ -3,7 +3,7 @@ title: "Claude Code 团队播客：工具、模型与人的角色"
 description: 这期播客的两位主角是Cat和Boris，他们是Claude Code的核心创建者。整期对话没有讲具体的功能设计，聊的全是非常本质的问题： 当模型每三个月就吞噬掉你精心搭建的脚手架，什么该被保留？什么该被删除？工具的终极形态是什么？当人和AI共享同一个界面、同一套工具，人的角色又是什么？
 source: https://mp.weixin.qq.com/s/px9RtXWOsT2QUOc9Rvc6cg
 author:
-  - "[[loonggg]]"
+  - "loonggg"
 date: 2026-01-26
 tags:
   - clippings

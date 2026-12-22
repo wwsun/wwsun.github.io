@@ -3,7 +3,7 @@ title: "Claude Skills 教程"
 description: In the Matrix, there’s a scene where Morpheus is loading training programs into Neo’s brain and he wakes up from it and says, “I know Kung Fu.” That’s basically what Claude skills are. They’re a set of instructions that teach Claude how to do a certain thing. You explain it once in a document, like […]
 source: https://www.siddharthbharath.com/claude-skills/
 author:
-  - "[[Sid]]"
+  - "Sid"
 date: 2026-01-08
 tags:
   - claude-code

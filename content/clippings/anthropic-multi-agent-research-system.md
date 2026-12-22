@@ -2,7 +2,7 @@
 title: How Anthropic Built a Multi-Agent Research System
 source: https://blog.bytebytego.com/p/how-anthropic-built-a-multi-agent
 author:
-  - "[[ByteByteGo]]"
+  - "ByteByteGo"
 published: 2025-09-16
 date: 2025-09-17
 description: In this article, we will understand the architecture of the multi-agent research system that Anthropic built.

@@ -2,8 +2,8 @@
 title: "AI Agents 101: Everything You Need to Know About Agents"
 source: https://medium.com/@sahin.samia/ai-agents-101-everything-you-need-to-know-about-agents-265fba8b9267
 author:
-  - "[[Sahin Ahmed]]"
-  - "[[Data Scientist]]"
+  - "Sahin Ahmed"
+  - "Data Scientist"
 published: 2025-01-08
 date: 2025-08-22
 description: Imagine having an AI assistant that can not only answer your questions but also plan your entire vacation, negotiate deals for your business, or write and debug your code — all autonomously. This…

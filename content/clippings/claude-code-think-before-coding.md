@@ -4,7 +4,7 @@ date: 2026-03-13
 description: 这篇文章介绍了一个 /wizard 提示词技能，通过 8 个阶段（规划→探索→TDD→最小实现→回归验证→文档→对抗性评审→质量门禁）让 Claude Code 从"快速编码"转变为"严谨架构"。
 source: https://dev.to/_vjk/i-made-claude-code-think-before-it-codes-heres-the-prompt-bf
 author:
-  - "[[DEV Community]]"
+  - "DEV Community"
 tags:
   - claude-code
   - clippings

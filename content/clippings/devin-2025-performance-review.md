@@ -3,7 +3,7 @@ title: "Devin 2025 年度性能评估"
 description: "Eighteen months since launch, Devin’s gone from tackling small projects, to deeply embedding in engineering teams at thousands of companies, including some of the largest businesses in the world. We decided it was well past time for Devin to get a performance review - just like any human engineer."
 source: "https://cognition.ai/blog/devin-annual-performance-review-2025#whats-next-"
 author:
-  - "[[Cognition]]"
+  - "Cognition"
 date: 2026-01-08
 tags:
   - clippings

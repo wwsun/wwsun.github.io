@@ -2,7 +2,7 @@
 title: ClaudeCode 教程中心 - Claude Code 智能编程助手完整指南
 source: https://www.claudecode101.com/zh/tutorial/workflows/explore-plan-code
 author:
-  - "[[Claude Code 教程中心]]"
+  - "Claude Code 教程中心"
 published: 2025-07-19
 date: 2025-11-03
 description: Claude Code 最通用和有效的工作流程模式

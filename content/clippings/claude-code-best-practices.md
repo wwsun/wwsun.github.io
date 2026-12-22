@@ -2,7 +2,7 @@
 title: Claude Code Best Practices
 source: https://www.anthropic.com/engineering/claude-code-best-practices
 author:
-  - "[[@AnthropicAI]]"
+  - "@AnthropicAI"
 published: 2025-04-18
 date: 2025-09-12
 description: A blog post covering tips and tricks that have proven effective for using Claude Code across various codebases, languages, and environments.

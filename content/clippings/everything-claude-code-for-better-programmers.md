@@ -4,7 +4,7 @@ date: 2026-04-21
 description: "本文分享 Google 工程师用 Claude Code 和简单 dotnet 应用自动化 80% 工作，强调 AI 工具可大幅提升开发效率。"
 source: "https://mp.weixin.qq.com/s/rpA9kAnqtNyimDBbbX6OKA"
 author:
-  - "[[Noisy]]"
+  - "Noisy"
 tags:
   - clippings
   - claude-code

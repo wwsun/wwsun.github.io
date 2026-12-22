@@ -2,7 +2,7 @@
 title: "先用 Deep Research 掃清認知盲區，再用 Google 搜尋，我的 6 種學習新流程"
 source: "https://www.playpcesor.com/2025/05/deep-research-google-6.html"
 author:
-  - "[[Esor Huang]]"
+  - "Esor Huang"
 published: 2025-05-19
 date: 2025-05-27
 description: "分享各種行動工作技巧、雲端生活應用，善用數位工具改變你我的工作效率與生活品質。"

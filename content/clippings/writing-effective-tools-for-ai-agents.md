@@ -2,7 +2,7 @@
 title: Writing effective tools for AI agents—using AI agents
 source: https://www.anthropic.com/engineering/writing-tools-for-agents
 author:
-  - "[[@AnthropicAI]]"
+  - "@AnthropicAI"
 date: 2025-11-10
 description: Writing effective tools for AI agents—using AI agents
 tags:
