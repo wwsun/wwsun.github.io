@@ -165,19 +165,19 @@ Use `/model` to choose from available models based on your task complexity:
 
 使用 `/model` 根据任务复杂度从可用模型中选择：
 
-| Model                         | Best For                                                       | Tradeoffs                                                                                  |
-| ----------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| Model                         | Best For                                                       | Tradeoffs                                                                                                         |
+| ----------------------------- | -------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
 | **Auto**                      | Reduced rate limiting and lower latency and errors             | See [About Copilot auto model selection](https://docs.github.com/en/copilot/concepts/models/auto-model-selection) |
-| **Claude Opus 4.5** (default) | Complex architecture, difficult debugging, nuanced refactoring | Most capable but more costly                                                               |
-| **Claude Sonnet 4.5**         | Day-to-day coding, most routine tasks                          | Fast, cost-effective, handles most work well                                               |
-| **GPT-5.2 Codex**             | Code generation, code review, straightforward implementations  | Excellent for reviewing code produced by other models                                      |
+| **Claude Opus 4.5** (default) | Complex architecture, difficult debugging, nuanced refactoring | Most capable but more costly                                                                                      |
+| **Claude Sonnet 4.5**         | Day-to-day coding, most routine tasks                          | Fast, cost-effective, handles most work well                                                                      |
+| **GPT-5.2 Codex**             | Code generation, code review, straightforward implementations  | Excellent for reviewing code produced by other models                                                             |
 
-| 模型                        | 最适合                         | 权衡                                                                              |
-| --------------------------- | ------------------------------ | --------------------------------------------------------------------------------- |
+| 模型                        | 最适合                         | 权衡                                                                                                     |
+| --------------------------- | ------------------------------ | -------------------------------------------------------------------------------------------------------- |
 | **Auto**                    | 降低限流、更低延迟与更少错误   | 参见[关于 Copilot 自动模型选择](https://docs.github.com/en/copilot/concepts/models/auto-model-selection) |
-| **Claude Opus 4.5**（默认） | 复杂架构、棘手调试、精细重构   | 能力最强但成本更高                                                                |
-| **Claude Sonnet 4.5**       | 日常编码、大多数常规任务       | 快速、经济，能很好处理大多数工作                                                  |
-| **GPT-5.2 Codex**           | 代码生成、代码评审、直白的实现 | 非常适合评审其他模型产出的代码                                                    |
+| **Claude Opus 4.5**（默认） | 复杂架构、棘手调试、精细重构   | 能力最强但成本更高                                                                                       |
+| **Claude Sonnet 4.5**       | 日常编码、大多数常规任务       | 快速、经济，能很好处理大多数工作                                                                         |
+| **GPT-5.2 Codex**           | 代码生成、代码评审、直白的实现 | 非常适合评审其他模型产出的代码                                                                           |
 
 **Recommendations:**
 
