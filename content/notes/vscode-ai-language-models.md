@@ -10,7 +10,7 @@ description: 系统梳理 VS Code 中 AI 语言模型体系：接入通道（Cop
 source: https://code.visualstudio.com/docs/agent-customization/language-models#_model-configuration-reference
 ---
 
-随着生成式 AI 深度融入软件工程研发流，现代代码编辑器已不再局限于单一大模型的代码补全，而是演化为多模型协同、多端点分流的智能体工作台。在 VS Code 架构中，语言模型（Language Model）、智能体编排底座（[[anatomy-of-coding-agent-harness|Agent Harness]]，如 [[copilot-cli|Copilot]]、[[claude-code]]、[[opencode]]）与访问凭证通道三者形成了高度解耦的协作关系。
+随着生成式 AI 深度融入软件工程研发流，现代代码编辑器已不再局限于单一大模型的代码补全，而是演化为多模型协同、多端点分流的智能体工作台。在 VS Code 架构中，语言模型（Language Model）、智能体编排底座（[[anatomy-of-coding-agent-harness|Agent Harness]]，如 [[copilot-cli-best-practices|Copilot]]、[[claude-code]]、[[opencode]]）与访问凭证通道三者形成了高度解耦的协作关系。
 
 VS Code 官方提供了基于 `chatLanguageModels.json` 的标准声明式配置规范，允许开发者突破平台自带模型池的限制，通过自备密钥（BYOK）、OpenAI 兼容网关以及本地端侧模型，实现多业务场景（对话、行内编辑、补全提示、语音交互、提交日志生成等）的精细化模型调度。
 
