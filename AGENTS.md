@@ -1,6 +1,6 @@
 # AGENTS.md
 
-本仓库是 Weiwei Sun 的个人网络日志与双链知识库：内容用 Obsidian 编写，由 Quartz v5（TypeScript + Preact）构建为静态站点。工作区里既有可直接编辑的 Markdown 内容，也有可改动的站点代码与检查脚本。
+本仓库是 Weiwei Sun 的 Knowledge Vault：内容用 Obsidian 编写，由 Quartz v5（TypeScript + Preact）构建为静态站点。工作区里既有可直接编辑的 Markdown 内容，也有可改动的站点代码与检查脚本。
 
 ## 命令
 

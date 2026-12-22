@@ -1,13 +1,13 @@
-# Weiwei Sun's Weblog
+# Weiwei Sun's Knowledge Vault
 
-探索 AI Agent 与低代码的边界，专注于智能体开发、低代码应用与设计工程化的个人网络日志与双链知识库。
+探索 AI Agent 与低代码的边界，专注于智能体开发、低代码应用与设计工程化的个人知识库。
 
 - 在线访问：[https://wwsun.github.io](https://wwsun.github.io)
 - RSS 订阅：[https://wwsun.github.io/index.xml](https://wwsun.github.io/index.xml)
 
 ## 项目定位
 
-本仓库是 **Weiwei Sun** 的个人技术博客。项目通过 **Obsidian** 进行本地双链笔记管理，结合 **Quartz v5** 静态站点生成器发布为支持全文检索、双向链接与暗色模式的在线知识库，并内置一套 **AI Agent Skills** 辅助日常写作、中英双语网页剪藏、3D 模拟交互学习与知识库治理。
+本仓库是 **Weiwei Sun** 的个人知识库。项目通过 **Obsidian** 进行本地双链笔记管理，结合 **Quartz v5** 静态站点生成器发布为支持全文检索、双向链接与暗色模式的在线知识库，并内置一套 **AI Agent Skills** 辅助日常写作、中英双语网页剪藏、3D 模拟交互学习与知识库治理。
 
 ## 内容架构
 
