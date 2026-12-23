@@ -12,6 +12,9 @@ import HeaderLinks from "./HeaderLinks"
 import FolderContent from "./FolderContent"
 import ArticleSource from "./ArticleSource"
 import TagIndexContent from "./TagIndexContent"
+import FeaturedProjects from "./FeaturedProjects"
+import WorkflowArticles from "./WorkflowArticles"
+import AboutContent from "./AboutContent"
 
 export { componentRegistry, defineComponent } from "./registry"
 export { External } from "./external"
@@ -33,4 +36,7 @@ export {
   FolderContent,
   ArticleSource,
   TagIndexContent,
+  FeaturedProjects,
+  WorkflowArticles,
+  AboutContent,
 }

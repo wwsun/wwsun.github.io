@@ -28,7 +28,7 @@ export function resolveLayout(
     head: overrides.head ?? sharedDefaults.head!,
     header: overrides.header ?? sharedDefaults.header ?? [],
     beforeBody: overrides.beforeBody ?? sharedDefaults.beforeBody ?? [],
-    pageBody: pageType.body(undefined),
+    pageBody: overrides.pageBody ?? pageType.body(undefined),
     afterBody: overrides.afterBody ?? sharedDefaults.afterBody ?? [],
     left: overrides.left ?? sharedDefaults.left ?? [],
     right: overrides.right ?? sharedDefaults.right ?? [],

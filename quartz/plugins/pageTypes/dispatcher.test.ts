@@ -21,6 +21,15 @@ function makePageType(
 }
 
 describe("resolveLayout", () => {
+  test("byPageType can override the content body", () => {
+    const result = resolveLayout(
+      makePageType(),
+      { head: StubHead },
+      { content: { pageBody: StubB } },
+    )
+    assert.equal(result.pageBody, StubB)
+  })
+
   test("footer defaults to [] when sharedDefaults omits footer", () => {
     const result = resolveLayout(makePageType(), { head: StubHead }, {})
     assert.deepStrictEqual(result.footer, [])

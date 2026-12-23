@@ -1,6 +1,8 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
+import { ContentBody } from "@quartz-community/content-page"
 import {
   ArticleSource,
+  AboutContent,
   ConditionalRender,
   Flex,
   FolderContent,
@@ -25,6 +27,7 @@ const headerActions = Flex({
   gap: "0.75rem",
 })
 const sharedHeader = [topNav, headerActions]
+const aboutContent = AboutContent({ content: ContentBody(), tag: "workflow", limit: 8 })
 
 const homeAfterBody = [
   ConditionalRender({
@@ -52,6 +55,7 @@ export const layout = await loadQuartzLayout({
   byPageType: {
     content: {
       header: sharedHeader,
+      pageBody: aboutContent,
       beforeBody: [...(baseLayout.byPageType.content?.beforeBody ?? []), articleSource],
       afterBody: [...(baseLayout.byPageType.content?.afterBody ?? []), ...homeAfterBody],
     },

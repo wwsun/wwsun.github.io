@@ -117,6 +117,11 @@ npx quartz sync
 - `critical-thinking-skill`：基于《学会提问》方法论的逻辑与论证审计
 - `obsidian-markdown` / `obsidian-bases` / `json-canvas`：Obsidian 专属语法与视图编辑支持
 
+## About 页内容关联
+
+- 精选项目直接维护在 `scripts/featured-projects.json`，数组顺序即页面展示顺序。每项包含仓库名称、简介、源码链接、可选项目主页、主要语言和归档状态。
+- 工作流文章使用 `workflow` 标签，只关联 `content/blog/` 和 `content/notes/` 中的已发布文章。About 页按日期展示最近 8 篇，并链接到 `#workflow` 的完整列表。
+
 ## 内容体检
 
 `npm run check` 会先跑 TypeScript 类型检查，再执行 `scripts/check-content.ts` 与 `scripts/sync-tags.ts --check`，校验 frontmatter、标签格式、本地链接与媒体引用，并校验标签白名单、单篇上限（4 个）与近重复变体；白名单上限和存量超限债务记录在 `scripts/tag-policy.json`。历史遗留问题可记录在 `scripts/content-baseline.json` 作为 warning 放行（当前清单为空）；新增的断链或缺失媒体会直接让检查失败，已修复的 baseline 条目会提示移除。
