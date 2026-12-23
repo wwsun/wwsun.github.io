@@ -26,7 +26,7 @@ TailwindCSS 是一种**原子化（Utility-First）**的 CSS 框架。与传统�
 
 ## 🛠️ 引入与安装
 
-你可以使用常见的包管理工具如 `[[npm]]`、`[[pnpm]]` 或 `[[bun-quick-start|Bun]]` 来安装 TailwindCSS。
+你可以使用常见的包管理工具如 `[[npm]]`、`[[pnpm]]` 或 [Bun](https://bun.com/docs) 来安装 TailwindCSS。
 
 ### 1. 安装依赖
 

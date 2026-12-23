@@ -21,6 +21,13 @@ AGENTS.md 面向智能体
 
 https://github.blog/ai-and-ml/github-copilot/how-to-write-a-great-agents-md-lessons-from-over-2500-repositories/
 
+## 编写要点
+
+- 根目录文件只保留所有任务都适用的规则；规则应包含具体的技术版本、文件路径和命令，避免“编写高质量代码”之类无法执行的表述。
+- 优先提供单文件格式化、类型检查和测试命令，明确何时需要全量检查，减少不必要的构建开销。
+- 大型仓库可以在子目录放置嵌套的 `AGENTS.md`，让规则匹配对应模块的技术栈与版本。
+- 根据实际执行结果持续修订，重复出现的问题才沉淀为规则，避免文件无限膨胀。
+
 ## 如何优化渐进披露 prompt
 
 ```
@@ -53,3 +60,4 @@ Follow these steps:
 
 - https://github.com/openai/codex/blob/main/AGENTS.md
 - https://github.com/apache/airflow/blob/main/AGENTS.md
+- https://www.builder.io/blog/agents-md
