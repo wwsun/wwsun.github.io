@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: "wwsun"
-  pageTitleSuffix: ""
+  pageTitle: "sunweiwei"
+  pageTitleSuffix: "wwsun.github.io"
   enableSPA: true
   enablePopovers: false
   analytics:
