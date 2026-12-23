@@ -63,6 +63,11 @@ npm run install-plugins
 - 不要在 `public/`、`.quartz/`、`.quartz-cache/` 里改任何东西，都是构建产物
 - 未获明确授权时，不要改 `quartz/` 核心逻辑，也不要重命名或删除已有内容文件（会打断 `[[Wiki-link]]`）
 
+## 博客写作
+
+- 原创 `content/blog/` 遵循 `.agents/skills/blog-writing/SKILL.md`：先确认判断力与读者场景；失败案例、数字、取舍理由等材料必须来自作者本人，不得代写
+- 成稿润色用 humanizer-zh，只改表达，不新增事实或强化结论
+
 ## 关键入口
 
 - `quartz.config.yaml`：站点元信息与插件管道，页面行为大多在这里声明
