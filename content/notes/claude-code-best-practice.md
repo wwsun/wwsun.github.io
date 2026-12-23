@@ -8,9 +8,9 @@ source: "https://github.com/shanraisshan/claude-code-best-practice"
 date: 2026-03-31T06:02:38.277Z
 ---
 
-## ⚙ 开发工作流
+## 开发工作流
 
-### 🔥 热门
+### 热门
 
 - 跨模型工作流（Claude Code + Codex）
 - [RPI 工作流](https://github.com/shanraisshan/claude-code-best-practice/blob/main/development-workflows/rpi/rpi-workflow.md)
@@ -29,7 +29,7 @@ date: 2026-03-31T06:02:38.277Z
 
 ---
 
-## 💡 技巧与窍门
+## 技巧与窍门
 
 🚫👶 = 不要过度干预
 
@@ -110,7 +110,7 @@ date: 2026-03-31T06:02:38.277Z
 
 ---
 
-## 💰 价值十亿的问题
+## 价值十亿的问题
 
 **记忆与指令（4个）**
 

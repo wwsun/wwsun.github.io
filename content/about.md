@@ -38,7 +38,6 @@ tags:
 - [[claude-code-deep-usage-summary|Claude Code 深度使用总结]]
 - [[claude-code-best-practice|Claude Code 最佳实践]]
 - [[agent-skill-design-lessons|Agent Skill 设计经验]]
-- [[building-skills-for-claude|为 Claude 构建 Skill]]
 - [[write-agent-skill|如何写一个 Agent Skill]]
 - [[agent-driven-workflow|Agent 驱动的工作流]]
 
@@ -52,9 +51,8 @@ tags:
 - [[claude-code-deep-usage-summary|Claude Code 深度使用总结]]
 - [[claude-code-best-practice|Claude Code 最佳实践]]
 - [[agent-skill-design-lessons|Agent Skill 设计经验]]
-- [[building-skills-for-claude|为 Claude 构建 Skill]]
-- [2024, AI Code 在团队开发工作流中的融合思考（掘金）](https://juejin.cn/post/7395040271493595136)
-- [2023, 云音乐 Tango 低代码引擎实现揭秘（掘金）](https://juejin.cn/post/7287134477838876707)
+- [2024, AI Code 在团队开发工作流中的融合思考](https://juejin.cn/post/7395040271493595136)
+- [2023, 云音乐 Tango 低代码引擎实现揭秘](https://juejin.cn/post/7287134477838876707)
 
 ## Tech Stack
 

@@ -9,7 +9,7 @@ tags:
 description: Skills 是一组指令，用来教 Claude 如何完成某项任务。你只需在一个文档中解释一次，然后交给 Claude 使用。
 ---
 
-SKills 是一组指令，用来教 Claude 如何完成某项任务。你只需在一个文档中解释一次，就像培训手册一样，然后交给 Claude。下次你让 Claude 做这件事时，它会查阅这个文档，阅读指令，然后完成任务。详细的高级指南可以参考官方发布的 [[building-skills-for-claude|构建 Claude 技能完整指南]]。
+SKills 是一组指令，用来教 Claude 如何完成某项任务。你只需在一个文档中解释一次，就像培训手册一样，然后交给 Claude。下次你让 Claude 做这件事时，它会查阅这个文档，阅读指令，然后完成任务。详细的高级指南可以参考官方发布的 [Building Skills for Claude](https://claude.com/blog/complete-guide-to-building-skills-for-claude)。
 
 技能的一个强大之处在于它们可以将可执行代码作为工具包的一部分。在技能文件夹中，你可以提供脚本（Python、Node.js、Bash 等），Claude 可以运行这些脚本来执行确定性操作或进行大量计算。
 
