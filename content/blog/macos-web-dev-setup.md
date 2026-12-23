@@ -41,7 +41,7 @@ defaults write com.apple.finder ShowStatusBar -bool true
 
 ### intel cpu，关闭深度睡眠 / 电能小憩
 
-对于 intel cpu，某些情况下可能会存在睡眠唤醒崩溃（Sleep/Wake Kernel Panic）问题，可以尝试关闭深度睡眠。
+对于 intel cpu，某些情况下会出现睡眠唤醒崩溃（Sleep/Wake Kernel Panic）问题，可以尝试关闭深度睡眠。
 
 在终端执行：
 
@@ -199,7 +199,7 @@ $ ssh -vT git@github
 
 debug 文档：[https://docs.github.com/en/github/authenticating-to-github/troubleshooting-ssh/error-permission-denied-publickey](https://docs.github.com/en/github/authenticating-to-github/troubleshooting-ssh/error-permission-denied-publickey)
 
-常见错误：如何在 push 代码的时候提示 `fatal: Could not read from remote repository.` 可能是因为秘钥文件没有被加入到 ssh agent
+常见错误：push 代码时提示 `fatal: Could not read from remote repository.`，往往是因为密钥文件没有被加入到 ssh agent
 
 常见错误：`WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`
 
@@ -330,9 +330,9 @@ plugins=( [plugins…] zsh-syntax-highlighting)
 
 ### 安装 nerd-fonts
 
-**Nerd Fonts** 是一个非常流行的开源项目，它通过为现有的编程字体“打补丁”（Patching）的方式，往字体里塞入了成千上万个图标（Glyphs）。
+**Nerd Fonts** 是一个非常流行的开源项目，它给现有的编程字体“打补丁”（Patching），往字体里加入成千上万个图标（Glyphs）。
 
-它的核心作用是让你的终端（Terminal）和代码编辑器能够显示各种图标，比如 Git 的分支图标、文件夹图标、编程语言的 Logo 等。
+它的核心作用是让终端（Terminal）和代码编辑器能显示各种图标，比如 Git 的分支图标、文件夹图标、编程语言的 Logo 等。
 
 [https://github.com/ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts)
 
@@ -378,7 +378,7 @@ brew install --cask iterm2
 ### 安装 starship
 
 轻量、迅速、客制化的高颜值终端！
-可以让你终端显示 “node 版本”、 “Git 分支” 等信息。
+可以让你的终端显示 “node 版本”、 “Git 分支” 等信息。
 
 > [!note] 依赖 nerd-fonts
 
@@ -474,7 +474,7 @@ npm install -g cnpm --registry=https://registry.npmmirror.com
 
 ```
 
-如果提示权限报错的话，可以使用如下方式破除权限：
+如果提示权限报错，可以使用如下方式处理：
 
 ```bash
 $ sudo chown -R $USER /usr/local
@@ -490,7 +490,7 @@ sudo chown -R $(whoami) /usr/local/*
 
 ### 使用 npm 发布到自定义 Registry
 
-如果想通过 `npm publish`指令发布包到自定义 registry。则需要使用 `npm adduser --registry`进行登录。
+如果想通过 `npm publish` 指令发布包到自定义 registry，则需要使用 `npm adduser --registry` 进行登录。
 
 [https://docs.npmjs.com/cli/v8/commands/npm-adduser#configuration](https://docs.npmjs.com/cli/v8/commands/npm-adduser#configuration)
 
@@ -686,20 +686,20 @@ brew install docker
 
 ## Chrome 插件
 
-以下是经过验证的、开发人员常备的高效 Chrome 插件推荐：
+以下是开发人员常备的 Chrome 插件：
 
 ### 开发调试
 
-- **[React Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)**: React 开发调试必备，官方出品。
+- **[React Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)**: React 开发调试常用工具，官方出品。
 - **[Redux DevTools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd)**: Redux 状态管理可视化调试工具。
-- **[Wappalyzer](https://chrome.google.com/webstore/detail/wappalyzer/gppongmhjkpfnbhagpmjfkannfbllamg)**: 技术栈嗅探神器，一键查看当前网站使用的框架、库、服务器等技术信息。
-- **[FeHelper (前端助手)](https://chrome.google.com/webstore/detail/fehelper%E5%89%8D%E7%AB%AF%E5%8A%A9%E6%89%8B/pkgccpejnmalmdinmhkkfafefagiiiad)**: 功能强大的前端工具箱，包含 JSON 格式化、代码压缩、二维码生成、正则测试等 20+ 实用功能。
+- **[Wappalyzer](https://chrome.google.com/webstore/detail/wappalyzer/gppongmhjkpfnbhagpmjfkannfbllamg)**: 技术栈检测工具，一键查看当前网站使用的框架、库、服务器等技术信息。
+- **[FeHelper (前端助手)](https://chrome.google.com/webstore/detail/fehelper%E5%89%8D%E7%AB%AF%E5%8A%A9%E6%89%8B/pkgccpejnmalmdinmhkkfafefagiiiad)**: 前端工具箱，包含 JSON 格式化、代码压缩、二维码生成、正则测试等 20+ 实用功能。
 - **[Network Sniffer](https://chrome.google.com/webstore/detail/network-sniffer/coblekblkacfilmgdghecpekhadldjfj)**: 抓包工具，有时候比 DevTools 更直观。
 
 ### 效率工具
 
 - **[uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm)**: 高效、低内存占用的广告拦截器。
-- **[Proxy SwitchyOmega](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgglfemhongngoojbaMjjeolgmg)**: 轻松管理和切换代理设置，开发环境与网络调试必备。
+- **[Proxy SwitchyOmega](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgglfemhongngoojbaMjjeolgmg)**: 管理和切换代理设置，开发环境与网络调试常用。
 - **[Octotree](https://chrome.google.com/webstore/detail/octotree-github-code-tree/bkhaagjahzinnekelkfhfhdtsophbgolc)**: 在 GitHub 左侧显示代码树，像 IDE 一样浏览项目代码。
 - **[Awesome Screenshot](https://chrome.google.com/webstore/detail/awesome-screenshot-and-sc/nlipoenfbbikpbjkfpfillcgkoblgpmj)**: 网页截屏与录屏工具，支持滚动截屏。
 - **[Session Buddy](https://chrome.google.com/webstore/detail/session-buddy/edacconmaakjimmfgnblocblbcdcpbko)**: 会话管理器，一键保存所有打开的标签页，防止浏览器崩溃丢失工作区。
@@ -712,4 +712,4 @@ brew install docker
 
 ### AI 辅助
 
-- **[沉浸式翻译 (Immersive Translate)](https://chrome.google.com/webstore/detail/immersive-translate/bpoadfkcbjbfhfodiogcnhhhpibjhbnh)**: 双语对照网页翻译，阅读英文技术文档的神器。
+- **[沉浸式翻译 (Immersive Translate)](https://chrome.google.com/webstore/detail/immersive-translate/bpoadfkcbjbfhfodiogcnhhhpibjhbnh)**: 双语对照网页翻译，适合阅读英文技术文档。

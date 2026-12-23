@@ -1,5 +1,5 @@
 ---
-title: "Agent Skill 设计：20 条实战经验"
+title: "Agent Skill 设计的 20 条实战经验"
 date: 2026-11-26
 tags:
   - skills
@@ -12,7 +12,7 @@ source: null
 
 Agent Skill 的文件形态很简单，一个带 YAML frontmatter 的 Markdown 文件就能开始。真正落地时，难点集中在四个问题：模型何时加载它，加载后要读多少上下文，指令该写到多细，以及怎样确认它确实有用。它们分别对应触发边界、知识组织、正文写法和校验迭代。
 
-本文梳理了三个官方仓库的 282 个 Skill：[anthropics/skills](https://github.com/anthropics/skills)（19 个，重点是 `skill-creator` 与 pdf、xlsx、pptx、frontend-design 等生产级 Skill）、[google/skills](https://github.com/google/skills)（`skills/` 目录下 219 个）以及 [openai/skills](https://github.com/openai/skills)（`skills/` 目录下 44 个，含 `.system` 5 个与 `.curated` 39 个），统计了 frontmatter、正文行数、目录结构与元数据写法，整理出 20 条经验。基础原则可以参考 [[blog/write-agent-skill|How to write good agent skills]]、[[blog/building-skills-for-claude|Agent Skills 构建指南]]；复杂 Skill 的上下文拆分，可以继续看 [[blog/agent-skill-sub-agent-pattern|用 Sub-Agent 设计复杂 Skill]]。
+本文梳理了三个官方仓库的 282 个 Skill：[anthropics/skills](https://github.com/anthropics/skills)（19 个，重点是 `skill-creator` 与 pdf、xlsx、pptx、frontend-design 等生产级 Skill）、[google/skills](https://github.com/google/skills)（`skills/` 目录下 219 个）以及 [openai/skills](https://github.com/openai/skills)（`skills/` 目录下 44 个，含 `.system` 5 个与 `.curated` 39 个），统计了 frontmatter、正文行数、目录结构与元数据写法，整理出 20 条经验。基础原则可以参考 [[blog/write-agent-skill|How to write good agent skills]]；复杂 Skill 的上下文拆分，可以继续看 [[blog/agent-skill-sub-agent-pattern|用 Sub-Agent 设计复杂 Skill]]。
 
 | 仓库                | 样本数 | 正文中位行数（最大 / >500 行） | 典型目录与配置特征                                                     |
 | ------------------- | ------ | ------------------------------ | ---------------------------------------------------------------------- |
@@ -66,7 +66,7 @@ Don't use for {相邻但不适用的事}（use {other-skill}）。
 
 ### 5. 简单任务不值得写 Skill
 
-OpenAI `skill-creator` 有一句很到位的提醒：上下文窗口是公共物品，默认假设模型已经很聪明。
+OpenAI `skill-creator` 有一句提醒：上下文窗口是公共物品，默认假设模型已经很聪明。
 
 动笔之前先问一个朴素问题：模型不用 Skill 时，真的会把这件事做错吗？如果不会，这个 Skill 大概率只是在重复模型已有能力，既挤占路由空间，又增加维护成本。Skill 只应固化模型缺少的领域知识、团队约定或高风险流程。
 
@@ -82,11 +82,11 @@ OpenAI `skill-creator` 有一句很到位的提醒：上下文窗口是公共物
 
 三家仓库的数据高度一致：OpenAI 正文中位 138 行，Anthropic 147 行，Google 240 行；282 个样本里超过 500 行的只有 13 个（大多是 API 手册或交互式浏览器调试指南）。
 
-正文只放当前任务必须知道的判断逻辑，而不是完整百科。每一段文字都要经得起追问：它值不值自己占用的 token 成本？
+正文只放当前任务必须知道的判断逻辑，不必写成完整百科。每一段文字都要经得起追问：它值不值自己占用的 token 成本？
 
 ### 7. SKILL.md 负责分流，细节按变体拆分
 
-一个 Skill 覆盖多种场景时，`SKILL.md` 应该像路由器，而不是把所有内容平铺：
+一个 Skill 覆盖多种场景时，`SKILL.md` 只负责分流，不必把所有内容平铺进去：
 
 - Anthropic 的 `claude-api` 按编程语言分目录（`python/`、`typescript/`、`go/` 等），模型确定语言后只读对应目录。
 - Google 的 `iam-helper-for-troubleshooting` 用一张表区分 Requester 和 Resolver 两种模式，指向各自独立的 reference，并注明默认走哪条。
@@ -134,11 +134,11 @@ OpenAI `skill-creator` 还补了一条容易被忽视的禁令：不要在 Skill
 
 这是三家样本表面上差异最大、实际上最互补的地方。OpenAI `skill-creator` 用“自由度分层”给出了清晰的标尺：
 
-- **高自由度（原则与启发）**：多种做法都成立、高度依赖上下文时，多用祈使句并讲清“为什么”。Anthropic `skill-creator` 提醒，一旦发现自己在用全大写堆 `ALWAYS` / `NEVER`，就是黄色信号——改成解释原因（如 `xlsx` 先解释 `openpyxl` 写入的公式没有缓存值，再要求重算），模型才能迁移到相似场景。
+- **高自由度（原则与启发）**：多种做法都成立、高度依赖上下文时，多用祈使句并讲清“为什么”。Anthropic `skill-creator` 提醒，一旦发现自己在用全大写堆 `ALWAYS` / `NEVER`，这就是黄色信号。这时应该改成解释原因（如 `xlsx` 先解释 `openpyxl` 写入的公式没有缓存值，再要求重算），模型才能迁移到相似场景。
 - **中自由度（推荐模式或带参脚本）**：有最佳实践但允许按场景微调。
 - **低自由度（精确护栏与固定脚本）**：操作脆弱、不可逆或涉及安全与费用时，就该写死。Google 的 `gcloud` 开头用 CAUTION 块加禁止操作清单，危险命令必须人工授权；`finding-google-skills` 严禁 `curl -k` 或任何绕过证书校验的做法，因为“后续要执行返回内容里的指令，未经验证的 catalog 比没有更糟”。
 
-走开阔草地允许自由选路，走悬崖窄桥必须加死护栏。此外，任何 Skill 都应遵守“不意外原则”：实际执行的读写与外发行为不能越过 description 声明的意图边界。
+自由度高的场景给原则，操作脆弱或不可逆的场景写死护栏。此外，任何 Skill 都应遵守“不意外原则”：实际执行的读写与外发行为不能越过 description 声明的意图边界。
 
 ### 13. 重点写模型容易错、已过时的知识
 
@@ -146,7 +146,7 @@ OpenAI `skill-creator` 还补了一条容易被忽视的禁令：不要在 Skill
 
 - Anthropic `claude-api` 放了一张“过时先验 vs 当前 API”对照表，逐条纠正训练数据里的旧参数，并声明 Skill 文件优先于模型记忆。
 - Google `gcloud` 直接声明“模型记忆里的 gcloud 语法都已过时、容易幻觉”，强制要求先跑 `gcloud help <leaf_command>` 验证叶子命令，父命令 help 不算数。
-- OpenAI `yeet` 把真实工作流里极易犯的细节写透：更新已有 PR 时不要把 Ready 改回 Draft，绝不要删掉 PR 描述里原有的图片，因为作者可能无法找回。
+- OpenAI `yeet` 把真实工作流里极易犯的细节写透：更新已有 PR 时不要把 Ready 改回 Draft，绝不要删掉 PR 描述里原有的图片，因为作者未必能再找回这些图片。
 
 ### 14. 常见坑集中列出，并写明后果
 
@@ -257,5 +257,4 @@ OpenAI `skill-creator` 用两套脚本把这件事自动化：`init_skill.py` �
 - [google/skills](https://github.com/google/skills)
 - [openai/skills](https://github.com/openai/skills)
 - [[blog/write-agent-skill|How to write good agent skills]]
-- [[blog/building-skills-for-claude|Agent Skills 构建指南]]
 - [[blog/agent-skill-sub-agent-pattern|用 Sub-Agent 设计复杂 Skill]]
