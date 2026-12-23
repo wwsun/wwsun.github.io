@@ -5,6 +5,7 @@ tags:
   - agent
   - writing
   - ai-coding
+  - workflow
 draft: false
 description: OpenClaw 不仅仅是一个 AI 助手，它更像是一个可以深度定制的数字同事。在这篇博客中，我将分享如何通过精心设计的配置体系（人格、记忆、规则）、明确的协作边界以及具体的高频实践场景，将 OpenClaw 调教成真正懂你的数字伙伴。
 source: null
