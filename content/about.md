@@ -45,5 +45,3 @@ tags:
 
 - **Workflow Tools:** Orca, Claude Code, Codex, Antigravity, Ghostty, VSCode
 - **Languages**: JavaScript, React, Node.js, Java
-
-[GitHub Profile](https://github.com/wwsun) | [Twitter](https://twitter.com/welles_sun)
